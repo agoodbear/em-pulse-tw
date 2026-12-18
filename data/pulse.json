@@ -1,23 +1,23 @@
 {
-"generatedAt": "2026-12-17T02:00:55.000Z",
+"generatedAt": "2026-12-18T01:12:36.000Z",
 "daysBack": 7,
 "journalCount": 59,
 "stats": {
-"total": 164,
+"total": 133,
 "byType": {
-"rct": 1,
-"review": 13,
-"original": 128,
-"editorial": 12,
-"letter": 10
+"rct": 2,
+"review": 14,
+"letter": 10,
+"original": 97,
+"editorial": 10
 },
 "byTier": {
-"1": 60,
-"2": 74,
-"3": 30
+"1": 52,
+"2": 55,
+"3": 26
 },
-"topScore": 64,
-"avgScore": 36
+"topScore": 63,
+"avgScore": 37
 },
 "articleOfWeek": {
 "pmid": "43167898",
@@ -68,7 +68,7 @@
 "Randomized Controlled Trial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43167898/",
-"impactScore": 64
+"impactScore": 63
 },
 "articles": [
 {
@@ -120,41 +120,295 @@
 "Randomized Controlled Trial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43167898/",
-"impactScore": 64
+"impactScore": 63
 },
 {
-"pmid": "43179743",
-"title": "The South African Flag Sign in suspected acute coronary syndromes: A scoping review and patient-level descriptive synthesis.",
+"pmid": "43200104",
+"title": "Deconstructing strain: a physiological framework for interpreting lung volume change in ARDS.",
 "authors": [
-"Granata LG",
-"Ferrara N",
-"Marchetta M",
-"Scimè I",
-"Giubilato S",
-"Crea P"
+"Norisue Y",
+"Kawamura A",
+"Nakayama R",
+"Shimatani T",
+"Bunya N",
+"Takeuchi M"
 ],
-"journal": "The American journal of emergency medicine",
+"journal": "Critical care (London, England)",
 "journalTier": 1,
 "journalSJR": null,
 "articleType": "review",
-"pubDate": "2026-12-09",
-"abstract": "The South African Flag Sign (SAFS), characterized by ST-segment elevation in leads I, aVL, and V2 with reciprocal inferior ST-segment depression, has traditionally been linked to first diagonal branch occlusion. We examined the clinical and anatomical spectrum documented in published cases. We conducted a scoping review of PubMed/MEDLINE, Embase, Scopus, Google Scholar, and citation sources through October 31, 2026. Electrocardiographic, angiographic, biomarker, imaging, treatment, and outcome data were descriptively synthesized at the individual-patient level. Thirty publications encompassing 33 patients were included. Conventional ST-elevation myocardial infarction (STEMI) criteria were not fulfilled in 45.5% (15/33). Coronary angiography was performed in 87.9% (29/33) of patients, identifying occlusive or subocclusive culprit lesions in 72.4% (21/29). Among 20 patients with classifiable initial culprit-vessel flow, TIMI 0-1 was documented or assigned in 95.0% (19/20). Of the 19 patients with TIMI 0-1 flow, 42.1% (8/19) did not fulfil conventional STEMI criteria on the index ECG. First diagonal or left anterior descending-diagonal bifurcation involvement accounted for 61.9% (13/21) of occlusive/subocclusive culprit lesions. The remaining eight patients undergoing angiography included one with a giant LAD pseudoaneurysm and mural thrombosis without documented luminal occlusion and seven without critical coronary lesions, including presentations associated with Takotsubo syndrome, Kounis syndrome, and malignant myocardial infiltration. Troponin was elevated in 65.2% (15/23), regional wall-motion abnormalities were documented in 81.8% (18/22), and left ventricular ejection fraction was below 50% in 68.2% (15/22) of patients with available data. In-hospital mortality was 6.5% (2/31) among patients with available outcome data. Published SAFS cases exhibit heterogeneous coronary and non-coronary substrates. SAFS may accompany severe impairment of coronary flow, substantial myocardial injury, and ventricular dysfunction, even in the absence of conventional STEMI criteria. The small, selectively reported dataset cannot establish its diagnostic accuracy for acute coronary occlusion or generalizability to unselected emergency populations.",
-"doi": "10.1016/j.ajem.2026.12.013",
+"pubDate": "2026-12-16",
+"abstract": "Global strain and stretch indices describe relative changes in lung volume, but similar values can arise from different physiological processes. In acute respiratory distress syndrome, an increase in lung gas volume may reflect distension of already aerated lung units, recruitment of previously closed units, or both. This Perspective presents a physiological framework for deconstructing the volume changes represented by strain and stretch indices. It distinguishes recruitment and distension at end-expiration and during tidal inflation, while recognizing that these processes may occur sequentially within the same lung unit. The proposed contributions are conceptual, not independently measurable anatomical compartments. Two figures and a table illustrate these contributions and selected responses to positive end-expiratory pressure (PEEP). At a fixed tidal volume (VT), an increase in end-expiratory lung volume (EELV) lowers the VT/EELV ratio by enlarging its denominator. This increase may reflect recruitment, distension, or both; a lower ratio therefore does not establish that the pool of open, non-overdistended lung units available for tidal ventilation (the end-expiratory functional region) has expanded, or that regional overdistension has decreased. Comparing deformation across PEEP levels requires a common reference volume. Regional imaging and computational modeling can provide additional information, although their clinical benefit requires further validation. Physiological deconstruction may help clinicians interpret changes observed during mechanical ventilation and researchers apply strain and stretch indices appropriately in their studies.",
+"doi": "10.1186/s13054-024-05130-8",
 "keywords": [
-"Acute coronary syndrome",
-"Electrocardiography",
-"First diagonal branch",
-"Left ventricular systolic dysfunction",
-"Occlusion myocardial infarction",
-"South African Flag Sign"
+"Acute respiratory distress syndrome",
+"Mechanical ventilation",
+"Recruitment",
+"Regional lung mechanics",
+"Volumetric strain",
+"Volumetric stretch"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article",
 "Review"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43179743/",
-"impactScore": 51
+"url": "https://pubmed.ncbi.nlm.nih.gov/43200104/",
+"impactScore": 57
+},
+{
+"pmid": "43198661",
+"title": "How I Do It: Point-of-Care Ultrasound During Cardiac Arrest.",
+"authors": [
+"Gottlieb M",
+"Buell KG",
+"Trivedi A"
+],
+"journal": "Chest",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "review",
+"pubDate": "2026-12-16",
+"abstract": "Cardiac arrest is a life-threatening and time-sensitive event in the critical care setting. The history and physical examination findings during resuscitation may be limited, and the etiology is often unknown at the moment that decisions must be made. Point-of-care ultrasound (POCUS) provides a practical bedside tool to guide diagnosis and management of the patient in cardiac arrest. POCUS can identify reversible causes, inform prognosis, and guide treatment. However, POCUS must be guided by the clinical scenario and pretest probability, rather than applied indiscriminately. Cardiac POCUS can evaluate for pericardial effusion and tamponade physiology, acute right ventricular dysfunction suggestive of pulmonary embolism, occult ventricular fibrillation, and hypovolemia. Noncardiac applications, including confirmation of endotracheal tube position, detection of pneumothorax and mainstem intubation, assessment of intra-abdominal free fluid and aortic pathology, and evaluation for deep venous thrombosis as a surrogate for pulmonary embolism, can be performed during ongoing compressions. Several techniques can be used to reduce the likelihood of prolonged pauses during cardiac POCUS. POCUS can improve CPR quality by more quickly and accurately identifying the presence or absence of a pulse than manual palpation. Transesophageal echocardiography can additionally provide continuous cardiac imaging during compressions and identify the area of maximal compression. Although the absence of organized cardiac activity suggests a poor prognosis, POCUS should not fully replace clinical judgment. This article provides a structured approach to using POCUS in cardiac arrest, weighing the evidence against its limitations, and providing a practical algorithm for bedside use.",
+"doi": "10.1016/j.chest.2026.12.012",
+"keywords": [
+"POCUS",
+"cardiac arrest",
+"cardiopulmonary resuscitation",
+"echocardiography",
+"endotracheal intubation",
+"point-of-care ultrasound",
+"pulse check",
+"transesophageal echocardiography"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article",
+"Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43198661/",
+"impactScore": 57
+},
+{
+"pmid": "43182158",
+"title": "Effectiveness of Simple Body-Pressure Redistribution Devices on Disaster Cardboard Beds: A Randomized Crossover Trial.",
+"authors": [
+"Hashiba R",
+"Shimizu M",
+"Ito Y",
+"Kayukawa S",
+"Uno A",
+"Izumi K",
+"Wakatsuki T",
+"Koyama S"
+],
+"journal": "Prehospital and disaster medicine",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "rct",
+"pubDate": "2026-12-14",
+"abstract": "Cardboard beds used in evacuation shelters have limited pressure-redistribution capacity and may increase the risk of sacral pressure injuries. Therefore, practical pressure-redistribution strategies using readily available shelter materials are needed. The aim of this study is to evaluate the effects of simple overlays on sacral pressure redistribution, user comfort, and caregiver-rated ease of assisted turning on a cardboard bed. This single-center, five-period, randomized crossover study was conducted in a controlled laboratory setting. Thirty-three healthy adults were evaluated under five bedding conditions: (A) cardboard bed only, (B) blanket, (C) bath towel, (D) bubble wrap, and (E) bath-towel-plus-blanket. Peak sacral interface pressure and sacral contact area were measured twice, each after 10 seconds in the supine position under each condition, and analyzed using linear mixed-effects models. Subjective ratings and caregiver-rated ease of assisted turning were assessed using a 10-point linear rating scale and analyzed using the Friedman test with Bonferroni-adjusted pairwise comparisons. Participants were randomized to 33 unique measurement sequences. Outcome assessors were not informed of the randomized sequence in advance; however, blinding to the current bedding condition was not feasible. All participants completed all five conditions, and no adverse events occurred. Bedding condition was significantly associated with peak sacral interface pressure and sacral contact area (both P < 0.001). Compared with Condition A, all overlay conditions significantly reduced peak interface pressure and increased sacral contact area (all adjusted P < 0.001). The mean (SD) peak interface pressure was 187.8 (SD = 26.1) mmHg under Condition A, whereas the lowest values were observed under Condition C and Condition D at 93.4 (SD = 26.1) and 92.5 (SD = 18.6) mmHg, respectively. The mean (SD) sacral contact area was 74.6 (SD = 18.6) pixels under Condition A, whereas the largest values were observed under Condition C and Condition B at 93.0 (SD = 18.7) and 92.6 (SD = 19.0) pixels, respectively. Subjective ratings were significantly higher under almost all overlay conditions than under Condition A. Caregiver-rated ease of assisted turning was significantly higher under Condition A than under all overlay conditions. During short-term laboratory testing in healthy young adults, overlays made from blankets, bath towels, and bubble wrap improved sacral pressure redistribution and user comfort on cardboard beds but reduced caregiver-rated ease of assisted turning.",
+"doi": "10.1017/S1049023X26109297",
+"keywords": [
+"Bedding and Linens",
+"Emergency Shelter",
+"Nursing Care",
+"Patient Positioning",
+"Pressure Ulcer"
+],
+"meshTerms": [
+"Humans",
+"Cross-Over Studies",
+"Female",
+"Beds",
+"Adult",
+"Pressure Ulcer",
+"Male",
+"Pressure",
+"Bedding and Linens",
+"Middle Aged",
+"Equipment Design"
+],
+"pubTypes": [
+"Journal Article",
+"Randomized Controlled Trial"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43182158/",
+"impactScore": 53
+},
+{
+"pmid": "43203335",
+"title": "Rapid molecular diagnostics in VAP: when faster results do not mean faster decisions: authors' reply.",
+"authors": [
+"Millot G",
+"Rouzé A",
+"Mortain L",
+"Labreuche J",
+"Nseir S"
+],
+"journal": "Intensive care medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-17",
+"abstract": "",
+"doi": "10.1016/j.accpm.2023.101300",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43203335/",
+"impactScore": 49
+},
+{
+"pmid": "43203334",
+"title": "\"More tidal volume for the injured brain? Not yet\" and \"Revisiting the isocapnic trade-off: tidal volume and respiratory rate are not free variables in volume-controlled ventilation\". Author's reply.",
+"authors": [
+"Stronati A",
+"Grieco DL",
+"Taccone FS",
+"Robba C",
+"Citerio G",
+"Antonelli M"
+],
+"journal": "Intensive care medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-17",
+"abstract": "",
+"doi": "10.1097/01.ta.0000152806.19198.db",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43203334/",
+"impactScore": 49
+},
+{
+"pmid": "43159113",
+"title": "A potential optimized blood component for posthemorrhagic shock resuscitation transfusion.",
+"authors": [
+"Corash L",
+"Kozar R",
+"Stein D"
+],
+"journal": "The journal of trauma and acute care surgery",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-17",
+"abstract": "Trauma patients in hemorrhagic shock (HS) require transfusion of plasma (P), fibrinogen supplements, platelets, or whole blood to support hemostasis. Post-HS resuscitation, crystalloid is frequently used for volume replacement to support blood pressure. However, increased ratios of crystalloid to RBC or whole blood are associated with increased risk of endothelial cell dysfunction potentiating multiorgan failure (MOF). We hypothesize that pathogen-reduced (PR) cryoprecipitate-poor plasma (PR-CPP) in place of crystalloid may be an optimal volume expander post-HS with sufficient fibrinogen to reduce endothelial cell dysfunction, decreased transfusion-transmitted infection risk, and decreased thrombotic potential. The in vitro hemostatic potential and properties of PR-CPP, PR-plasma (PR-P), and pathogen-reduced cryoprecipitate fibrinogen complex (PR-CFC) were characterized by coagulation and microfluidic assays to simulate vascular interactions of platelets, collagen, fibrinogen, and von Willebrand Factor (VWF). PR-CPP with 5-day post-thaw expiration has reduced levels of fibrinogen, FVIII, VWF, and thrombin generation compared with plasma, but with retained factors II, V, VII, IX, X, XI, proteins C, S, α-2 plasmin inhibitor, and ADAMTS13. In microfluidic assays, PR-CPP supported platelet adhesion and aggregation at low shear force (300 s -1 ) due to sufficient fibrinogen for platelet adhesion to support microvascular hemostasis; but no platelet adhesion or thrombus formation on collagen at high shear forces (1,500 s -1 and 3,000 s -1 ), simulating damaged vasculature, due to absence of VWF. PR-CPP is optimized for volume replacement after acute resuscitation with oncotic protein, and fibrinogen to reduce endothelial cell dysfunction with sufficient hemostatic capacity but reduced thrombotic activity for transfusion during post-HS recovery.",
+"doi": "10.1097/TA.0000000000005274",
+"keywords": [
+"Cryo-poor plasma",
+"pathogen-reduction",
+"resuscitation",
+"trauma"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43159113/",
+"impactScore": 49
+},
+{
+"pmid": "43200119",
+"title": "How healthcare teams perceive and engage with intensive care psychologists in France.",
+"authors": [
+"Cesari J",
+"Bernigaud P",
+"Nguyen S",
+"Poujol AL",
+"Petit EM",
+"Aebischer E",
+"Landbeck A",
+"Bouhemad B",
+"Laurent A"
+],
+"journal": "Critical care (London, England)",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-16",
+"abstract": "While ICU psychologists' own practices have been described in previous national surveys, how healthcare teams perceive and collaborate with psychologists remains poorly documented. This multicentre survey of 206 healthcare professionals across 12 French university hospital ICUs found that the role of psychologists was widely considered important (81.7-94.7%). However, regular requests for psychological support were uncommon for staff themselves (6.5%), and formal psychological assessment was infrequently reported as a reason for regularly requesting the psychologist (14.4%). Several institutional, professional, and functional factors warrant further investigation to better understand this potential gap between the perceived importance of psychologists and the reported frequency of requests for their services. These findings highlight the need for a clearer definition of the psychologist's role.",
+"doi": "10.1186/s12888-022-04202-9",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43200119/",
+"impactScore": 48
+},
+{
+"pmid": "43199150",
+"title": "Incidence, demographics, length of stay and mortality of patients experiencing escalation area and corridor care in UK emergency departments: a prospective observational study.",
+"authors": [
+"Trainee Emergency Research Network (TERN)"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-16",
+"abstract": "Corridor or hallway care (collectively referred to as escalation areas) in emergency departments (EDs) affects the delivery of safe, high-quality care. Objectives were to quantify the incidence of ED escalation area care, describe affected patients and evaluate associations with hospital length of stay (LOS) and mortality. A prospective multicentre observational snapshot study in 139 EDs in England, Wales and Northern Ireland. Demographics were reported descriptively. Logistic regression was used to determine the association between demographics and placement in escalation areas. Instrumental variable analysis was used to describe the association between escalation area care and 28-day all-cause mortality and hospital LOS. 50 867 patients were present in EDs. Escalation area care occurred in 95.7% (n=133/139) of EDs, and 34.8% (n=17 718/50 867) of patients experienced this care. Remaining analyses were restricted to patients ≥16 years. Among admitted patients, 68.0% (IQR 40.9%-83.9%) of ED LOS was waiting for an inpatient bed. Older (OR 1.01 per year of age, 95% CIs 1.01 to 1.01) and socioeconomically deprived patients (OR 0.99 per decile less deprived, 95% CIs 0.98 to 1.00) had higher odds of experiencing escalation area care. 60.6% (n=11, 563/19,051) of admitted patients experienced escalation area care, associated with a 22% longer hospital LOS (95% CIs 8 to 40%). Each extra hour of escalation area care was associated with increased 28-day mortality (OR 1.06, 95% CIs 1.01 to 1.20); a number needed to harm of 68 (95% CIs 13 to 417) for every additional 4 hours. Of admitted patients who died within 28 days, 54.2% (n=682/1258) had experienced escalation areas. Escalation area care affected over a third of ED patients and the majority of admitted patients. It disproportionately affected older and socioeconomically deprived patients. It was associated with a longer hospital LOS. Longer times in escalation areas were associated with higher 28-day mortality, although residual confounding cannot be excluded. ISRCTN-The UK's Clinical Study Registry (ref: ISRCTN16396025).",
+"doi": "10.1136/emermed-2026-215941",
+"keywords": [
+"Emergency Medicine",
+"clinical governance",
+"emergency care systems",
+"management"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43199150/",
+"impactScore": 48
+},
+{
+"pmid": "43198660",
+"title": "Eosinophilic Bronchiectasis: Clinical Outcomes from the Bronchiectasis and Nontuberculous Mycobacteria Research Registry.",
+"authors": [
+"Maselli DJ",
+"Brunton AE",
+"Choate R",
+"Jakharia K",
+"Korah-Sedgwick M",
+"Miller BE",
+"Solomon GM",
+"McGinniss J",
+"Park J",
+"Yates J",
+"Mayer B",
+"Aksamit TR",
+"Metersky ML",
+"Restrepo MI"
+],
+"journal": "Chest",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-16",
+"abstract": "Elevated blood eosinophil counts (BEC) may identify a bronchiectasis endotype with distinct clinical characteristics. To describe the prevalence and clinical characteristics of eosinophilic bronchiectasis with and without nontuberculous mycobacteria (NTM) using the United States (US) Bronchiectasis and NTM Research Registry (BRR). We conducted a cross-sectional analysis of patients enrolled in the BRR. Clinical characteristics were summarized for patients with (BEC ≥300 cells/μL) and without (BEC <300 cells/μL) an eosinophilic endotype. Associations of eosinophilia (≥300 cells/μL) with exacerbations (≥1 vs none) and FEV1 % predicted were assessed using unadjusted and multivariable modified Poisson and linear regression, respectively. Clinical characteristics were compared by NTM status. 2,122 patients were included in the study, of which 400 (18.9%) had an eosinophilic endotype. Patients with an eosinophilic endotype had worse lung function (FEV1 70.9 vs. 75.7% predicted, p <0.001), more frequent exacerbations (44.5 vs. 37.3%, p = 0.008), and more likely to report respiratory symptoms. The eosinophilic endotype was not associated with exacerbation risk in unadjusted (RR 1.18; 95% CI 0.99-1.40) or adjusted analyses (RR 0.97; 95% CI 0.78-1.20). However, eosinophilia was associated with lower FEV1 % predicted in both unadjusted (mean difference -4.75; 95% CI -7.54 to -1.95) and adjusted analyses (mean difference -3.68; 95% CI -6.56 to -0.82). Among patients with an eosinophilic endotype and NTM diagnosis status, there were no differences in exacerbations or lung function. Eosinophilic bronchiectasis was identified in approximately one of every five patients in the BRR and was associated with greater symptom burden and impaired lung function. Among eosinophilic patients, NTM infection was associated with increased dyspnea but not differences in lung function or exacerbations. These findings support further investigation of eosinophilic bronchiectasis as a potentially treatable endotype.",
+"doi": "10.1016/j.chest.2026.11.047",
+"keywords": [
+"Bronchiectasis",
+"eosinophilic bronchiectasis",
+"eosinophilic endotype",
+"exacerbations",
+"nontuberculous mycobacteria"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43198660/",
+"impactScore": 48
 },
 {
 "pmid": "43197927",
@@ -191,7 +445,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197927/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43197709",
@@ -234,7 +488,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43197708",
@@ -270,7 +524,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197708/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43196802",
@@ -306,7 +560,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196802/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43196790",
@@ -334,7 +588,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196790/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43196754",
@@ -374,7 +628,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196754/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43190729",
@@ -397,7 +651,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190729/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43190728",
@@ -421,7 +675,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190728/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43193352",
@@ -450,7 +704,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43193352/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43192624",
@@ -486,7 +740,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192624/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43192623",
@@ -519,7 +773,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192623/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43192622",
@@ -556,7 +810,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192622/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43192621",
@@ -585,7 +839,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192621/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43191873",
@@ -618,7 +872,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191873/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43191224",
@@ -669,7 +923,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191224/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43191151",
@@ -690,7 +944,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191151/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43186846",
@@ -712,7 +966,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186846/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43186845",
@@ -734,7 +988,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186845/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43188307",
@@ -758,7 +1012,7 @@
 "Comment"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43188307/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43186916",
@@ -794,7 +1048,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186916/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43186844",
@@ -817,7 +1071,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186844/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43186174",
@@ -850,7 +1104,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186174/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43186172",
@@ -894,7 +1148,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186172/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43186163",
@@ -920,7 +1174,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186163/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43186123",
@@ -953,7 +1207,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186123/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43184751",
@@ -978,7 +1232,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184751/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43183703",
@@ -1006,7 +1260,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43183703/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43183681",
@@ -1033,7 +1287,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43183681/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43183655",
@@ -1061,7 +1315,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43183655/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43180103",
@@ -1093,7 +1347,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43180103/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43173487",
@@ -1119,7 +1373,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43173487/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43172355",
@@ -1162,7 +1416,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43172355/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43165000",
@@ -1185,7 +1439,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43165000/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43164999",
@@ -1209,7 +1463,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43164999/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43164998",
@@ -1232,7 +1486,38 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43164998/",
-"impactScore": 44
+"impactScore": 43
+},
+{
+"pmid": "43198419",
+"title": "Age- and animal-specific patterns of dog and cat bites in US emergency departments, 2003-2025.",
+"authors": [
+"Zhang J",
+"Hassan MT",
+"Boroumand S"
+],
+"journal": "The American journal of emergency medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-10",
+"abstract": "Dog and cat bites are common causes of emergency department (ED) presentations, yet national patterns of injury distribution, infection risk, and age-specific characteristics are not fully understood. We characterized dog and cat bite injuries presenting to US EDs across age groups and animal types. We performed a retrospective, survey-weighted analysis of the National Electronic Injury Surveillance System (NEISS) database from 2003 through 2025. Bites were identified by whole-word narrative keyword searches with manual validation. Encounters were stratified into pediatric (0-17 years), adult (18-64 years), and geriatric (≥65 years) groups. Design-based tests with Bonferroni correction compared groups, and survey-weighted logistic regression evaluated factors associated with documented infection. Of 9544 encounters (weighted national estimate 388,128), 8713 (88.8%) were dog bites and 831 (11.2%) were cat bites. Pediatric patients had the highest proportion of head/neck injuries (34.5%), reaching 64.3% among children aged 0-5 years. The proportion of cat bites increased with age (2.6%, 14.0%, and 24.5%), as did documented infection (1.2%, 4.4%, and 8.6%); admission was most frequent among geriatric patients (5.7%). Cat bites predominantly involved the upper extremity (82.1% vs 45.5% of dog bites) and were associated with higher odds of documented infection (OR 7.60, 95% CI 5.77-10.03), as was geriatric age (OR 1.48, 95% CI 1.04-2.11). Dog and cat bite injuries presenting to US EDs demonstrate distinct age- and animal-specific patterns. Young children sustain head and neck injuries, mostly from dogs, whereas older adults have the highest proportion of cat bites, which carry a higher risk of infection, and may warrant heightened vigilance in the ED.",
+"doi": "10.1016/j.ajem.2026.12.018",
+"keywords": [
+"Animal bites",
+"Cat bites",
+"Dog bites",
+"Emergency department",
+"Geriatrics",
+"Pediatrics",
+"Wound infection"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43198419/",
+"impactScore": 42
 },
 {
 "pmid": "43166820",
@@ -1265,7 +1550,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43166820/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43166819",
@@ -1287,7 +1572,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43166819/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43166793",
@@ -1339,7 +1624,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43166793/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43166792",
@@ -1376,7 +1661,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43166792/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43165285",
@@ -1408,7 +1693,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43165285/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43165256",
@@ -1472,7 +1757,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43165256/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43165227",
@@ -1509,452 +1794,6 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43165227/",
-"impactScore": 43
-},
-{
-"pmid": "43158838",
-"title": "Thick secretions and suboptimal airway humidification in mechanically ventilated patients: treating the symptom or the source?",
-"authors": [
-"Lellouche F",
-"Wilkes AR",
-"Branson RD"
-],
-"journal": "Intensive care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "editorial",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.4187/respcare.02523",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Editorial"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158838/",
-"impactScore": 43
-},
-{
-"pmid": "43158837",
-"title": "Pharmacotherapy expertise in the intensive care unit: a European Society of Intensive Care Medicine position paper.",
-"authors": [
-"McKenzie CA",
-"ESICM Pharmacology Expertise in the ICU Writing Group",
-"ESICM Executive Committee"
-],
-"journal": "Intensive care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "editorial",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.1007/s00134-025-07794-4",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Editorial"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158837/",
-"impactScore": 43
-},
-{
-"pmid": "43160292",
-"title": "Reply to: \"Elapsed time alone achieves event-level discrimination similar to a published ROSC prediction model, but not cycle-level discrimination\".",
-"authors": [
-"Huang CH",
-"Wang C",
-"Sung CW"
-],
-"journal": "Resuscitation",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.1016/j.resuscitation.2026.111427",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43160292/",
-"impactScore": 42
-},
-{
-"pmid": "43160291",
-"title": "Pre-intensive care unit location and survival to hospital discharge among patients admitted to the intensive care unit after in-hospital cardiac arrest: a nationwide registry study in Japan.",
-"authors": [
-"Takano H",
-"Inokuchi R",
-"Maeda A",
-"Doi K"
-],
-"journal": "Resuscitation",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "In-hospital cardiac arrest (IHCA) is associated with high mortality, and survival reportedly varies according to the IHCA location, partly because of varying nurse-to-patient ratios and monitoring capabilities. Focusing on the high-dependency unit (HDU), an intermediate unit between the operating room and general ward, we investigated whether a stepwise relationship exists between the treatment intensity at the IHCA location and survival. This retrospective cohort study used the Japanese Intensive care PAtient Database (April 2015-March 2024). Adults emergently admitted to intensive care units (ICUs) after cardiac arrest in general wards, HDUs, or operating rooms were included. The primary outcome was survival to hospital discharge, compared across pre-ICU locations by using generalized estimating equations with adjustment for patient and hospital characteristics and accounting for within-hospital clustering. Among 433,661 ICU admissions, 5,397 adults met the inclusion criteria: 4,197 from general wards, 331 from HDUs, and 869 from operating rooms. The corresponding crude survival rates were 39.0% (95% confidence interval [CI], 37.5-40.5), 45.3% (95% CI, 40.0-50.7), and 55.8% (95% CI, 52.5-59.1). After adjustment, this stepwise pattern persisted in the point estimates, with adjusted odds ratios of 1.18 (0.89-1.56) for HDUs and 1.60 (1.37-1.88) for operating rooms compared to general wards. Survival rates of patients admitted to the ICU after IHCA increased stepwise across the pre-ICU locations, being lowest for general wards, intermediate for HDUs, and highest for the operating room. The pre-ICU location of IHCAs may reflect differences in patient characteristics, monitoring, and resuscitation capacity.",
-"doi": "10.1016/j.resuscitation.2026.111424",
-"keywords": [
-"Heart Arrest",
-"High-Dependency Unit",
-"Intensive Care Units",
-"JIPAD",
-"Survival Rate"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43160291/",
-"impactScore": 42
-},
-{
-"pmid": "43160290",
-"title": "Spatial effects of drone delivery of automated external defibrillators across urban, rural and regional contexts.",
-"authors": [
-"Song C",
-"Dennis M",
-"Bray J",
-"Burns B",
-"Evens T",
-"Claesson A",
-"Sukkarieh S",
-"Moylan E"
-],
-"journal": "Resuscitation",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Rapid defibrillation is critical to survival from out-of-hospital cardiac arrest (OHCA). Drone delivery of automated external defibrillators (AEDs) may shorten the time to defibrillator arrival, but the geographical settings in which drones outperform road ambulance, and the magnitude of any time savings, are not well understood. We modelled five New South Wales regions of varying settlement size and topography, using Census resident populations as potential patients. Defibrillator delivery times by road ambulance and by drone (using international medical drone specifications) were compared under two dispatch strategies: 1) from the nearest ambulance base or hospital and 2) only from the nearest hospital. Outcomes were population coverage, the population reached by drone at least 3 minutes sooner, and the mean time saved in this population. Sensitivity to the 3-minute threshold was tested. Among residents reached by drone at least 3 minutes sooner, mean time savings ranged from 5.6 - 12.8 minutes. The population coverage shows a trade-off between absolute reach and proportional benefit. Drone benefit was greatest in mountainous and coastal terrain and was sensitive to dispatch strategy in some regions. Benefits were observed in all regions regardless of the time advantage threshold. Drone delivery may reduce time to defibrillator arrival across urban, regional and rural settings. The magnitude of benefit depends on both the built environment (residential density and road network) and the natural environment (terrain and geographic features).",
-"doi": "10.1016/j.resuscitation.2026.111426",
-"keywords": [
-"Drone",
-"GIS",
-"cardiac arrest",
-"defibrillator",
-"healthcare equity"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43160290/",
-"impactScore": 42
-},
-{
-"pmid": "43159597",
-"title": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion.",
-"authors": [
-"Jansen JO",
-"Stephens SW",
-"Goldstein B",
-"Mansfield T",
-"Sloan SR",
-"Suen A",
-"Xu S",
-"Joseph B",
-"Holcomb JB",
-"TAP Study Group, Birmingham, Alabama"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Injured, bleeding patients predicted to require a large-volume transfusion are often coagulopathic. Early empiric administration of concentrated coagulation factors may reduce mortality. The aim of this study was to investigate the efficacy and safety of 4-Factor Prothrombin Complex Concentrate (PCC) in trauma patients predicted to require a large-volume transfusion. This double-blind, randomized, placebo-controlled large simple trial was conducted between 28 March 2023 and 30 September 2024. Patients were intravenously administered either 2000 IU (for patients weighing, or estimated to weigh, <75 kg) or 3000 IU (≥75 kg) of PCC, or placebo. The primary outcome was mortality at 6 hours. Secondary outcomes were 24-hour mortality, 30-day/in-hospital mortality, the requirement for surgical or interventional radiology procedures to stop bleeding, and the safety of PCC. The trial was stopped early due to lower-than-expected overall mortality and lower-than-expected enrollment. Of 868 patients (PCC: 432; placebo: 436), the median (interquartile range) were: age 36 (26-53) years, injury severity score 29 (17-38), and systolic blood pressure 99 (80-123) mmHg at admission. In the PCC arm, 31/432 (7.2%) patients died within 6 hours of randomization versus 18/436 (4.1%) in the placebo arm (primary outcome). The estimated difference between placebo and PCC, under the prespecified Bayesian logistic regression model, was -2.8% (95% credible interval, -5.8% to 0.1%). The posterior probability of a mortality difference >0 was 3.1% at 6 hours, 3.0% at 24 hours, and 1.4% at 30 days. There were no differences in the numbers of patients with multiorgan failure, acute respiratory distress syndrome, or thromboembolic events. Acute kidney injury requiring renal replacement therapy was more common in the PCC arm (relative risk, 1.82; 95% confidence interval, 1.17 to 2.83). In trauma patients predicted to require a large-volume transfusion, early empiric use of PCC increased mortality and acute kidney injury compared with placebo. Level I.",
-"doi": "10.1097/TA.0000000000005259",
-"keywords": [
-"Trauma",
-"prothrombin complex concentrate",
-"transfusion"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159597/",
-"impactScore": 42
-},
-{
-"pmid": "43159220",
-"title": "An adapted American College of Cardiology and American Heart Association guideline for preoperative echocardiogram identifies trauma patients at highest risk of perioperative cardiac events after urgent orthopedic and spine surgery.",
-"authors": [
-"Power AD",
-"Carroll HL",
-"Pawar OS",
-"Moore PJ",
-"Rushing AP",
-"Ross JT",
-"Cleveland, Ohio"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Transthoracic echocardiography (TTE) is widely used for preoperative risk assessment in patients with urgent orthopedic and spine injuries but may contribute to costly delays in care with limited value. We evaluated the impact of the 2024 American College of Cardiology and American Heart Association (ACC/AHA) guidelines for perioperative risk assessment, adapted for a trauma population. We adapted the 2024 ACC/AHA guidelines to define indications for preoperative TTE in trauma patients ≥50 years old who require urgent surgery for long-bone, pelvis, or spine fractures. Guidelines were applied retrospectively to stable adults admitted to a level 1 trauma center from 2020 to 2024 who had preoperative TTE and operative repair within one week. A total of 1608 patients were evaluated. Of these, 204 (12.7%) patients had preoperative TTE and met inclusion criteria. Half (101) were deemed guideline-concordant. Guideline-concordant TTEs were more likely to be abnormal (50% vs. 31%, p = 0.01), and patients with guideline-concordant TTEs had significantly higher rates of unplanned intensive care unit admission (13% vs. 1%, p = 0.0006), 30-day mortality (11% vs. 3%, p = 0.03), and a composite \"any complication\" (34% vs. 14%, p = 0.0013). Of seven patients with nonconcordant TTEs and major perioperative complications, one had an abnormal TTE showing a known condition. Of three mortalities in the nonconcordant group, all had a normal echo and a noncardiac cause of death. Adapted ACC/AHA guidelines identify injured patients at highest risk of perioperative cardiac complications after urgent orthopedic and spine surgery. Few patients with an abnormal TTE underwent further cardiac testing, and rarely did patients require further meaningful preoperative intervention. Therapeutic/Care Management; Level III.",
-"doi": "10.1302/0301-620X.101B9.BJJ-2019-0295.R1",
-"keywords": [
-"Echocardiogram",
-"TTE",
-"cardiac risk assessment",
-"preoperative",
-"trauma"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159220/",
-"impactScore": 42
-},
-{
-"pmid": "43159199",
-"title": "Response to letter to the editor: Advancing precision in acute spinal trauma: A multidimensional approach to prehospital care, coagulation, outcomes and imaging.",
-"authors": [
-"Teuben MPJ",
-"Moore HG",
-"Pape HC"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.25259/JOO_57_2026",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159199/",
-"impactScore": 42
-},
-{
-"pmid": "43159198",
-"title": "Multiple organ dysfunction trajectory phenotypes after severe trauma are associated with distinct immune profiles and outcomes.",
-"authors": [
-"Ding H",
-"Cox M",
-"Qiu Q",
-"Mirabadi N",
-"Bobrovnikov D",
-"Gerbino K",
-"Scherler K",
-"Walters KA",
-"O'Keefe G",
-"Brakenridge SC"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Traditional organ dysfunction classifications after severe trauma rely on binary categories [eg, chronic critical illness (CCI) versus rapid recovery], which likely oversimplify the true heterogeneity of postinjury organ dysfunction trajectories and their underlying immune-biologic drivers. We hypothesized that severely injured trauma patients demonstrate multiple, distinct organ dysfunction phenotypes distinguished by unique immune signatures. We performed a prospective, longitudinal, observational cohort study of severely injured trauma patients at high risk for multiple-organ dysfunction at a single Level 1 trauma center. Organ dysfunction was quantified daily for 28 days, death, or discharge using a trauma-specific modified Sequential Organ Failure Assessment (mSOFA) score excluding the neurologic subdomain to isolate systemic organ dysfunction from traumatic brain injury. We used group-based trajectory modeling to identify longitudinal mSOFA phenotypes. Plasma immune protein trajectories were compared across phenotypes using mixed-effects models with time interaction. Sixty-nine patients were enrolled. Trajectory modeling identified five mSOFA phenotypes (c1-c5) with differences in resuscitation requirements, shock severity, and 28-day mortality, but not baseline demographics, injury severity, or early physiologic parameters. The phenotypes revealed organ dysfunction heterogeneity not fully captured by CCI/rapid recovery classification. Forty of 92 measured immune markers showed phenotype-differentiated trajectories (false discovery rate <0.1). The most fulminant phenotype (c5) was distinguished by IL-17C, CXCL5, and CXCL6, implicating epithelial-barrier and neutrophil-trafficking mechanisms. The phenotype with highest CCI incidence (c3) was distinguished by rising CXCL9, ARTN, and TWEAK, implicating Th1 polarization and tissue-inflammation/repair signaling. The clinically distinct, older-age phenotype (c4) carried the largest differentiating signature (29 proteins), spanning renal injury/repair, endothelial activation, and adaptive lymphocyte modulation. Organ dysfunction after severe trauma is more biologically heterogeneous than traditional clinical classifications suggest. Distinct mSOFA trajectory phenotypes correspond to distinct immune signatures, supporting separable pathobiology rather than a single axis of injury severity, with implications for phenotype-targeted precision immunomodulatory approaches in critical illness. Prognostic/Epidemiological; Level III.",
-"doi": "10.1097/TA.0000000000005272",
-"keywords": [
-"Multiple organ dysfunction",
-"chronic critical illness",
-"immune proteomics",
-"trajectory phenotypes",
-"trauma"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159198/",
-"impactScore": 42
-},
-{
-"pmid": "43159120",
-"title": "Empiric versus goal-directed calcium repletion in trauma resuscitation: A response to \"Calcium in trauma resuscitation: Transfusion volume or measurement-guided replacement?\".",
-"authors": [
-"Rajesh A",
-"Limon D",
-"Jenkins D"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.1097/TA.0000000000005281",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159120/",
-"impactScore": 42
-},
-{
-"pmid": "43159046",
-"title": "Early but not late tranexamic acid protects the microcirculation in shock: a microfluidic study.",
-"authors": [
-"Diebel LN",
-"Liberati DM",
-"Zorkot DA",
-"Detroit, Michigan"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Tranexamic acid (TXA) reduces trauma-hemorrhage mortality when given early, but administration after three hours worsens outcomes. This study evaluated the unestablished temporal effects of TXA on the microcirculation during trauma-hemorrhagic shock, assessing whether early administration protects while late administration causes adverse microvascular effects. Human umbilical vein endothelial cell (HUVEC) monolayers in microfluidic channels were exposed to physiological control or pathophysiologic hypoxia/reoxygenation and epinephrine (HR+epi) conditions. TXA (150 µM) was administered at 1 hour (early) or 6 hours (late). Endothelial glycocalyx (EG) thickness, syndecan-1 (Syn-1) shedding, tPA/PAI-1 activity, and fibrin deposition were quantified using labeled perfused whole blood. uPA and soluble uPA receptor (suPAR) expression was quantified to evaluate the localized, cell-mediated fibrinolytic response under shear stress. Baseline HUVECs showed robust EG thickness and minimal shedding. Acute 1-hour HR+epi stimulation degraded the EG layer, accelerated Syn-1 shedding, induced a profibrinolytic shift (increased tPA, crashed PAI-1), and elevated fibrin deposition. Early TXA intervention successfully rescued the microvasculature, preserving EG thickness, suppressing shedding, and normalizing tPA/PAI-1 activities to baseline. Prolonged 6-hour HR+epi exposure caused sustained EG thinning and high fibrin coverage. Late TXA intervention ablated residual tPA activity but drove a rebound in PAI-1 activity. This late shift failed to restore EG thickness or suppress Syn-1 shedding. Instead, it triggered a paradoxical, surge in fibrin deposition, yielding the highest area coverage observed across all experimental groups. Urokinase levels peaked at 6 hours. in both TXA and non-TXA groups. However, there was no detectable uPA activity. Early TXA protects microcirculation from hyper-reactive degradation, shedding, and fibrin accumulation. Conversely, late TXA administration fails to preserve the endothelial barrier and suggests a prothrombotic microenvironment characterized by exacerbated fibrin deposition. Not applicable (basic-science study).",
-"doi": "10.1097/TA.0000000000005264",
-"keywords": [
-"Tranexamic acid",
-"microfluidics",
-"trauma-hemorrhagic shock"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159046/",
-"impactScore": 42
-},
-{
-"pmid": "43158840",
-"title": "Correction: Diagnosis: the forgotten ICU procedure.",
-"authors": [
-"Contou D"
-],
-"journal": "Intensive care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.1007/s00134-026-08688-9",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Published Erratum"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158840/",
-"impactScore": 42
-},
-{
-"pmid": "43158839",
-"title": "The path towards precision transfusion medicine in critical care: focus on patient physiology, not only on study populations. Authors' reply.",
-"authors": [
-"Pène F",
-"Vigneron C",
-"Azoulay E"
-],
-"journal": "Intensive care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.1056/NEJMoa010307",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158839/",
-"impactScore": 42
-},
-{
-"pmid": "43158831",
-"title": "Primary care follow-up and 30-day readmission after trauma and acute care surgery hospitalizations: a nationwide study of Medicaid beneficiaries.",
-"authors": [
-"Guorgui JG",
-"Arnow K",
-"Keegan G",
-"Wang S",
-"Chen P",
-"Wagner TH",
-"Knowlton LM",
-"Stanford, California"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Readmission after hospitalization for trauma or emergency general surgery (EGS), whether managed operatively or nonoperatively, is common, costly, and frequently preventable. We examined whether postdischarge primary care provider (PCP) follow-up is associated with 30-day readmission in a national cohort of adult Medicaid beneficiaries. This was a retrospective cohort study using the 2016 to 2019 Transformed Medicaid Statistical Information System (T-MSIS) Analytic Files of adults aged 18 to 64 years hospitalized for trauma or EGS with at least one PCP visit in the 12 months before admission. The exposure was PCP follow-up within 30 days of discharge, modeled as time-varying; the primary outcome was 30-day readmission. Adjusted associations were estimated using multivariable Cox proportional hazards models adjusting for demographics, comorbidity, prior primary care use, length of stay, operative intervention, critical care use, discharge disposition, and state. Sensitivity analyses adjusted for surgeon follow-up, included patients without prior PCP visits, modeled trauma (adding Injury Severity Score) and EGS separately, and used a 7-day landmark. Among 322,269 patients (25.7% trauma, 74.3% EGS), 44.0% had a PCP visit within 30 days of discharge. Unadjusted 30-day readmission was lower with postdischarge PCP follow-up (trauma: 3.8% vs. 11.8%; EGS: 5.8% vs. 15.0%; both p<0.001). In adjusted analysis, PCP follow-up was independently associated with a lower readmission hazard (adjusted hazard ratio [aHR] 0.86; 95% CI: 0.80-0.92; p<0.001), with no significant difference between trauma and EGS patients (interaction aHR 1.05; 95% CI: 0.99-1.12; p=0.13). Results were consistent across sensitivity analyses, including the 7-day landmark analysis (aHR 0.83; 95% CI: 0.75-0.93). In a national Medicaid cohort, PCP follow-up after trauma or EGS hospitalization was independently associated with lower 30-day readmission. Care transition strategies that ensure these patients can obtain timely primary care follow-up after discharge represent an opportunity to reduce readmissions among this vulnerable patient population. Prognostic/Epidemiological; Level III. Retrospective cohort study.",
-"doi": "10.1097/TA.0000000000005268",
-"keywords": [
-"Medicaid",
-"Primary care",
-"emergency general surgery",
-"readmission",
-"trauma"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158831/",
-"impactScore": 42
-},
-{
-"pmid": "43158724",
-"title": "Where we come from and what we carry forward: Reflections on a surgical life.",
-"authors": [
-"Kaups KL",
-", Fresno, California"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.1097/TA.0000000000005248",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158724/",
-"impactScore": 42
-},
-{
-"pmid": "43158718",
-"title": "Accuracy of noninvasive systolic blood pressure measurements: implications for damage-control resuscitation.",
-"authors": [
-"Schmitzberger F",
-"Tiba MH",
-"Piehl M",
-"Cannon JW",
-"Gurney J",
-"Yazer MH",
-"O'Byrne H",
-"Oldham K",
-"Napolitano LM",
-"Ward KR",
-"Ann Arbor, Michigan"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Systolic blood pressure (SBP) is a critical hemodynamic measurement used to guide acute trauma patient management during damage-control resuscitation (DCR). This includes its use as a transfusion trigger, to guide permissive hypotension, and in managing traumatic brain injury. However, an increasing body of evidence indicates that current noninvasive methods to measure SBP, when compared with intra-arterial blood pressure, have limits of agreement (LoA) that are too wide for critical decision-making and may result in potential limitations when interpreting clinical trauma trials that rely on SBP as entry criteria or resuscitation endpoints. We performed a literature review of studies comparing various noninvasive blood pressure monitoring methods to invasive intra-arterial blood pressure in which Bland-Altman analysis of bias and 95% LoA are reported. Across all noninvasive oscillometric blood pressure measurement studies, when compared with intra-arterial blood pressure, the SBP mean difference (bias) varied in range between -15 mm Hg and +12 mm Hg with LoA ranging from -65 mm Hg to +59 mm Hg. Across all continuous noninvasive methods (finger volume-clamp devices, pulse-transit/wave time, pulse deconvolution, and arterial tonometry) when compared with intra-arterial blood pressure, the SBP bias varied from -20 mm Hg to +8 mm Hg with LoA ranging from -60 mm Hg to +42 mm Hg. When compared with intra-arterial blood pressure monitoring, SBP measured by all examined noninvasive blood pressure measurement technologies have 95% LoA that are likely outside the range required for critical decision-making in trauma patients as a transfusion trigger, to accurately calculate shock index, to practice permissive hypotension, or to manage traumatic brain injury. These results would prevent such reported SBP values from being used with confidence as they relate to current DCR practices. New regulatory guidance should be considered as well as new technologies developed to accurately measure SBP in the acute phases of trauma care.",
-"doi": "10.1097/TA.0000000000005280",
-"keywords": [
-"Blood transfusion",
-"damage-control resuscitation",
-"oscillometric blood pressure",
-"systolic blood pressure"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158718/",
 "impactScore": 42
 },
 {
@@ -1985,7 +1824,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186527/",
-"impactScore": 40
+"impactScore": 39
 },
 {
 "pmid": "43186524",
@@ -2017,7 +1856,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186524/",
-"impactScore": 40
+"impactScore": 39
 },
 {
 "pmid": "43179661",
@@ -2048,42 +1887,103 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43179661/",
-"impactScore": 38
+"impactScore": 37
 },
 {
-"pmid": "43164431",
-"title": "Prehospital Emergency Care in Nepal - Challenges and Opportunities: A Scoping Review.",
+"pmid": "43204742",
+"title": "Physical Activity Patterns Measured with Accelerometry Among Paramedics at a North Carolina Emergency Medical Services Agency.",
 "authors": [
-"Bhattarai HK",
-"Barone-Adesi F",
-"Bhatt A",
-"Hubloue I"
+"Supples MW",
+"Snavely AC",
+"Ashburn NP",
+"Stopyra JP",
+"Moore JB",
+"Mahler SA",
+"Fanning J"
 ],
-"journal": "Prehospital and disaster medicine",
+"journal": "Prehospital emergency care",
 "journalTier": 2,
 "journalSJR": null,
-"articleType": "review",
-"pubDate": "2026-12-10",
-"abstract": "Prehospital Emergency Care (PEC) is a critical component of the health care system, yet it remains under-developed in Nepal. Despite the formalization of ambulance services in 2011, the system faces significant barriers, including a shortage of trained personnel and poorly equipped ambulances. This paper analyzes the existing structure of PEC in Nepal, and identifies systemic challenges and opportunities for a resilient health system. This study utilized a scoping review, following the Arksey and O'Malley methodological framework. A systematic search was performed across Google Scholar, PubMed, NepJOL, NepMed, ScienceDirect, CINAHL, EMBASE, and SCOPUS databases, and government documents for published reports of PEC in Nepal using a database-tailored search strategy. Data were extracted, charted, and synthesized using thematic analysis. After screening, a total of 29 articles were selected. The themes identified across the 29 studies were the current scenario of PEC in Nepal; human resources and training; governance and coordination; and future opportunities. The review highlighted that PEC in Nepal is largely used as a \"transport-only\" model and only a small fraction is equipped with Basic Life Support and trained health personnel. Studies have reported that patients receiving prehospital care ranged between 13.3% and 29.4%. Despite existing legal frameworks for emergency health services, the PEC system fails to meet the needs of the people with high out-of-pocket costs and service inequities. Emerging opportunities of Helicopter Emergency Medical Services (HEMS), public-private partnerships, and integration of Female Community Health Volunteers (FCHVs) as first responders are expected to be effective in Nepal. The transformation of a \"neglect model\" to an integrated Emergency Medical Services (EMS) system requires a dedicated governing agency. Key recommendations include nation-wide implementation of an emergency number, training of Emergency Medical Technicians (EMTs), upgrading existing ambulance facilities, and adoption of a public-private partnership model. Investing in lay responder training and low-cost technological innovations represents a powerful strategy to reduce the burden on PEC.",
-"doi": "10.1017/S1049023X26109261",
-"keywords": [
-"Ambulance Services",
-"Emergency Medical Services",
-"Helicopter Emergency Medical Services",
-"Prehospital Emergency Care Nepal"
-],
-"meshTerms": [
-"Nepal",
-"Humans",
-"Emergency Medical Services"
-],
+"articleType": "original",
+"pubDate": "2026-12-17",
+"abstract": "Emergency medical services (EMS) clinicians often do not achieve guideline recommended moderate and vigorous physical activity (MVPA; ≥150 min per week). However, objective physical activity data in this population are limited. We investigated physical activity patterns among EMS clinicians using accelerometry. We conducted a prospective, observational cohort study among paramedics from a North Carolina third-service EMS agency from 2023 to 2024. Included paramedics actively performed 9-1-1 response patient care. Participants with dual public safety roles (e.g., firefighter) were not included. We collected self-reported demographics and anthropometrics; shift time was recorded from agency records. Participants continuously wore an ActivPAL 4 micro accelerometer on the midline anterior dominant thigh for 7 days, with a minimum valid continuous wear period of 4 days. We describe shift lengths using mode and range, and on-shift burden as median and interquartile range (IQR) proportion of total wear time. The primary outcome was MVPA minutes per 24-h period, described using median and IQR overall, off-shift and on-shift. The key secondary outcome was awake total sedentary time per 24-h period, described similarly. The 10 participants were a median age of 31.0 years (IQR 27.2-34.0) and 70% (7/10) were female. The ActivPAL was worn a median of 6 days (IQR 5-7, range 4-7). Most shifts were 12 h (range 5-48 h). The median proportion of wear time spent on-shift was 32% (IQR 20-36%). The overall median MVPA time was 14.2 min per 24-h period (IQR 8.1-18.2 min). The median MVPA off- and on-shift was 10.9 min per 24-h period (IQR 7.7-25.9) and 8.5 min per 24-h period (IQR 7.8-12.5 min), respectively. The median total sedentary time overall, off-shift, and on-shift was 10.8 h per 24-h period (IQR 10.1-12.2 h), 8.9 h per 24-h period (IQR 7.7-10.6 h), and 13.6 h per 24-h period (IQR 11.5-14.1 h), respectively. MVPA time was below guideline recommended duration and sedentary time was high with a pattern toward less activity and higher total sedentary time during on-shift periods. Further investigation is needed to describe the objective physical activity patterns of EMS clinicians, their association with shift burden, and plausible interventions.",
+"doi": "10.1080/10903127.2026.2757208",
+"keywords": [],
+"meshTerms": [],
 "pubTypes": [
-"Journal Article",
-"Scoping Review",
-"Review"
+"Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43164431/",
-"impactScore": 38
+"url": "https://pubmed.ncbi.nlm.nih.gov/43204742/",
+"impactScore": 35
+},
+{
+"pmid": "43199865",
+"title": "Peripheral perfusion index at first medical contact and clinical outcomes in patients with ST-elevation myocardial infarction.",
+"authors": [
+"Ahmadzai O",
+"Kaya FB",
+"Özakın E",
+"Acar N",
+"Karakılıç ME",
+"Çanakçı ME",
+"Murat S",
+"Bilgin M"
+],
+"journal": "BMC emergency medicine",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-16",
+"abstract": "ST-elevation myocardial infarction (STEMI) carries a risk of in-hospital mortality of 5-10%, rising to over 50% in cardiogenic shock. The peripheral perfusion index (PI), a non-invasive pulse oximetry-derived surrogate of peripheral circulatory tone, may enable rapid bedside risk stratification in the emergency department (ED). This single-center, prospective, observational cohort study enrolled consecutive adult patients with STEMI undergoing emergency coronary angiography. PI was measured within 5 min of ED arrival. The primary outcome was 24-hour all-cause mortality; secondary outcomes were 30-day mortality and the decision for coronary artery bypass grafting (CABG). Receiver operating characteristic (ROC) analysis (DeLong 95% confidence intervals [CIs]) and bootstrap evaluation of the data-derived PI cutoff (< 1.20) were performed; associations were estimated with Firth penalized logistic regression (PI alone and adjusted for age and reduced ejection fraction [EF < 50%]). Of 167 patients, 35 (20.9%) had PI < 1.20. Mortality was 6.6% at 24 h (25.7% vs. 1.5% with low vs. normal PI) and 12.0% at 30 days; 23 (13.8%) had a CABG decision. In Firth regression, PI < 1.20 was associated with 24-hour mortality (OR 8.86, 95% CI 1.97-55.1, p = 0.004) and 30-day mortality (OR 15.4, 95% CI 4.49-66.4, p < 0.001) after adjustment for age and reduced EF; estimates were imprecise. AUCs (DeLong) were 0.907 (95% CI 0.827-0.988), 0.930 (0.882-0.979), and 0.925 (0.885-0.965) for 24-hour mortality, 30-day mortality, and the CABG decision, respectively; PI exceeded initial troponin and pro-B-type natriuretic peptide (pro-BNP) for mortality (p < 0.05) and all comparators for the CABG decision (p < 0.001), without significant differences from shock index or lactate for mortality. In this cohort, a low initial PI was associated with 24-hour and 30-day mortality, including after adjustment for age and reduced EF, and with the CABG decision. Given few events and a data-derived cutoff, findings are exploratory. PI may serve as a rapid bedside early-warning indicator of severe illness in STEMI; its added value and role in triage require multicenter confirmation.",
+"doi": "10.3390/jcm10173920",
+"keywords": [
+"Cardiogenic shock",
+"Emergency department",
+"Perfusion index",
+"Pulse oximetry",
+"Risk stratification",
+"ST-elevation myocardial infarction"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43199865/",
+"impactScore": 34
+},
+{
+"pmid": "43199661",
+"title": "Clinical efficacy of modified minimally invasive paratenon-preserving suture-bridge technique combined with early weight-bearing for acute Achilles tendon rupture.",
+"authors": [
+"Zhu Y",
+"Liu J",
+"Zheng G",
+"He G",
+"Shang R",
+"Zhong C",
+"Chu S",
+"Wang S"
+],
+"journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-16",
+"abstract": "This study aims to introduce the technique and clinical outcomes of modified minimally invasive paratenon-preserving suture-bridge technique combined with early weight-bearing for acute achilles tendon rupture (AATR). A total of 25 patients received this modified surgical technique, with full weight-bearing initiated within 3 days postoperatively. Evaluations at the final follow-up included calf circumference, ankle range of motion (ROM), heel-rise height, Achilles Tendon Total Rupture Score (ATRS), American Orthopaedic Foot & Ankle Society Ankle Hindfoot Scale (AOFAS-AH), Visual Analogue Scale (VAS) and patient satisfaction. The mean follow-up duration was 21.24 ± 6.06 months (range, 12-32 months). Mean side-to-side differences were 0.71 ± 0.76 cm in calf circumference, 2.60 ± 4.22° in ankle dorsiflexion, 0.20 ± 0.71° in plantarflexion, and 5.05 ± 7.28% in heel-rise height. The excellent and good rates of functional outcomes ranged from 96% to 100%. The mean ATRS, AOFAS-AH and VAS scores were 94.56 ± 8.46, 98.72 ± 2.99 and 0.20 ± 0.50, respectively; the mean patient satisfaction score was 4.48 ± 0.73. All patients returned to routine daily activities and work. No sural nerve injury or wound infection occurred. Only one patient developed mild local soft-tissue irritation around the knotless anchor site. Patients reported low VAS scores and high ATRS and AOFAS-AH scores at the final follow-up. The modified minimally invasive paratenon-preserving suture-bridge technique combined with early weight-bearing provides favorable clinical outcomes and a low complication rate.",
+"doi": "10.1007/s00402-022-04535-w",
+"keywords": [
+"Achilles tendon rupture",
+"Early weight-bearing",
+"Minimally invasive",
+"Outcomes",
+"Paratenon"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43199661/",
+"impactScore": 34
 },
 {
 "pmid": "43197802",
@@ -2114,7 +2014,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197802/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43197665",
@@ -2149,7 +2049,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197665/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43197364",
@@ -2173,7 +2073,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197364/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43196846",
@@ -2210,7 +2110,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196846/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43196250",
@@ -2241,7 +2141,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196250/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43196231",
@@ -2276,7 +2176,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196231/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43194520",
@@ -2305,7 +2205,63 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43194520/",
-"impactScore": 35
+"impactScore": 34
+},
+{
+"pmid": "43148028",
+"title": "Beyond the Chatbot: Artificial Intelligence in Paramedic Education.",
+"authors": [
+"Schröder T",
+"Ehlers JP",
+"Thal S",
+"Burisch C",
+"Sellmann T"
+],
+"journal": "Prehospital emergency care",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-16",
+"abstract": "Artificial intelligence, and large language models in particular, are increasingly visible in health professions education, including paramedic and emergency medical services training. The pertinent question is no longer whether artificial intelligence will be used in paramedic education, but how it can be integrated in ways that support learner competence without substituting for sound pedagogy. This Education and Practice article presents a narrative, practice-oriented synthesis for paramedic educators, drawing on resuscitation education guidelines, peer-reviewed studies of generative artificial intelligence in health professions education, relevant evidence from emergency medicine and resuscitation education, and references from the German-language article on which this manuscript is based. Literature selection was narrative and purposive rather than systematic. We focus on education and training, not clinical decision-making or active patient care, with responsibility remaining with human educators. We identify four domains in which artificial intelligence may offer educational value for paramedic education: scenario variation for prehospital simulation, structured debriefing, adaptive preparation for oral and practical examinations, and educator-side preparation of teaching materials and literature updates. Claims should be tempered for artificial intelligence translation and pill-identification applications, which are better framed as teaching prompts about communication and medication safety than as unsupervised field tools. Persistent risks include hallucination, bias, opaque data handling, and displacement of effortful learning. Artificial intelligence will neither replace paramedic education nor automate clinical judgment. Used as a tool, not as an authority, it may extend the reach of simulation, individualize practice, and support educators. The decisive variable is pedagogy, not software.",
+"doi": "10.1080/10903127.2026.2765890",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43148028/",
+"impactScore": 34
+},
+{
+"pmid": "43199811",
+"title": "Research landscape of consciousness scoring systems and computed tomography in traumatic brain injury: a bibliometric analysis.",
+"authors": [
+"Matre S",
+"Muraleedharan M",
+"Jadhav S"
+],
+"journal": "International journal of emergency medicine",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "review",
+"pubDate": "2026-12-16",
+"abstract": "Consciousness scoring systems, including the Glasgow Coma Scale (GCS) and the Full Outline of UnResponsiveness (FOUR) score, and computed tomography (CT)-based classifications are widely used in the assessment of traumatic brain injury (TBI). The literature in which these tools appear together has not been described quantitatively. To evaluate global research trends, influential contributors, collaboration networks, and thematic patterns concerning consciousness scoring systems and CT in TBI. Scopus was searched in October 2026 for articles and reviews published between 2015 and 2025 in which TBI, consciousness or neurological scoring-system, and CT terms co-occurred. Of 5,344 records identified, 3,326 met the eligibility criteria after screening by two authors, with disagreements resolved by a third author (human studies, all languages; pediatric studies, case reports and non-article document types excluded). The study is reported following the BIBLIO guideline. Indicators included annual output (with a regression-based growth rate), citations, authors, institutions, source journals, countries, country co-authorship and keyword co-occurrence. Country co-authorship and keyword co-occurrence networks were created with VOSviewer (version 1.6.20). The 3,326 documents (2,853 articles, 473 reviews) received 82,698 citations (mean 24.86 per document). Annual output rose from 178 documents in 2015 to 464 in 2025, an estimated 9.2% per year (95% CI 7.5-10.9). World Neurosurgery (169 documents) and Journal of Neurotrauma (147) were the most productive sources, and Geoffrey T. Manley was the most productive author (96 documents). The United States (1,105; 33.2%), China (526; 15.8%) and the United Kingdom (284; 8.5%) contributed the most documents; 21.5% of documents involved authors from more than one country. The keyword map included 23 keywords in four clusters (prognosis and outcome measures; hemorrhage and hematoma terms; subdural, subarachnoid and epidural hemorrhage with traffic accident; neuroimaging and concussion). Research output on consciousness scoring systems and CT in TBI increased steadily between 2015 and 2025 and is concentrated in a small group of countries, institutions and journals. These findings describe publication patterns and do not indicate the prognostic performance of any scoring system; because the search required only co-occurrence of terms, interpretation is limited to the literature retrieved.",
+"doi": "10.1016/S1474-4422(19)30232-7",
+"keywords": [
+"Bibliometric analysis",
+"Computed tomography",
+"FOUR score",
+"Glasgow coma scale",
+"Scientometrics",
+"Traumatic brain injury"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article",
+"Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43199811/",
+"impactScore": 33
 },
 {
 "pmid": "43192979",
@@ -2341,7 +2297,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192979/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43192066",
@@ -2374,7 +2330,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192066/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43191868",
@@ -2409,7 +2365,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191868/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43191863",
@@ -2443,7 +2399,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191863/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43191862",
@@ -2478,7 +2434,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191862/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43191855",
@@ -2501,7 +2457,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191855/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43191854",
@@ -2532,7 +2488,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191854/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43190970",
@@ -2564,7 +2520,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190970/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43188611",
@@ -2598,7 +2554,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43188611/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43187971",
@@ -2637,7 +2593,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43187971/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43044057",
@@ -2682,7 +2638,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43044057/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43125515",
@@ -2722,7 +2678,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125515/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43125514",
@@ -2754,7 +2710,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125514/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43125513",
@@ -2789,7 +2745,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125513/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43125512",
@@ -2827,7 +2783,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125512/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43125511",
@@ -2869,7 +2825,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125511/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43184891",
@@ -2898,7 +2854,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184891/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43184748",
@@ -2922,7 +2878,7 @@
 "articleType": "original",
 "pubDate": "2026-12-14",
 "abstract": "Early surgical hip fracture treatment is associated with improved outcomes; however, the optimal time threshold remains debatable. In Germany, a Federal Joint Committee (G-BA) regulation mandates surgery within 24 h. This study evaluates outcomes after surgery within 24 or after 24 h while highlighting non-surgical complications. We conducted a registry-based cohort study using data from the Registry for Geriatric Trauma (AltersTraumaRegister DGU®, ATR-DGU) between 2022 and 2024. Hip fracture patients ≥ 70 years who underwent surgery were included. Pathologic, peri-implant, periprosthetic fractures, and surgeries performed > 72 h after admission were excluded. Outcomes from patients treated within ≤ 24 and > 24 h were compared. Baseline differences were adjusted. Primary outcomes were in-hospital non-surgical complications (including delirium, urinary tract infections, acute kidney injury, and pneumonia) and mortality. Secondary outcomes included re-surgeries and 120-day follow-up outcomes. Of 39,239 patients included, 33,117 (84.4%) underwent surgery within 24 h. Patients treated after 24 h presented higher rates of non-surgical complications (45.97% versus 38.03%; p < 0.001) and in-hospital mortality (7.72% versus 4.89%; p < 0.001). Delayed surgery remained independently associated with increased non-surgical complications, intensive care unit transfers, and in-hospital mortality. At the 120-day follow-up, delayed surgery was associated with higher mortality, while complication and re-surgery rates did not differ significantly. Hip fracture surgery within 24 h was associated with significantly lower rates of non-surgical complications and mortality. These findings support current guideline recommendations for early surgical intervention and highlight evaluation of large-scale registry data for real-world outcomes.",
-"doi": "10.1007/s00590-024-03997-5",
+"doi": "10.1016/S0140-6736(20)30058-1",
 "keywords": [
 "Frailty",
 "Geriatric trauma",
@@ -2934,7 +2890,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184748/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43184739",
@@ -2965,7 +2921,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184739/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43184724",
@@ -2998,46 +2954,27 @@
 "Volar plate osteosynthesis",
 "Wrist"
 ],
-"meshTerms": [],
+"meshTerms": [
+"Humans",
+"Bone Screws",
+"Fracture Fixation, Internal",
+"Radius Fractures",
+"Prospective Studies",
+"Bone Plates",
+"Female",
+"Ultrasonography",
+"Wrist Fractures",
+"Male",
+"Middle Aged",
+"Adult",
+"Aged"
+],
 "pubTypes": [
-"Journal Article"
+"Journal Article",
+"Comparative Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184724/",
-"impactScore": 33
-},
-{
-"pmid": "43182158",
-"title": "Effectiveness of Simple Body-Pressure Redistribution Devices on Disaster Cardboard Beds: A Randomized Crossover Trial.",
-"authors": [
-"Hashiba R",
-"Shimizu M",
-"Ito Y",
-"Kayukawa S",
-"Uno A",
-"Izumi K",
-"Wakatsuki T",
-"Koyama S"
-],
-"journal": "Prehospital and disaster medicine",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "Cardboard beds used in evacuation shelters have limited pressure-redistribution capacity and may increase the risk of sacral pressure injuries. Therefore, practical pressure-redistribution strategies using readily available shelter materials are needed. The aim of this study is to evaluate the effects of simple overlays on sacral pressure redistribution, user comfort, and caregiver-rated ease of assisted turning on a cardboard bed. This single-center, five-period, randomized crossover study was conducted in a controlled laboratory setting. Thirty-three healthy adults were evaluated under five bedding conditions: (A) cardboard bed only, (B) blanket, (C) bath towel, (D) bubble wrap, and (E) bath-towel-plus-blanket. Peak sacral interface pressure and sacral contact area were measured twice, each after 10 seconds in the supine position under each condition, and analyzed using linear mixed-effects models. Subjective ratings and caregiver-rated ease of assisted turning were assessed using a 10-point linear rating scale and analyzed using the Friedman test with Bonferroni-adjusted pairwise comparisons. Participants were randomized to 33 unique measurement sequences. Outcome assessors were not informed of the randomized sequence in advance; however, blinding to the current bedding condition was not feasible. All participants completed all five conditions, and no adverse events occurred. Bedding condition was significantly associated with peak sacral interface pressure and sacral contact area (both P < 0.001). Compared with Condition A, all overlay conditions significantly reduced peak interface pressure and increased sacral contact area (all adjusted P < 0.001). The mean (SD) peak interface pressure was 187.8 (SD = 26.1) mmHg under Condition A, whereas the lowest values were observed under Condition C and Condition D at 93.4 (SD = 26.1) and 92.5 (SD = 18.6) mmHg, respectively. The mean (SD) sacral contact area was 74.6 (SD = 18.6) pixels under Condition A, whereas the largest values were observed under Condition C and Condition B at 93.0 (SD = 18.7) and 92.6 (SD = 19.0) pixels, respectively. Subjective ratings were significantly higher under almost all overlay conditions than under Condition A. Caregiver-rated ease of assisted turning was significantly higher under Condition A than under all overlay conditions. During short-term laboratory testing in healthy young adults, overlays made from blankets, bath towels, and bubble wrap improved sacral pressure redistribution and user comfort on cardboard beds but reduced caregiver-rated ease of assisted turning.",
-"doi": "10.1017/S1049023X26109297",
-"keywords": [
-"Bedding and Linens",
-"Emergency Shelter",
-"Nursing Care",
-"Patient Positioning",
-"Pressure Ulcer"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43182158/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43181991",
@@ -3069,7 +3006,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181991/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43181032",
@@ -3108,7 +3045,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181032/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43181031",
@@ -3145,7 +3082,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181031/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43173343",
@@ -3175,7 +3112,46 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43173343/",
-"impactScore": 32
+"impactScore": 31
+},
+{
+"pmid": "43198415",
+"title": "Discriminative performance of predictors for mortality in severe traumatic brain injury: A multicenter Dutch cohort study.",
+"authors": [
+"Ryalino C",
+"van der Naalt J",
+"Berger-Estilita J",
+"Bossers SM",
+"Bloemers FW",
+"den Hartog D",
+"van Lieshout EMM",
+"Hoogerwerf N",
+"Loer SA",
+"Schwarte LA",
+"Schober P",
+"Absalom AR"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-12",
+"abstract": "Accurate early prognostication following severe traumatic brain injury (TBI) remains a major clinical challenge. Multiple prognostic scores have been developed to guide clinical decision-making and risk stratification, but direct comparisons between models in a single, well-characterised cohort are limited. We compared 14 established prognostic scores and models using the Dutch multicentre BRAIN-PROTECT cohort. Patients with an initial Glasgow Coma Scale (GCS) score > 8, prehospital cardiopulmonary resuscitation, or referral to centres without complete outcome ascertainment were excluded. The primary and secondary outcomes were 24-hour and 30-day all-cause mortality, respectively. Discrimination was assessed using the area under the receiver operating characteristic curve (AUC). Pairwise comparisons were performed using the DeLong test among patients with both scores and the corresponding outcome available, with Holm-Bonferroni adjustment for multiple testing. Of 2589 patients, 1817 met the inclusion criteria, and 1704 had known mortality outcomes. Mortality was 16.0% at 24 h and 32.8% at 30 days. Model-specific AUCs ranged from 0.571 (RTS) to 0.854 (IMPACT) for 24-hour mortality and from 0.533 (RTS) to 0.907 (IMPACT) for 30-day mortality. IMPACT, Rotterdam CT, MOST, and Helsinki CT demonstrated relatively high discrimination for 24-hour mortality, whereas IMPACT, CRASH, MOST, and Rotterdam CT had the highest AUCs for 30-day mortality. Discriminative performance varied considerably across prognostic instruments. Although multivariable and CT-based models generally demonstrated higher AUCs than traditional trauma scores, differences in predictor availability and analytic populations limit definitive model rankings. Simpler clinical scores, particularly GCS-P, retained meaningful discrimination for early mortality.",
+"doi": "10.1016/j.injury.2026.113996",
+"keywords": [
+"Mortality",
+"Multicentre studies",
+"Predictive value of tests",
+"Prognosis",
+"Risk assessment",
+"Traumatic brain injuries"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43198415/",
+"impactScore": 30
 },
 {
 "pmid": "43186526",
@@ -3212,7 +3188,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186526/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43186521",
@@ -3243,7 +3219,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186521/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43179346",
@@ -3270,7 +3246,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43179346/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43170860",
@@ -3293,7 +3269,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170860/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43188256",
@@ -3330,7 +3306,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43188256/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43186525",
@@ -3362,7 +3338,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186525/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43186522",
@@ -3390,7 +3366,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186522/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43170975",
@@ -3440,7 +3416,7 @@
 "Multicenter Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170975/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43170951",
@@ -3469,7 +3445,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170951/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43170859",
@@ -3501,7 +3477,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170859/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43170810",
@@ -3553,7 +3529,7 @@
 "Comparative Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170810/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43062363",
@@ -3583,7 +3559,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43062363/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43164142",
@@ -3604,7 +3580,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43164142/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43171032",
@@ -3646,7 +3622,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171032/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43192344",
@@ -3674,7 +3650,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192344/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43173368",
@@ -3732,7 +3708,7 @@
 "Observational Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43173368/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43167127",
@@ -3758,7 +3734,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43167127/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43165123",
@@ -3805,7 +3781,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43165123/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43165122",
@@ -3838,7 +3814,41 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43165122/",
-"impactScore": 29
+"impactScore": 28
+},
+{
+"pmid": "43164431",
+"title": "Prehospital Emergency Care in Nepal - Challenges and Opportunities: A Scoping Review.",
+"authors": [
+"Bhattarai HK",
+"Barone-Adesi F",
+"Bhatt A",
+"Hubloue I"
+],
+"journal": "Prehospital and disaster medicine",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-10",
+"abstract": "Prehospital Emergency Care (PEC) is a critical component of the health care system, yet it remains under-developed in Nepal. Despite the formalization of ambulance services in 2011, the system faces significant barriers, including a shortage of trained personnel and poorly equipped ambulances. This paper analyzes the existing structure of PEC in Nepal, and identifies systemic challenges and opportunities for a resilient health system. This study utilized a scoping review, following the Arksey and O'Malley methodological framework. A systematic search was performed across Google Scholar, PubMed, NepJOL, NepMed, ScienceDirect, CINAHL, EMBASE, and SCOPUS databases, and government documents for published reports of PEC in Nepal using a database-tailored search strategy. Data were extracted, charted, and synthesized using thematic analysis. After screening, a total of 29 articles were selected. The themes identified across the 29 studies were the current scenario of PEC in Nepal; human resources and training; governance and coordination; and future opportunities. The review highlighted that PEC in Nepal is largely used as a \"transport-only\" model and only a small fraction is equipped with Basic Life Support and trained health personnel. Studies have reported that patients receiving prehospital care ranged between 13.3% and 29.4%. Despite existing legal frameworks for emergency health services, the PEC system fails to meet the needs of the people with high out-of-pocket costs and service inequities. Emerging opportunities of Helicopter Emergency Medical Services (HEMS), public-private partnerships, and integration of Female Community Health Volunteers (FCHVs) as first responders are expected to be effective in Nepal. The transformation of a \"neglect model\" to an integrated Emergency Medical Services (EMS) system requires a dedicated governing agency. Key recommendations include nation-wide implementation of an emergency number, training of Emergency Medical Technicians (EMTs), upgrading existing ambulance facilities, and adoption of a public-private partnership model. Investing in lay responder training and low-cost technological innovations represents a powerful strategy to reduce the burden on PEC.",
+"doi": "10.1017/S1049023X26109261",
+"keywords": [
+"Ambulance Services",
+"Emergency Medical Services",
+"Helicopter Emergency Medical Services",
+"Prehospital Emergency Care Nepal"
+],
+"meshTerms": [
+"Nepal",
+"Humans",
+"Emergency Medical Services"
+],
+"pubTypes": [
+"Journal Article",
+"Scoping Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43164431/",
+"impactScore": 28
 },
 {
 "pmid": "43164119",
@@ -3872,7 +3882,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43164119/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43167601",
@@ -3903,7 +3913,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43167601/",
-"impactScore": 28
+"impactScore": 27
 },
 {
 "pmid": "43165045",
@@ -3942,804 +3952,99 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43165045/",
-"impactScore": 28
+"impactScore": 27
 },
 {
-"pmid": "43186523",
-"title": "Clinical pattern recognition in hand and wrist trauma for manner-of-injury determination: A prospective medicolegal study.",
+"pmid": "43201268",
+"title": "Psychiatric Comorbidity and Hospital Utilization Among Psychiatrically Hospitalized Youth With and Without PTSD.",
 "authors": [
-"Sobh ZK",
-"Balah MIF",
-"Elwakeel H",
-"Abdullah IMS",
-"Jalal CS",
-"Yassin M",
-"Abouarab MH"
+"Junewicz A",
+"Guo F",
+"Havens J",
+"Stein C"
 ],
-"journal": "Injury",
-"journalTier": 2,
+"journal": "Journal of child & adolescent trauma",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Determining the manner of injury is an important and challenging task facing clinicians and forensic medicine practitioners. Therefore, this medicolegal study outlined the distinctive features of accidental, assaultive, and self-inflicted hand and wrist injuries. This prospective observational cohort study included 205 patients with hand and wrist injuries who presented to the Emergency Department at Alexandria Main University Hospital, Alexandria, Egypt. Accidental injuries accounted for 58% of cases, followed by assaultive injuries (38%), with the remaining cases being self-inflicted injuries. When distinguishing assaultive from accidental injuries, predictors of assaultive injuries included unemployment (OR = 2. 012, CI: 1. 026-3. 948), drug abuse (OR = 4. 458, CI: 2. 085-9. 533), injury with sharp instruments (OR = 40. 474, CI: 5. 431-301. 64), and cut injuries (OR = 52. 056, CI: 7. 000-387. 10). Additionally, assaultive injuries were predicted when affecting the right hand (OR = 1. 921, 95% CI: 1. 066-3. 461), wrist (OR = 2. 871, CI: 1. 304-6. 324), distal forearm (OR = 4. 023, CI: 2. 004-8. 076), or when multiple hand injuries were present (OR = 3. 810, CI: 1. 475-9. 838), especially if accompanied by other injuries (OR = 5.768, CI: 1.166-28.536). To differentiate self-inflicted from accidental injuries, predictors of self-inflicted hand injuries included age between 30 and 40 years (OR = 6.267, CI: 1.401 - 28.023), unemployment (OR = 5. 217, CI: 1. 157-23. 532), and drug abuse (OR = 5. 350, CI: 1. 135-25. 225). Moreover, self-inflicted injuries were associated with forearm injuries (OR = 10. 729, CI: 2. 334-49. 311), and nerve injuries (OR = 6.933, CI:1.566-30.698), particularly median nerve injury (OR = 11. 300, CI: 2. 170-58. 848). To distinguish assaultive from self-inflicted injuries, predictors included injury to the right hand (OR = 13. 22; CI: 1. 545-113. 113.124) and dorsum of the hand (OR = 9. 545; CI: 1. 120-81. 366). The current study proposed these predictors, which could be considered supplementary clinical indicators for identifying the manner of hand and wrist injuries.",
-"doi": "10.1016/j.injury.2026.113968",
+"pubDate": "2027-03-01",
+"abstract": "Psychiatrically hospitalized youth with posttraumatic stress disorder (PTSD) commonly exhibit complex, severe symptoms against a backdrop of developmental factors, yet the impact of age on the relationship between PTSD and their clinical outcomes has not been explored. We examined relationships among PTSD, psychiatric comorbidity, and hospital utilization in an open cohort of youth ages 3-17 on a specialized, trauma-informed inpatient child and adolescent psychiatry service. Across 3.25 years, we observed a substantially higher prevalence of PTSD diagnoses among youth ages 3-11 compared to those ages 12-17. Youth with PTSD were 3.04 times more likely to have 4 or more psychiatric diagnoses, their length of stay was 4.19 days longer, and they were 2.1 times more likely to be re-admitted to the hospital within 30 days compared to youth without PTSD. The association between PTSD and length of stay was substantially stronger among youth ages 8 - 11 compared to their younger and older counterparts. Overall, our results indicate PTSD influences clinical outcomes among psychiatrically hospitalized youth; how age shapes these associations warrants further exploration.",
+"doi": "10.1007/s40653-026-01032-9",
 "keywords": [
-"Assault",
-"Clinical Forensic Medicine",
-"Hand Trauma",
-"Plastic Surgery",
-"Self-inflicted Injuries"
+"Comorbidity",
+"Hospitalization",
+"PTSD",
+"Utilization",
+"Youth"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186523/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43201268/",
+"impactScore": 26
 },
 {
-"pmid": "43186520",
-"title": "Open tibia and fibula fractures as a marker of severe concomitant injuries in pedestrians struck by vehicles: A national trauma registry study.",
+"pmid": "43201201",
+"title": "Silenced by Culture and Emotion: Understanding Silence as a Culturally Embedded Process among Survivors of Child Sexual Abuse.",
 "authors": [
-"Hammerschlag J",
-"Jeroukhimov I",
-"Givon A",
-"Israel Trauma Group",
-"Muskal Y",
-"Hershkovitz Y"
+"Maharani CA",
+"Muslihati M",
+"Hotifah Y",
+"Setiyowati AJ"
 ],
-"journal": "Injury",
-"journalTier": 2,
+"journal": "Journal of child & adolescent trauma",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Pedestrians struck by vehicles (PSBV) frequently sustain lower extremity fractures, but the association of these fractures with severe concomitant injuries remains poorly characterized. We evaluated whether open tibia and fibula fractures identify PSBV patients at high risk of severe concomitant injuries. A retrospective cohort study of all adult PSBV patients recorded in a national trauma registry (1997-2024). Patients were stratified into three groups: open tibia and/or fibula fractures (OTFF), closed tibia and/or fibula fractures (CTFF), and no tibia or fibula fracture (NTFF). We compared ISS, severe concomitant injuries (AIS ≥3), operative interventions, in-hospital mortality, and hemodynamic parameters on admission. Among 26,658 patients, 1250 (4.7%) had OTFF, 4293 (16.1%) CTFF, and 21,115 (79.2%) NTFF. Only 8.9% of OTFF patients had an ISS of 1-8, compared with approximately 50% in the other groups, and 33.0% had an ISS > 15 (vs 20.5% in CTFF and 25.2% in NTFF). OTFF patients had higher rates of severe chest (20.0%), abdominal (8.9%), and pelvic (5.3%) injuries than both other groups, underwent more head, chest, and abdominal surgery, and had higher in-hospital mortality (8.6% vs 3.5% in CTFF and 5.0% in NTFF; all pairwise P < 0.05 after Bonferroni correction). The rate of severe traumatic brain injury in OTFF patients (15.8%) did not differ from that in CTFF patients (13.5%) and was lower than in NTFF patients (20.1%); nevertheless, approximately one in six OTFF patients sustained a severe traumatic brain injury. Most OTFF patients with severe concomitant injuries were normotensive on admission (81%). In PSBV, open tibia and fibula fractures identify a subgroup at high risk of severe concomitant injuries and in-hospital mortality. Hemodynamic stability on arrival does not exclude these injuries; these patients therefore warrant a high-risk trauma pathway with systematic multisystem evaluation to prevent under-triage.",
-"doi": "10.1016/j.injury.2026.113969",
+"pubDate": "2027-03-01",
+"abstract": "Childhood sexual abuse is a traumatic experience that often remains undisclosed for years, particularly within relational and culturally embedded contexts. Although silence is frequently understood as a barrier to disclosure, less attention has been given to how survivors themselves experience and make sense of silence as a multidimensional and context-dependent process. This study explored how adult survivors understand and experience silence following childhood sexual abuse in Indonesia. A qualitative study was conducted with 13 adult survivors. Data were generated through semi-structured interviews and analyzed using reflexive thematic analysis. Four themes were developed: (i) silence as social protection and fear of stigma; (ii) silence as shame, guilt, and self-blame; (iii) silence as spiritual and cultural meaning-making; and (iv) silence as relational negotiation and emotional attachment. Silence was experienced not simply as an inability or unwillingness to disclose, but as a complex process shaped by anticipated social consequences, internalized emotions, relational attachments, and spiritual and cultural meaning-making. Participants' accounts showed how silence could provide a sense of protection from stigma, relational disruption, and emotionally overwhelming consequences while simultaneously constraining opportunities for disclosure and support. These findings suggest that silence should not be understood solely as a disclosure deficit or as an inherently adaptive response, but as a context-dependent process through which survivors negotiate safety, relationships, emotions, and meaning. The study highlights the importance of trauma-informed and culturally responsive approaches that attend to the meanings surrounding survivors' silence without romanticizing or pathologizing it.",
+"doi": "10.1007/s40653-026-01036-5",
 "keywords": [
-"Concomitant injuries",
-"Injury severity",
-"Open tibia fracture",
-"Pedestrian trauma",
-"Trauma registry"
+"Childhood sexual abuse",
+"Culture",
+"Disclosure",
+"Meaning-making",
+"Reflexive thematic analysis",
+"Silence"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186520/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43201201/",
+"impactScore": 26
 },
 {
-"pmid": "43181140",
-"title": "Clinical triggers for pregnancy screening among female trauma patients in Cameroon.",
+"pmid": "43201186",
+"title": "Comparing Post-Earthquake Outcomes Among Adolescents Living with Families Versus Those in Residential Care.",
 "authors": [
-"Ramesh MK",
-"Touko AD",
-"Delon FND",
-"Oke R",
-"Juillard C",
-"Chichom AM",
-"Christie SA"
+"Erbay MF",
+"Karan P",
+"Karayağmurlu A",
+"Soylu N"
 ],
-"journal": "Injury",
-"journalTier": 2,
+"journal": "Journal of child & adolescent trauma",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Standard trauma care recommends pregnancy testing for females of reproductive age, yet many low-resource settings lack standardized screening protocols. We evaluated pregnancy testing practices and factors associated with screening among injured females of childbearing age in Cameroon. We analyzed Cameroon Trauma Registry data for female trauma patients aged 15-49 years presenting to ten hospitals between 2022 and 2024. Demographic and injury characteristics associated with urine pregnancy testing (UPT) recommendations were evaluated using multivariable logistic regression. Among 7527 trauma patients, 981 (13%) were females of reproductive age (median age 31 years, IQR 24-40). UPT was recommended in 3% (26/981) of patients and completed in 92% (24/26), representing 2.4% of eligible patients; 13% (3/24) of completed tests were positive. Married women were more likely to receive UPT recommendations (aOR 3.66, 95% CI 1.38-9.66), while prior healthcare engagement was associated with lower odds of testing (aOR 0.10, 95% CI 0.02-0.46). Injury characteristics and location were not associated with testing. Pregnancy screening was rare despite a 13% positivity rate among tested patients. Implementation of standardized screening protocols is warranted to improve identification of pregnant trauma patients and optimize care in resource-limited settings.",
-"doi": "10.1016/j.injury.2026.113978",
+"pubDate": "2027-03-01",
+"abstract": "This longitudinal study examined associations of post-traumatic stress disorder (PTSD) symptom severity and sleep quality with subsequent global functioning among earthquake-exposed adolescents in family and residential care settings. The baseline sample comprised 102 adolescents aged 10-17 years (48 living with their families and 54 in residential care); 76 completed the three-month follow-up. PTSD symptom severity and sleep quality were self-reported, and global functioning was clinician-rated. Regression and moderation models were fitted separately by caregiving setting. Exploratory pooled interaction models included adjustment for baseline covariates. In the home group, greater baseline PTSD symptom severity and poorer sleep quality were independently associated with poorer follow-up functioning. The PTSD symptom severity × sleep quality interaction was significant in the primary analysis but not after adjustment for baseline functioning. Neither predictor nor their interaction was significant in the residential care group. Adjusted pooled models detected no significant interactions involving caregiving setting. Post-traumatic symptoms and sleep quality may be relevant to subsequent functioning among adolescents living with their families. However, the pooled analyses did not establish differences in associations across caregiving settings. The moderation finding was not robust to adjustment for baseline functioning. Larger longitudinal studies are needed to clarify these relationships.",
+"doi": "10.1007/s40653-026-01037-4",
 "keywords": [
-"Cameroon",
-"Global surgery",
-"Low-resource settings",
-"Pregnancy screening",
-"Reproductive-age women",
-"Trauma",
-"Urine pregnancy test"
+"Adolescents",
+"Earthquake",
+"Global functioning",
+"Post-traumatic stress disorder",
+"Residential care",
+"Sleep quality"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43181140/",
-"impactScore": 28
-},
-{
-"pmid": "43180338",
-"title": "Anatomical severity and clinical risk in sternal fractures: The role of manubrial involvement and displacement.",
-"authors": [
-"Eryazğan MA",
-"Şeramet A"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Sternal fractures range from isolated low-risk injuries to markers of extensive thoracic trauma. The relationship between CT-defined fracture morphology, Thoracic Abbreviated Injury Scale (AIS), and observed clinical course remains incompletely defined. This retrospective single-center cohort included 352 patients with CT-confirmed traumatic sternal fractures treated between August 2016 and July 2026. The primary anatomical analyses examined the associations of manubrial involvement and fracture displacement with Thoracic AIS ≥ 3. Secondary analyses evaluated fracture complexity and mediastinal hematoma in relation to a composite complicated thoracic clinical course comprising thoracic injury-related ventilatory support, thoracic surgery, or severe paradoxical respiration. Patients without concomitant thoracic or major extrathoracic injuries were analyzed separately. Manubrial involvement was present in 125 patients (35.5%) and was associated with a greater concomitant thoracic injury burden. Thoracic AIS ≥ 3 occurred in 65.6% of patients with manubrial involvement versus 31.7% without it (p < 0.001), and manubrial involvement remained associated with Thoracic AIS ≥ 3 after adjustment for the other morphological variables (adjusted odds ratio [OR], 6.11; 95% confidence interval [CI], 3.47-10.75). Displacement ≥ 3 mm was the strongest morphological correlate of Thoracic AIS ≥ 3 (adjusted OR, 10.65; 95% CI, 5.09-22.27). Complicated thoracic course increased across displacement categories (<3 mm, 4.0%; 3-4.9 mm, 11.7%; ≥5 mm, 21.4%), while moderate/large mediastinal hematoma independently predicted complicated course (adjusted OR, 4.63; 95% CI, 1.61-13.34). Among 106 patients without concomitant injuries, 104 (98.1%) were classified as Thoracic AIS 2, yet none developed a complicated thoracic course or died. Manubrial involvement appears to mark a broader thoracic injury pattern, while displacement ≥ 3 mm is strongly associated with anatomical severity. Conversely, the benign course of fractures without concomitant injuries despite near-universal AIS 2 classification indicates that AIS should not be used alone as a surrogate for clinical risk in this subgroup.",
-"doi": "10.1016/j.injury.2026.113981",
-"keywords": [
-"Abbreviated Injury Scale",
-"Displacement",
-"Manubrium",
-"Mediastinal hematoma",
-"Sternal fracture",
-"Thoracic trauma"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43180338/",
-"impactScore": 28
-},
-{
-"pmid": "43179665",
-"title": "Association between prehospital tourniquet use and adverse events in civilian trauma patients.",
-"authors": [
-"Georges P",
-"Nguyen PA",
-"Marc K",
-"Emannuel R",
-"Oscar T"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Prehospital tourniquet use has become widespread in both civilian and military trauma care because of its effectiveness in controlling life-threatening extremity hemorrhage. However, concerns remain about potential complications, particularly with the increasing use of tourniquets by nonspecialists and the risk of prolonged ischemia. To evaluate the incidence of complications associated with prehospital tourniquet application and identify potential risk factors for adverse outcomes. We conducted a retrospective, two-center observational study at two Level I trauma centers in the Paris region between 2017 and 2024. Patients admitted for severe trauma who had received a prehospital tourniquet were included. The primary outcome was the rate of tourniquet-related complications, classified as severe or non-severe. Secondary outcomes included the appropriateness of tourniquet use, duration of ischemia, and factors associated with complications. Of 4411 trauma patients, 208 met the inclusion criteria. The overall complication rate was 8.7%, including 3 severe complications (1 death and 2 amputations). A high proportion of tourniquets (65.4%) were considered to have been applied inappropriately. The median ischemia duration was 90 min (interquartile range, 55-120). Significant associations were identified between complications and AIS score of > 3, appropriate tourniquet indication, and vasopressor use. Prehospital tourniquet use appears to be associated with a low complication rate, with most adverse events classified as non-severe. Despite the frequent inappropriate application of tourniquets, adverse events were uncommon. These findings emphasize the importance of early reassessment and optimization of tourniquet use rather than restricting its initial application.",
-"doi": "10.1016/j.injury.2026.113966",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43179665/",
-"impactScore": 28
-},
-{
-"pmid": "43179664",
-"title": "Fractures in motorcycle accidents: A nationwide cohort study from the Swedish Fracture Register.",
-"authors": [
-"Ota M",
-"Brüggemann A",
-"Wolf O"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Motorcycle accidents remain a major global cause of trauma-related morbidity and mortality. Previous studies, mostly from urban and warm-climate regions, report that lower extremity fractures are the most common injuries. This study aimed at describing the anatomical distribution, demographic characteristics, treatment patterns, and temporal trends of fractures sustained in motorcycle accidents in Sweden. We conducted a nationwide cohort study using prospectively collected data from the Swedish Fracture Register (SFR). Data on patients aged ≥ 18 years with motorcycle-related fractures sustained between January 2015 and September 2023 were extracted from the SFR. Variables analyzed included age, sex, date of injury, injury energy level, open fracture status, fracture location and segment, and treatment method for each fracture as the investigated entity. Descriptive statistics were used, and operative rates were calculated by anatomical region. A total of 10,546 fractures in 8194 patients were analyzed. The median age was 40 years (IQR 27-53), and 88.5% of fractures were sustained by men. Fracture occurrence peaked between 20 and 30 years. There was a second peak around 50 years for both men and women. More than half of the fractures were in the upper extremity, and the most common fracture locations were clavicle (15.8%), forearm (15.2%), hand (14.4%), tibia (12.2%), and foot (11.9%). Open fractures accounted for 5.9% of cases. Operative treatment was performed in 35.4% of all fractures, with the highest rates observed in femur (87.8%), tibia (62.5%), ankle (48.6%), acetabulum (48.0%), and in forearm (44.8%) fractures. Most fractures occurred between May and August, on Saturdays and Sundays. Motorcycle-related fractures in Sweden predominantly affected young and middle-aged males and occurred most frequently during weekends in the summer months. Upper extremity fractures were most common. One-third of all fractures were operatively treated, with the highest rates in the less common fractures of the acetabulum and lower extremities. These findings emphasize the importance of recognizing both the frequency and clinical severity of injuries in developing targeted preventive strategies. Seasonal pre-riding initiatives, including safety education and rider re-engagement programs, may help mitigate injury risks following prolonged periods of motorcycle inactivity.",
-"doi": "10.1016/j.injury.2026.113990",
-"keywords": [
-"Fracture distribution",
-"High-energy trauma",
-"Motorcycle accidents",
-"Swedish Fracture Register",
-"Treatment"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43179664/",
-"impactScore": 28
-},
-{
-"pmid": "43179663",
-"title": "Early hip fracture surgery in patients with residual direct oral anticoagulant activity: Safety and outcomes in a before-and-after study.",
-"authors": [
-"Gauthier T",
-"Benhamida H",
-"Bréget JM",
-"Couffin S",
-"Naline C",
-"Pujol N",
-"Bellik B",
-"Flaujac C",
-"Schaefer A"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Early surgery after hip fracture improves prognosis but may conflict with residual direct oral anticoagulant (DOAC) activity. Plasma thresholds used to guide surgical timing remain poorly validated and inconsistently applied. To evaluate the impact of a revised institutional protocol permitting hip fracture surgery without systematic delay for predefined DOAC concentration thresholds. Retrospective before-and-after study. Single-centre non-university general hospital, France. Before period: July 2022-July 2024; after period: July 2024-December 2025. 154 consecutive patients aged ≥ 65 years admitted for proximal femur fracture while receiving long-term DOAC therapy. During the before period, surgery was deferred until plasma DOAC concentrations fell below predefined thresholds (≤30 ng.ml⁻¹ for arthroplasty, ≤50 ng.ml⁻¹ for intramedullary nailing). During the after period, surgery was permitted irrespective of residual DOAC levels, except in cases of biological overdose (≥400 ng.ml⁻¹ for factor Xa inhibitors; ≥200 ng.ml⁻¹ for dabigatran). Primary outcome: incidence of perioperative red blood cell transfusion. time from admission to surgery, 90-day mortality, and major postoperative complications. Baseline characteristics were comparable between periods (48 vs 106 patients). The revised protocol was associated with a trend toward lower transfusion rates (adjusted OR 0.39, 95% CI 0.14-1.04, p = 0.06) and significantly shorter time to surgery (median 28.7 vs 49.4 h, p < 0.001). Ninety-day mortality (18.8% vs 16.0%) and major complications, including acute kidney injury and major adverse cardiovascular events, did not differ between periods. In a predefined subgroup analysis, surgery performed with residual DOAC levels > 100 ng.ml⁻¹ was not associated with a detectable increase in transfusion risk after adjustment, although confidence intervals were wide. Allowing timely hip fracture surgery despite residual DOAC activity was associated with a trend toward lower transfusion rates and significantly shorter surgical delays, without an apparent increase in mortality or major complications.",
-"doi": "10.1016/j.injury.2026.113967",
-"keywords": [
-"Before-and-after study",
-"Bleeding risk",
-"Blood transfusion",
-"Direct anticoagulant",
-"Geriatrics",
-"Hip fracture",
-"Perioperative management",
-"Surgical timing"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43179663/",
-"impactScore": 28
-},
-{
-"pmid": "43179662",
-"title": "Biomechanical comparison of three knotless anchor suture-bridge configurations for Achilles tendon rupture repair in fresh bovine Achilles tendon models.",
-"authors": [
-"Li F",
-"Xiao N",
-"Liu X",
-"Zhang J",
-"Xu F",
-"Wei S"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "The minimally invasive knotless anchor suture-bridge techniques, which do not require direct suturing of the tendon stumps, offer several configurations for repairing acute Achilles tendon ruptures. Which configuration is the most reliable for aggressive rehabilitation remains debatable. This study compared the biomechanical properties and strength of three configurations in fresh bovine Achilles tendon models. Twenty-seven fresh bovine Achilles tendons with attached calcaneus were transected 4 cm proximal to the calcaneal insertion and repaired with one of three different configurations (9 specimens per group): dual-suture/dual-anchor/parallel (DDP), dual-suture/single-anchor/V-shaped (DSV), and single-suture/single-anchor (SS). Each specimen underwent cyclic loading through four stages (250 cycles/stage at 0.6 Hz): 20-100 N, 20-200 N, 20-300 N, and 20-400 N. Gap formations and failure rates were recorded. Specimens surviving 1000 cycles underwent tensile testing at 25 mm/s to determine the ultimate failure load. All statistical analyses were performed using a Bayesian analysis. Posterior probabilities (PPs) were calculated for superiority. All specimens passed Stage 1 (20-100 N). During subsequent cyclic loading, the DSV and SS specimens failed, with median survival of approximately 580 and 300 cycles, respectively. Five DDP specimens (55.6%) survived all 1000 cycles, with a mean ultimate failure load of 552 ± 24 N (range: 521-584 N). Compared with DDP, survival time was 25% shorter for DSV and 70% shorter for SS (DSV: PP = 0.9993; SS: PP > 0.9999). At 100 N, the mean gap was 1.83 mm larger for DSV and 3.61 mm larger for SS than for DDP at the 100-N reference (intercept); from 100 to 300 N, gap progression was greater for DSV (+2.63 mm) and SS (+5.77 mm). All specimens reached critical gap formation (> 5 mm) by the 300-N stage. A Bayesian Weibull survival model demonstrated that the proximal locking suture-bridge repair using knotless anchors provides adequate initial mechanical stability. The DDP configuration provides the strongest biomechanical stability, followed by the DSV, while the SS demonstrates the lowest stability. However, all specimens exceeded the critical gap at 300 N, indicating that passive dorsiflexion restriction remains necessary in the early stage.",
-"doi": "10.1016/j.injury.2026.113971",
-"keywords": [
-"Achilles tendon",
-"Biomechanical study",
-"Knotless anchor",
-"Repair",
-"Suture-bridge",
-"Tendon biomechanics"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43179662/",
-"impactScore": 28
-},
-{
-"pmid": "43173386",
-"title": "Modification and empirical characterisation of the Lund outcome set for evaluation of triage - a reference standard for retrospective triage evaluation: a multicentre observational study.",
-"authors": [
-"Johansson A",
-"Forberg JL",
-"Ekwall A",
-"Ekelund U"
-],
-"journal": "BMC emergency medicine",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Triage systems assign priority to patients on arrival at the Emergency Department (ED), but no universally accepted reference standard defines which patients should have received high priority. Triage systems have therefore been evaluated with different outcomes. The Lund Outcome Set for Evaluation of Triage (LOSET) is a reference standard for retrospective triage evaluation, developed through expert consensus. It labels a visit as time-critical (LOSET-positive) retrospectively if the patient visit contains any of 49 outcomes. The aim of this study was to modify LOSET so that it can be implemented with standard clinical data sources available across healthcare systems. We systematically modified LOSET by eliminating redundancies and ensuring implementability with standard coding practices. Implementation was tested using 624 909 ED visits (two exclusions), in 2017 and 2018 at eight Swedish EDs. To examine whether the modified LOSET (mLOSET) outcomes captured genuine ED-level time-criticality, we assessed the association between mLOSET status and short-term death or ICU admission. We then characterized associations between mLOSET and commonly used triage outcomes including 7-day and 30-day mortality, hospital admission, and resource usage using risk ratios. LOSET was reduced to 36 from 49 outcomes creating mLOSET. mLOSET excluding death/ICU admission was strongly associated with death/ICU admission (risk ratio 34.3). mLOSET identified seven times more time-critical patients than death/ICU admission alone (54.7 versus 7.5 per 1 000 visits). mLOSET-positive patients had higher risk of outcomes used as reference standards in earlier triage evaluations: a risk ratio of 40.4 for 7-day mortality, 13.4 for 30-day mortality and 3.8 for hospital admission, with 8-fold higher median costs. Diagnostic and intervention codes combined with laboratory values captured 93.5% of mLOSET-positive cases. Systematic modification of the expert-derived LOSET yielded an implementable 36-outcome composite that captured time critical conditions using routinely available clinical data. The modified LOSET was strongly associated with outcomes used in earlier triage evaluations while markedly expanding case identification, supporting its use as a reference standard for triage evaluation.",
-"doi": "10.1097/PEC.0000000000001287",
-"keywords": [
-"Composite outcome",
-"Electronic health records",
-"Emergency department",
-"Outcome assessment",
-"Retrospective cohort",
-"Triage",
-"Triage evaluation"
-],
-"meshTerms": [
-"Aged",
-"Female",
-"Humans",
-"Male",
-"Middle Aged",
-"Emergency Room Visits",
-"Emergency Service, Hospital",
-"Reference Standards",
-"Retrospective Studies",
-"Sweden",
-"Triage",
-"Adolescent",
-"Young Adult",
-"Adult",
-"Empirical Research"
-],
-"pubTypes": [
-"Journal Article",
-"Observational Study",
-"Multicenter Study"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43173386/",
-"impactScore": 28
-},
-{
-"pmid": "43171851",
-"title": "Efficacy of rh-EGF combined with kangfuxin liquid on wound healing and scar formation in pediatric maxillofacial soft tissue trauma.",
-"authors": [
-"Sun F",
-"Zhang B"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "This investigation aims to evaluate the individual and combined therapeutic roles of rh-EGF and Kangfuxin Liquid in wound repair, scar development, and cosmetic outcomes among pediatric patients sustaining maxillofacial soft tissue injuries, while also considering their influence on facial aesthetics and pediatric psychological well-being. We conducted a prospective randomized controlled study involving 152 pediatric patients who had open maxillofacial soft tissue injuries. These children received treatment at our hospital during the period from January through June 2025. Using random assignment, all participants were divided into four equal clusters, each containing 38 individuals. The four clusters received the following regimens: rh‑EGF gel for cluster A, Kangfuxin Liquid for cluster B, a combination of rh‑EGF gel plus Kangfuxin Liquid for cluster C, and conventional dressings for cluster D. Following standardized procedures including debridement, hemostasis, and layered closure, each group received its designated topical regimen; outcomes included wound healing time, VSS, POSAS, aesthetic VAS scores, satisfaction rate and adverse complications. Group C, which received the combination therapy, showed significantly shorter times for wound closure and other healing-related outcomes (all P < 0.001). At 7 days, 14 days, and 3 months, this group also had lower VSS and POSAS scores at each time point. Moreover, the combination group attained better aesthetic VAS scores and higher levels of caregiver satisfaction. All groups experienced few adverse events, and between-group comparisons revealed no statistically meaningful differences (P > 0.05). Combining rh-EGF with Kangfuxin Liquid yields marked acceleration of wound healing, shortens the repair period, lessens scar formation, and boosts cosmetic satisfaction. This approach also offers dependable safety, thereby meriting widespread clinical adoption.",
-"doi": "10.1016/j.injury.2026.113983",
-"keywords": [
-"Kangfuxin Liquid",
-"Pediatric maxillofacial region",
-"Rh-EGF",
-"Scar",
-"Wound healing"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171851/",
-"impactScore": 28
-},
-{
-"pmid": "43171849",
-"title": "The relationship of thoracic inlet morphology and the scapulothoracic angle with scapular fractures in high-energy trauma.",
-"authors": [
-"Ferhatlar ME",
-"Koca Y",
-"Ulgen MA",
-"Ak A",
-"Bozan O",
-"Kalkan A"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "The aim of this study is to evaluate the relationship of thoracic inlet morphology and the scapulothoracic angle with scapular fractures in patients who underwent chest CT following high-energy trauma. This retrospective case-control study included 118 patients with scapular fractures and 118 trauma controls without scapular fractures who underwent chest CT after high-energy blunt trauma. Controls were selected from the same institutional trauma population and were frequency matched to the case group by age, sex, and mechanism of injury at an overall 1:1 control-to-case ratio. Thoracic inlet anteroposterior diameter, transverse diameter, thoracic inlet area, and right and left scapulothoracic angles were obtained from chest CT images. ISS and associated injuries were recorded in both groups. The groups had identical joint distributions of age, sex, and injury mechanism. There were no significant differences between the groups in the anteroposterior diameter, transverse diameter, and area of the thoracic inlet (p = 0.137, p = 0.214, and p = 0.760, respectively). No statistically significant between-group differences were observed in the right and left scapulothoracic angle values (p = 0.346 and p = 0.854, respectively). No significant difference was found between the scapulothoracic angle values on the fracture side and the contralateral side (p = 0.421). The most common fracture type was a body fracture, and the most common mechanism of injury was a motorcycle accident. In this retrospective case-control study, thoracic inlet measurements and scapulothoracic angle values were not statistically significantly associated with scapular fracture in this sample. Their potential biomechanical relevance remains uncertain.",
-"doi": "10.1016/j.injury.2026.113989",
-"keywords": [
-"Computed tomography",
-"Scapular fracture",
-"Scapulothoracic angle",
-"Thoracic inlet"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171849/",
-"impactScore": 28
-},
-{
-"pmid": "43171848",
-"title": "Short-term immobilization combined with early rehabilitation versus immobilization alone for acute grade I-II ankle sprains: An open-label randomized clinical trial.",
-"authors": [
-"Dezfooli ST",
-"Afshar OY",
-"Valipour AM",
-"Rezaei M",
-"Naderkhani M",
-"Lasfer C",
-"Javan A"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Acute lateral ankle sprain is one of the most common musculoskeletal injuries seen in emergency and orthopedic settings. Whether patients recover faster with strict immobilization or with early, structured rehabilitation remains debated, particularly for mild-to-moderate (grade I-II) injuries. To compare the effectiveness of short-term immobilization alone against short-term immobilization combined with a three-phase rehabilitation program in reducing pain and swelling and in accelerating return to daily activity after acute isolated lateral ligament (grade I-II) ankle sprains. In this open-label, two-arm, parallel-group randomized clinical trial, 200 patients aged 18-60 years with acute, isolated lateral ligament ankle sprains (clinical grade I-II) presenting to Hazrat Rasoul Akram Hospital, Tehran, Iran, between March and December 2025 were randomized 1:1 to a splint/bandage-only group (n = 100) or to the same immobilization protocol plus a supervised rehabilitation program (n = 100) comprising early mobilization, balance training, and progressive strengthening. Grade III sprains, suspected deltoid or syndesmotic injuries, and chronic instability were excluded. Outcomes were assessed at 7-10 days and at 1 month. Between-group comparisons used the Mann-Whitney U test for non-normally distributed variables, the independent-samples t-test for approximately normal variables, and the chi-square (or Fisher's exact) test for categorical outcomes, with significance set at p < 0.05. Baseline injury-grade distribution did not differ between groups (p = 0.396). At one week, the rehabilitation group had less swelling (2.84 ± 1.03 vs. 3.49 ± 0.97, p < 0.001), less pain (5.17 ± 1.97 vs. 6.08 ± 2.05, p = 0.002), and a shorter immobilization period (2.98 ± 1.81 vs. 4.93 ± 1.82 days, p < 0.001) than the splint-only group. At one month, the rehabilitation group again showed lower swelling, lower pain, shorter immobilization, and an earlier return to daily activity (8.30 ± 2.92 vs. 12.21 ± 3.85 days, p < 0.001); skin-complication rates were similar between groups (8% vs. 13%, p = 0.356). Effect sizes for the one-month outcomes were moderate to large (Cohen's d 0.46-1.14). Adding early, supervised rehabilitation to brief immobilization was associated with faster symptom resolution and earlier return to daily activity than immobilization alone in grade I-II lateral ankle sprains, without increasing skin complications. The trial was open-label, outcomes were short-term and largely subjective, and residual instability and recurrence were not assessed.",
-"doi": "10.1016/j.injury.2026.113982",
-"keywords": [
-"Ankle Sprain",
-"Early Mobilization",
-"Immobilization",
-"Randomized Controlled Trial",
-"Rehabilitation"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171848/",
-"impactScore": 28
-},
-{
-"pmid": "43168274",
-"title": "When Facial Air Does Not Mean Trauma: Habitual Cheek Puffing-Associated Pneumoparotid in a Child With an Updated Focused Review of the Pediatric Literature.",
-"authors": [
-"Acer H",
-"Özhan EN"
-],
-"journal": "Pediatric emergency care",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Pneumoparotid may mimic trauma in children. We report an 11-year-old boy with acute facial swelling and crepitus. Computed tomography demonstrated Stensen duct air and cervicofacial emphysema. Habitual cheek puffing was identified as the likely cause. A review of 76 pediatric cases highlighted the predominance of behavior-related mechanisms.",
-"doi": "10.1097/PEC.0000000000003770",
-"keywords": [
-"Stensen duct",
-"cervicofacial emphysema",
-"cheek puffing",
-"pneumoparotid"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43168274/",
-"impactScore": 28
-},
-{
-"pmid": "43164423",
-"title": "Influence of Demographics on Child Abuse Consultations and Evaluations Among Children Seen in an Emergency Department With Fractures.",
-"authors": [
-"Ruest S",
-"Kim G",
-"Lin T",
-"Duffy S",
-"Goldberg A"
-],
-"journal": "Pediatric emergency care",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "To determine the influence of patient demographics on pediatric emergency medicine (PEM) physician-initiated child abuse pediatrics (CAP) consultation versus CAP recommendations for abuse evaluations and child protective services (CPS) reporting among children seen in a pediatric emergency department (ED) with fractures. We retrospectively abstracted demographics, the presence of a PEM-initiated CAP consultation, and CAP recommendations from encounters among children 5 years or younger seen between March 2015 and April 2023 with fractures. Descriptive and χ2 analyses and logistic regressions were performed. Among 4285 encounters for children aged 5 years or younger with fractures, 458 had PEM-initiated CAP consultations. There were significant bivariate differences in consultation by age (P<0.001), race (P<0.01), ethnicity (P<0.05), and insurance (P<0.001). Black children had 1.57 times the adjusted odds of a CAP consult compared with White children (95% CI: 1.05-2.35) when controlling for other demographics. The only significant bivariate differences in CAP recommendations for abuse evaluations were by age (P<0.001) and for CPS reports by insurance (P<0.05). Compared with privately insured children, publicly insured children had 1.36 times the adjusted odds of a CAP consultation (95% CI: 1.05-1.75), 1.57 times the odds of an abuse evaluation (95% CI: 1.01-2.43), and 1.66 times the odds of a CPS report (95% CI: 1.09-2.53). CAP recommendations were significantly associated with age and insurance, whereas PEM-initiated CAP consultation in this population also differed significantly by race. These findings highlight the need for evidence-based guidelines to reduce differential practices.",
-"doi": "10.1097/PEC.0000000000003759",
-"keywords": [
-"child abuse",
-"child abuse pediatrics",
-"child protective services",
-"fractures",
-"physical abuse"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43164423/",
-"impactScore": 28
-},
-{
-"pmid": "43161562",
-"title": "Synbiotic supplementation shows no significant symptomatic benefit over placebo in symptomatic uncomplicated diverticular disease: an exploratory study.",
-"authors": [
-"Sbarigia C",
-"Ritieni C",
-"Annibale B",
-"Carabotti M"
-],
-"journal": "Internal and emergency medicine",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Symptomatic uncomplicated diverticular disease (SUDD) is characterized by recurrent lower gastrointestinal (GI) symptoms in patients with colonic diverticula. Different treatments have been suggested, but supporting evidence is limited. We aimed to assess the effectiveness of a synbiotic formulation combined with a dietary advice (DA) for improving GI symptoms in patients with SUDD, compared with a DA plus placebo. We conducted a single-centre, randomized, double-blind, placebo-controlled trial. Patients diagnosed with SUDD were included. After run-in, all participants completed structured questionnaires, received dietary counselling, and were randomly assigned to either: (I) Placebo plus DA (Arm A), or (II) Enterolactis duo (Lacticaseibacillus paracasei DG plus inulin), plus DA (Arm B) for 12 weeks. During treatment, participants filled in a weekly diary of GI symptoms and bowel habits. Patients were followed up 4 weeks after treatment. Overall, 34 patients (55.9% female; mean age 64 ± 8.6 years) were randomly assigned to Arms A and B (n = 17 each). At baseline, mean body mass index (BMI) was significantly higher in the placebo group than in the synbiotic group. After treatment, GI symptoms significantly improved in both groups, with no differences between them. There were no significant changes in quality-of-life scores compared to baseline. Follow-up at 4 weeks showed no significant changes in GI symptoms in either group. The synbiotic supplementation evaluated in this study was not superior to placebo in alleviating symptoms of patients with SUDD.",
-"doi": "10.1111/apt.12463",
-"keywords": [
-"Lactobacillus paracasei DG",
-"Placebo",
-"Symptomatic uncomplicated diverticular disease",
-"Synbiotic"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43161562/",
-"impactScore": 28
-},
-{
-"pmid": "43159299",
-"title": "Long-term Scar Outcomes with NexoBrid versus Standard of Care: Pooled Analysis of Phase III Studies in Adult and Pediatric Burn Patients.",
-"authors": [
-"Hickey S",
-"Schiefer J",
-"Singer A",
-"Haviv A",
-"Requena D",
-"Supple M",
-"Goverman J",
-"Rosenberg L",
-"Shoham Y"
-],
-"journal": "Journal of burn care & research : official publication of the American Burn Association",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Enzymatic debridement with NexoBrid® offers tissue-sparing alternative to surgical excision in burn care, but its impact on long-term scarring remains incompletely defined. We pooled adult and pediatric phase III trials data to compare 12-month scar outcomes between enzymatic debridement and standard of care. This post-hoc pooled analysis included data from two randomized controlled trials: DETECT (adults) and CIDS (pediatric patients ≤ 18 years). Patients with deep partial-thickness or full-thickness burns were randomized to NexoBrid or standard of care. Scar quality was evaluated at 12 months after wound closure, using Modified Vancouver Scar Scale and the Patient and Observer Scar Assessment Scale. Mean differences (NexoBrid minus standard care), 95% confidence intervals, Hedges' g effect sizes, and one-way ANOVA were used (α=0.05). 300 wounds were evaluated at 12M: 160 in the NexoBrid group and 140 in the standard of care group. At 12 months, mean scar scores were lower in NexoBrid-treated wounds than in SOC-treated wounds. MVSS total scores were 3.9 versus 4.6 (mean difference -0.73, P = 0.030), and POSAS Total scores were 33.9 versus 39.9 (mean difference -6.0, P = 0.009), corresponding to small to moderate standardized effects. The largest differences were observed among deep partial-thickness wounds that healed without autografting, although grafting was a post-randomization clinical decision. In this post hoc pooled analysis, NexoBrid treatment was associated with modestly better 12-month scar scores; the findings should be interpreted in light of heterogeneity in age, treatment setting, and SOC methods.",
-"doi": "10.1093/jbcr/irag200",
-"keywords": [
-"burns",
-"enzymatic debridement",
-"excision",
-"grafting",
-"scarring"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159299/",
-"impactScore": 28
-},
-{
-"pmid": "43159225",
-"title": "Pediatric Maxillofacial Injury: Diagnostic Accuracy of Clinical Parameters and Decision Aids-A Prospective Cohort Study.",
-"authors": [
-"van der Zaag PD",
-"van Vliet B",
-"Rozema R",
-"Reininga IHF",
-"van Minnen B"
-],
-"journal": "Pediatric emergency care",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "This study aimed to evaluate the diagnostic accuracy of individual clinical parameters and the REDUCTION-I decision aids-originally developed for adults-for ruling out midfacial and mandibular fractures in pediatric patients. In this prospective cohort study, data were analyzed from pediatric patients with maxillofacial injuries across 4 Dutch hospitals between May 2018 and October 2019. Clinical parameters and fracture data were extracted from study records and electronic patient files. Diagnostic accuracy was calculated accordingly. Of 108 pediatric patients, 63 underwent radiographic imaging and were included. The median age was 15 years. Midfacial injuries were observed in 44 (70%) patients, of whom 20 (46%) had fractures. Facial depression, raccoon eyes, ocular movement limitation, tooth mobility or avulsion, and palpable step-off showed 100% specificity and PPV. The midfacial decision aid showed 95% sensitivity (95% CI: 76%-99%), 33% specificity (18%-53%), and 89% NPV (57%-98%) for midfacial fractures. Mandibular injuries were present in 29 (46%) patients, of whom 7 (24%) had fractures. Inferior alveolar nerve paresthesia and intraoral hematoma showed 100% specificity and PPV, whereas angular compression, axial chin pressure, and tongue blade bite tests showed 100% sensitivity and NPV. The mandibular decision aid showed 100% sensitivity (95% CI: 56%-100%), 14% specificity (5%-33%), and 100% NPV (44%-100%) for mandibular fractures. Negative angular compression, axial chin pressure, and tongue blade bite tests can aid in excluding mandibular fractures. The decision aids could have avoided computed tomography imaging in 14.3% of patients. Further validation, particularly in younger children, is required.",
-"doi": "10.1016/j.injury.2021.05.037",
-"keywords": [
-"emergency care",
-"mandibular fractures",
-"maxillofacial fractures",
-"maxillofacial injury",
-"midfacial fractures",
-"pediatrics"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159225/",
-"impactScore": 28
-},
-{
-"pmid": "43159024",
-"title": "Sex differences in depressive symptoms among Chinese adults with diabetes: the role of sleep duration.",
-"authors": [
-"Wan L",
-"Guo W",
-"Jiang Z",
-"Zhou X",
-"Hu J",
-"Tao J",
-"Wu Z"
-],
-"journal": "Internal and emergency medicine",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Depression is a prevalent psychiatric comorbidity in diabetes, reported more often in women than in men. Longitudinal evidence on sex differences in depressive symptoms among Chinese adults with diabetes, and the mechanisms underlying these disparities, remains scarce.We drew data from four waves (2011-2018) of the China Health and Retirement Longitudinal Study (CHARLS), covering 1361 adults with diabetes (5187 observations). We used linear mixed-effects models to examine the longitudinal association between sex and depressive symptoms (CESD-10). We quantified the mediating role of sleep duration through Bayesian multilevel mediation analysis and assessed robustness via subgroup analyses. In fully adjusted models, male sex was associated with lower depressive symptom scores (β =  - 1.481, 95% CI [ - 2.016, - 0.946], p < 0.001). Sleep duration statistically accounted for 18.9% of the total sex difference in an exploratory concurrent decomposition (total indirect component: β =  - 0.048, 95% CrI [ - 0.080, - 0.017]). Subgroup analyses showed no statistical evidence of effect modification across alcohol use, smoking status, heart disease, kidney disease, partner status, and rural residence (all interaction p ≥ 0.10).Women with diabetes consistently reported higher depressive symptom levels than men throughout the study period. Sleep duration was statistically associated with this sex difference in the exploratory decomposition; however, because sleep and depressive symptoms were measured concurrently at each wave, temporal ordering could not be established and reverse causality cannot be excluded.",
-"doi": "10.1192/pb.28.12.451",
-"keywords": [
-"Depressive symptoms",
-"Diabetes",
-"Linear mixed-effects model",
-"Mediation effect",
-"Sex differences"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159024/",
-"impactScore": 28
-},
-{
-"pmid": "43159012",
-"title": "Current prehospital STEMI practices in Canada: a survey of paramedic services and partners.",
-"authors": [
-"Buick JE",
-"Cheskes S",
-"Austin PC",
-"Ko DT",
-"Atzema CL"
-],
-"journal": "CJEM",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Acute myocardial infarction (MI) is a leading cause of morbidity and mortality in Canada. Patients with an ST-elevation MI (STEMI) require time-sensitive therapy, and paramedics play a key role in their rapid identification and transport. This study aimed to describe current prehospital STEMI practices in Canada. We conducted a cross-sectional online survey in 2024 of Canadian partners from both prehospital and in-hospital STEMI care. The survey was developed using prior literature and the Canadian Cardiovascular Society guidelines. We analysed the data using descriptive statistics. Of 205 invitations, 130 (63.4% response rate) agreed to participate. Overall, 86.5% of pre-hospital participants reported having a STEMI bypass program/system, with an additional 5.5% indicating a program was in development. Among those with a STEMI program, 90% reported they could transport STEMI patients directly for percutaneous coronary intervention. Prehospital treatment protocols varied widely, with 65% employing multiple prehospital transport protocols. Almost all (97%) prehospital providers could acquire and/or interpret ECGs. There was significant regional variation in how the cardiac catheterization team was activated following STEMI diagnosis. Common reported barriers included ECG transmission issues (56%), catheterization lab staffing (46%), infrastructure support (36%), and timing/availability of percutaneous coronary intervention staff (33%). Over two-thirds of participants reported that their program had a quality assurance component, while 44% received individualized patient outcome data, and 42% contributed data to a STEMI registry. We found that virtually all paramedic services can acquire a prehospital ECG, and almost all have a STEMI program in place or under development. Most can transport STEMI patients directly for percutaneous coronary intervention. Reported areas for improvement included ECG transmission, catheterization lab staffing/availability, and development of paramedic quality improvement programs. These results can guide future work that builds on these improvements, to further strengthen prehospital STEMI systems and improve patient outcomes.",
-"doi": "10.1186/s12913-022-07676-1",
-"keywords": [
-"Acute coronary syndrome",
-"Emergency medical services",
-"Health services research",
-"Percutaneous coronary intervention",
-"ST-elevation myocardial infarction",
-"Surveys and questionnaires"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159012/",
-"impactScore": 28
-},
-{
-"pmid": "43158874",
-"title": "[Continuous or intermittent renal replacement therapy-not a question of the method but of patient selection : Commentary on the ICRAKI trial].",
-"authors": [
-"John S"
-],
-"journal": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "",
-"doi": "10.1056/NEJMoa2608397",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158874/",
-"impactScore": 28
-},
-{
-"pmid": "43158870",
-"title": "Determinants of ICU admission in pediatric pelvic ring fractures: the role of associated injuries and injury severity.",
-"authors": [
-"Yahyaoğlu A",
-"Karagöz A",
-"Eceviz E",
-"Onay T"
-],
-"journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Pediatric pelvic ring fractures are rare, high-energy injuries often accompanied by multisystem trauma. This study aimed to determine whether pelvic fracture morphology independently predicts intensive care unit (ICU) admission, and to identify clinical factors associated with ICU requirement. Pediatric patients (< 18 years) treated for pelvic ring fractures at a tertiary trauma center between 2010 and 2022 were retrospectively reviewed. Fractures were classified according to the Torode-Zieg system. Demographic data, trauma mechanism, fracture pattern, associated injuries, surgical management, Injury Severity Score (ISS), and ICU admission were recorded. Univariable analyses were followed by a primary multivariable model (Firth penalized logistic regression) including fracture pattern, pelvic surgical management, and thoracic and abdominal injuries. In a secondary analysis, ISS was added to account for overall trauma severity. Ninety-four patients were included, and 22 (23.4%) required ICU admission. ICU admission was associated with more severe pelvic fracture patterns on univariable analysis, particularly Torode-Zieg type IV injuries. In the primary multivariable model (n = 94; 22 events), fracture pattern was not independently associated with ICU admission, whereas thoracic injury (OR 5.50, 95% CI 1.14-31.08) and abdominal injury (OR 11.87, 95% CI 1.67-145.13) were. In the secondary ISS-adjusted model, only abdominal injury remained independently associated with ICU admission (OR 5.45, 95% CI 1.15-28.45). In this single-center cohort, ICU admission in pediatric pelvic ring fractures was associated mainly with concomitant thoracoabdominal injuries rather than with pelvic fracture morphology. Abdominal injury may carry prognostic information beyond overall injury severity.",
-"doi": "10.3390/traumacare2020029",
-"keywords": [
-"Abdominal injury",
-"Injury Severity Score",
-"Intensive care unit",
-"Pediatric trauma",
-"Pelvic fractures",
-"Thoracic injury"
-],
-"meshTerms": [
-"Humans",
-"Pelvic Bones",
-"Female",
-"Injury Severity Score",
-"Fractures, Bone",
-"Retrospective Studies",
-"Male",
-"Intensive Care Units",
-"Child",
-"Child, Preschool",
-"Adolescent",
-"Multiple Trauma",
-"Abdominal Injuries",
-"Trauma Centers",
-"Patient Admission",
-"Infant"
-],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158870/",
-"impactScore": 28
-},
-{
-"pmid": "43158184",
-"title": "Scoping Review of Screening Tools for Post-Traumatic Stress Disorder, Depression, and Anxiety Among Adult Burn Survivors.",
-"authors": [
-"Boyle A",
-"Musa E",
-"Huang SJ",
-"Bearinger M",
-"Ziolkowski N",
-"Shahrokhi S",
-"Elloso MS"
-],
-"journal": "Journal of burn care & research : official publication of the American Burn Association",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Burn injuries can result in psychological sequelae, including post-traumatic stress disorder (PTSD), depression, and anxiety. Early screening identifies high-risk patients and facilitates timely intervention; however, there is no consensus on optimal screening approaches. This scoping review synthesizes existing screening tools for psychological outcomes among burn survivors. This review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews. MEDLINE, PubMed and Cochrane were searched for studies measuring PTSD, depression, or anxiety symptoms in adult burn survivors with the help of a health sciences research librarian. 105 studies were included in this review, identifying 49 unique screening tools: 21 (43%) for PTSD, 18 (37%) for depression, 12 (24%) for anxiety, and 13 (26%) measuring multiple domains. On average, studies used 2.1 tools for 1.9 total measurements. Screening results served as an exposure in 23 studies (22%), an outcome in 81 (77%), and both in one bidirectional study (1%). Most studies were cross-sectional (n=50, 48%) or cohort (n=54, 51%). Additional tools not directly related to PTSD, depression, or anxiety were used to explore correlations in 81 studies (77%), for an average of 1.8 additional tools each. There is marked variability in the tools and methodologies employed to evaluate psychological outcomes in burn survivors. Numerous studies investigated correlations between PTSD, depression, and anxiety symptoms with other clinical or psychosocial factors, suggesting opportunities to strengthen future screening frameworks. These findings highlight the need for validated, suitable screening strategies and support future efforts to standardize mental health screening in burn care.",
-"doi": "10.1093/jbcr/irag201",
-"keywords": [
-"anxiety",
-"depression",
-"mental health",
-"post-traumatic stress disorder",
-"screening"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158184/",
-"impactScore": 28
-},
-{
-"pmid": "43158179",
-"title": "Prognostic Nutritional Index Application and Clinical Outcomes in Burns.",
-"authors": [
-"Yiğit E",
-"Ekinci M"
-],
-"journal": "Journal of burn care & research : official publication of the American Burn Association",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Burn injury causes systemic inflammation and lymphopenia, increasing morbidity and mortality. The Prognostic Nutritional Index (PNI), derived from serum albumin and lymphocyte count, predicts outcomes in burn patients. We assessed its relationship with clinical outcomes. This single-center retrospective cohort included 343 burn center admissions. PNI, calculated from values obtained within 24-48 hours of admission, was analyzed against burn etiology, depth, total body surface area (TBSA), length of stay, and mortality; the mortality cutoff was determined by receiver operating characteristic (ROC) and Youden index analysis. Mean age was 18.6 years (60.1% pediatric), mean TBSA 16.2%, and mortality 2.0% (7/343). PNI correlated negatively with age, TBSA, C-reactive protein (CRP), and procalcitonin, and was lower in flame/electrical and third-degree burns (all p<0.001). The area under the curve (AUC) for mortality was 0.797 (95% confidence interval [CI] 0.64-0.95), with an optimal cutoff of 43 (sensitivity 71.4%, specificity 79.5%); given only seven deaths, these estimates are exploratory. Patients with PNI ≤43 were older and had larger TBSA, longer stay, higher CRP/procalcitonin, and higher mortality (6.8% vs 0.7%, p=0.006). All deaths occurred in adults, in whom discrimination was weaker (AUC 0.673; 95% CI 0.44-0.90). Admission PNI correlates with burn severity, mortality, and age. As the mortality association was weaker in adults and partly age-confounded, age-adjusted reference values are needed, and the cutoff should not be applied to children. PNI is a low-cost prognostic tool requiring multicenter validation; despite its name, it predicts outcome, not nutritional status.",
-"doi": "10.1093/jbcr/irag203",
-"keywords": [
-"Burns",
-"Inflammation",
-"Length of Stay",
-"Mortality",
-"Prognostic Nutritional Index"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158179/",
-"impactScore": 28
-},
-{
-"pmid": "43158044",
-"title": "Setting-Dependent Performance of Early Warning Scores for Sepsis in Patients with Suspected Infection: A Comparative Analysis from Prehospital to Critical Care.",
-"authors": [
-"Kornfehl A",
-"Mickerts D",
-"Frass C",
-"Valentová K",
-"Rubenthaler J",
-"Herkner H",
-"Schwameis M",
-"Brock R",
-"Lipa AJ"
-],
-"journal": "Prehospital and disaster medicine",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-09",
-"abstract": "Early recognition of sepsis remains challenging, particularly in the prehospital phase and during initial Emergency Department (ED) assessment. Although early warning scores are widely used, their performance across clinical settings is uncertain. A retrospective diagnostic and prognostic accuracy study of consecutive adult patients requiring critical-care-level monitoring in a tertiary ED was conducted (May 2022-May 2025). Patients with suspected systemic infection receiving antibiotic therapy were included. Sepsis was determined by retrospective chart review based on final discharge diagnosis according to Sepsis-3 criteria. The performance of National Early Warning Score 2 (NEWS2), Modified Early Warning Score (MEWS), Prehospital Early Sepsis Score (PRESEP), Quick Sequential Organ Failure Assessment (qSOFA), and lactate qSOFA was assessed for diagnosing sepsis and predicting septic shock, Intensive Care Unit (ICU) admission, and 30-day mortality at three time points: prehospital, initial ED assessment, and ED critical care admission (depending on patient trajectory). Discrimination was evaluated using Area Under the Receiver Operating Characteristic Curve (AUROC). Of 16,134 patients treated in the ED-based Intermediate Care Unit (IMCU)/ICU, 1,472 (9.1%) had suspected systemic infection. Five-hundred twenty-seven (35.8%; 95% CI, 33.4-38.3) had sepsis. Sepsis was associated with higher ICU admission (37.2% versus 3.8%) and 30-day mortality (22.6% versus 14.2%). Diagnostic performance for sepsis was limited prehospital (AUROC 0.52 to 0.61) and during initial ED assessment (0.50 to 0.68), with no relevant differences between these time points. At ED critical care admission, AUROCs were modestly higher (0.60 to 0.70). For septic shock, lactate qSOFA showed the highest AUROC (up to 0.86). Prediction of ICU admission and 30-day mortality remained modest (AUROC up to 0.67 and 0.67). Across settings, NEWS2 favored sensitivity, while qSOFA favored specificity. The performance of early warning scores for sepsis varied substantially across clinical settings, providing limited discrimination during the initial ED assessment. Higher performance later in the patient pathway may reflect established illness severity; however, setting-related differences may also have contributed to the observed findings. Therefore, early warning scores should not be used as standalone tools for the early recognition of sepsis.",
-"doi": "10.1017/S1049023X26109273",
-"keywords": [
-"critical care",
-"early warning scores",
-"emergency treatment",
-"prehospital emergency care",
-"risk stratification",
-"sepsis"
-],
-"meshTerms": [
-"Humans",
-"Retrospective Studies",
-"Sepsis",
-"Female",
-"Early Warning Score",
-"Male",
-"Critical Care",
-"Middle Aged",
-"Aged",
-"Emergency Medical Services",
-"Emergency Service, Hospital",
-"Prognosis",
-"Organ Dysfunction Scores",
-"Intensive Care Units"
-],
-"pubTypes": [
-"Journal Article",
-"Comparative Study"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158044/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43201186/",
+"impactScore": 26
 },
 {
 "pmid": "43195206",
@@ -4768,269 +4073,6 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43195206/",
-"impactScore": 26
-},
-{
-"pmid": "43169089",
-"title": "Good Enough Fathering: Fathers' Wartime Experiences and Perceptions of Parenthood.",
-"authors": [
-"Hochman Y",
-"Gatenio-Kalush M",
-"Biton N"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "Parenting plays a key role in shaping children's adjustment to war exposure, particularly in contexts of continuous threat, where parents and children are simultaneously exposed to the same traumatic conditions. In such contexts, parents must manage their own distress while maintaining caregiving responsibilities and supporting their children's sense of safety and coping. Although research on parenting in war-related continuous traumatic stress (CTS) is expanding, it has focused predominantly on mothers. To address this gap, the present qualitative study explored the experiences of Israeli fathers living in communities along the Gaza border exposed to ongoing security threats. Data were collected approximately five months after the October 7 attacks and the outbreak of the Israel-Gaza war (2023-2025). In-depth semi-structured interviews were conducted with 35 fathers of young children residing within 10 km of the Gaza border. Thematic analysis revealed three themes characterizing fathers' parenting experience: (1) The dilemmas of raising children on the border; (2) Fathers' protective role; and (3) Everyday fathering practices under continuous threat. The findings highlight fathers' central and complex role under war-related CTS, underscoring the need to integrate their perspectives into trauma-informed research and interventions for families under continuous threat. Father-inclusive interventions should address both paternal caregiving responsibilities and the emotional and moral dilemmas inherent in sustaining them, with implications for enhancing children's adjustment and family resilience.",
-"doi": "10.1002/ijop.12557",
-"keywords": [
-"Continuous traumatic stress (CTS)",
-"Fathers",
-"Parental coping",
-"Parenting perceptions",
-"War exposure"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43169089/",
-"impactScore": 26
-},
-{
-"pmid": "43169085",
-"title": "The Impact of a Theraplay® and Alert® Informed Therapeutic Package on Trauma and Attachment Difficulties in Children with Prenatal Alcohol Exposure vs. a Non-Exposed Control Group: a Retrospective Analysis of Routinely Collected Data.",
-"authors": [
-"Purrington J",
-"Godfrey C",
-"Price AD",
-"Lynch J",
-"Cook P",
-"Mukherjee RAS"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "Prenatal alcohol exposure (PAE) can result in cognitive, behavioural, and neurobiological difficulties. Post-natal developmental trauma can also result in cognitive, behavioural, and neurobiological difficulties. There is therefore a high risk of diagnostic overshadowing and intervention uncertainty for therapy seeking families with children who have experienced these specific pre and post-natal adversities (PPNA). The impact, experiences of, and best therapeutic support systems for PPNA remain poorly understood, particularly for the co-occurrence of PAE, developmental trauma, and attachment disruption. This retrospective analysis of routinely collected data evaluated the impact of a 30-hour neurocollaborative Theraplay®-informed, Alert Program®-informed, and carer support intervention on the presentations of developmental trauma and attachment difficulties in prenatally alcohol exposed looked after children (n = 43) compared to a control group of looked after children with no reported prenatal alcohol exposure (n = 44). Children within the PAE group were 79% White British, 53% Female, and had an average age at pre-therapy of 8.95 years ranging from 3 to 17 years of age. Children within the Non-PAE group were 86% White British, 65% Female, and had an average age at pre-therapy of 8.82 years ranging from 4 to 15. Outcomes were measured on the Trauma Symptom Checklist for Young Children (TSCYC), The Child Behaviour Checklist (CBCL), The Behaviour Rating Inventory of Executive Function Second Edition (BRIEF2), and the Assessment Checklist for Children (ACC). Significant improvements were seen from pre-therapy to post-therapy on the TSCYC, CBCL, and BRIEF2 for both groups with no significant differences between groups. This indicates that the intervention was of equal effect regardless of PAE. Implications and limitations are discussed. It is hoped that this study can provide support for interventions targeting PPNA such as PAE, developmental trauma, and attachment disruption.",
-"doi": "10.1002/wcs.1426",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43169085/",
-"impactScore": 26
-},
-{
-"pmid": "43169057",
-"title": "An Investigation Into the Association Between Asthma Management and Post-Traumatic Stress Symptoms and Depression in Children with Asthma who have Experienced an Earthquake.",
-"authors": [
-"Özarslan S",
-"Tokmak G",
-"Yayan EH"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "This study examined the relationship between post-traumatic stress reactions and depression levels in children with asthma who had experienced earthquakes in Turkey, as well as how these factors affected their symptom management. The study was conducted using a descriptive, cross-sectional design. It included 263 children with asthma, aged 7-17, who lived in a Turkish province that was extensively damaged by the 2023 earthquakes and who continued to live in the affected region afterwards. Data were collected using the Demographic Information Form, The Child Posttraumatic Stress Disorder- Reaction Index, Children's Depression Scale and the Asthma Control Test. The study found that the participating children had an average age of 11.3 (± 2.9) years, that 60% of them were male, that they had been diagnosed with asthma an average of 4.6 (± 3.2) years prior, and that 56.7% of them were receiving oral and inhaled medication. It was determined that 82.5% of the children's homes had been damaged in the earthquake. Symptoms observed before the earthquake, such as wheezing, coughing, shortness of breath, sneezing and a runny nose, increased by more than 50% after the earthquake. 84% of the children reported that air pollution in the region following the earthquakes negatively affected their asthma symptoms. The use of rescue medication due to symptoms, asthma attacks triggered by physical activity and asthma-related sleep problems were found to have increased after the earthquakes. The children's scores on the The Child Posttraumatic Stress Disorder- Reaction Index and the Depression Scale were above average, while their scores on the Asthma Control Test were below average. There was evidence that children's stress and depression levels were significantly associated with asthma management and that increased stress and depression reduced asthma control. For this reason, healthcare professionals caring for these children should include post-traumatic stress reactions and depression in their psychological assessments and consider how these factors impact asthma management.",
-"doi": "10.1097/ACI.0b013e32835090c9",
-"keywords": [
-"Asthma",
-"Child",
-"Depression",
-"Stress",
-"Trauma"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43169057/",
-"impactScore": 26
-},
-{
-"pmid": "43169015",
-"title": "Exploring Adolescent-to-mother Violence in a Context of Historic Intimate Partner Violence: The Voices of Young People.",
-"authors": [
-"Burck D",
-"Lynch D",
-"Meyer S"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "Adolescent-to-mother violence (AMV) research has evolved over the past 60 years. Feminist conceptualisations of adolescent violence towards mothers have placed more emphasis on the impact of intimate partner violence (IPV) and domestic and family violence (DFV) on the mother and child dyad, the impact violence has on attachment and the shame that mothers experience. However, a critical gap exists within the literature, which is young people's describing their lived experience of DFV and AMV. This paper draws upon a feminist and phenomenological study focused on the lived experience of young people who experienced historic DFV and were engaged in AMV. The study addressed the research question: How do young people using violence, with a history of domestic and family violence (DFV), experience and understand adolescent-to-mother violence (AMV)? This qualitative study draws on 10 face-to-face interviews with young people ages 12 to 17 (five boys and five girls) with experiences of IPV, DFV and AMV. This article presents thematic findings on young people's perceptions of their own use of violence, the impact of DFV on their attachment with their mothers and how male-perpetrated DFV in the home impacts AMV.",
-"doi": "10.1007/s10896-012-9416-6",
-"keywords": [
-"Adolescent-to-mother Violence",
-"Attachment and Adolescent-to-parent Violence",
-"Domestic Violence",
-"Trauma"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43169015/",
-"impactScore": 26
-},
-{
-"pmid": "43169005",
-"title": "Associations Among Trauma Symptoms, Neighborhood Socioeconomic Disadvantage, and Suicidal Ideation and Behavior in Youth Receiving Trauma-Focused Cognitive Behavioral Therapy (TF-CBT).",
-"authors": [
-"Mills CS",
-"Dallard N",
-"Letkiewicz A",
-"Beidas RS"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "Suicide is a leading cause of death among youth in the United States, and racially and ethnically minoritized youth experience disproportionate risk. Trauma exposure and neighborhood socioeconomic disadvantage have each been associated with suicidal ideation and behavior; however, their interactive effects in treatment-seeking youth remain understudied. This study examined associations between trauma symptom severity, neighborhood socioeconomic disadvantage, and suicide outcomes among a sample of predominantly racially and ethnically minoritized youth (N = 85, ages 4-21) receiving trauma-focused cognitive behavioral therapy (TF-CBT) in Philadelphia. Using baseline evaluation data, trauma symptoms were assessed using validated age-appropriate measures, neighborhood socioeconomic disadvantage was operationalized using the Area Deprivation Index (ADI), and suicidal ideation and behavior were assessed using the Columbia Suicide Severity Rating Scale (C-SSRS). Regression models (ridge logistic regression, Firth logistic regression, and Bayesian ordinal regression) evaluated main and moderation effects of trauma symptoms and neighborhood socioeconomic disadvantage on suicidal behavior, non-suicidal self-injury (NSSI), and suicidal ideation (frequency and severity). Higher neighborhood socioeconomic disadvantage was associated with greater odds of suicidal behavior, whereas trauma symptom severity and interaction effects were not consistently associated with suicide outcomes. Nearly one-quarter of participants reported a history of suicide attempt, and over half met criteria for probable PTSD, highlighting substantial clinical need in this treatment-seeking sample. Primary predictors and older age were not consistently associated with NSSI; older age was more strongly associated with NSSI than the primary predictors, suggesting potential developmental differences in risk patterns. These findings underscore the importance of integrating suicide prevention within trauma-focused care and considering structural disadvantage in clinical and policy contexts. Future research using larger, longitudinal samples is needed to further clarify these associations and inform multilevel intervention strategies.",
-"doi": "10.1016/j.socscimed.2010.02.013",
-"keywords": [
-"Racial/ethnic minority youth",
-"Socioeconomic disadvantage",
-"Suicidal ideation",
-"Trauma exposure",
-"Trauma-focused cognitive behavioral therapy"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43169005/",
-"impactScore": 26
-},
-{
-"pmid": "43168786",
-"title": "Resilience Under War Stress: The Role of Maternal and Infant Biobehavioral Regulation.",
-"authors": [
-"Levy M",
-"Berger A",
-"Egotubov A",
-"Gueron-Sela N"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "Exposure to war and armed conflict constitutes a significant adverse context with profound implications for children's emerging self-regulation abilities. Although prior research links war exposure to regulatory difficulties among children, less is understood about the mechanisms that can support adaptive functioning under such conditions. Specifically, it remains unclear how children's and caregivers' regulatory capacities jointly contribute to resilience following exposure to war. In the current longitudinal study, we examined the associations between exposure to war-related stressors and their perceived impact (hereafter referred to as \"war-related stress\"), and children's self-regulation when children were 5 years old, while testing whether indicators of children's and mothers' earlier bio-behavioral regulation moderated these associations. Participants were 120 Israeli mother-child dyads assessed at four time points: pregnancy (second trimester), 3 months, 24 months, and 5 years of age. The age 5 assessment occurred during the Israel-Hamas war. Maternal regulatory capacities were measured during pregnancy via resting respiratory sinus arrhythmia (RSA) and self-reported effortful control scale. Child regulatory capacities were measured using RSA at 3 months, and coded observations of task persistence at 24 months. At age 5 assessment, mothers reported on war-related stressors and we assessed children's behavioral self-regulation using a standardized task. Regression analyses showed that war-related stressors were not directly related to self-regulation when children were 5. However, earlier child and maternal regulatory indices moderated this association. Specifically, among children with low task persistence (i.e., reduced sustained engagement during challenging tasks), greater exposure was linked to poorer self-regulation, whereas among children with average or high persistence, exposure was unrelated to behavioral self-regulation. Second, among children of mothers with low baseline RSA, higher exposure predicted poorer child self-regulation when children were 5, whereas for mothers with high RSA, exposure was not associated with self-regulation. These findings highlight that mother child biobehavioral regulatory capacities may act as protective factors in the context of war-related stress.",
-"doi": "10.1007/978-3-319-64592-6_10",
-"keywords": [
-"Behavioral self-regulation",
-"Children",
-"Early childhood",
-"Mothers",
-"Parents",
-"Persistence",
-"Resilience",
-"Respiratory sinus arrhythmia (RSA)",
-"War-related stress"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43168786/",
-"impactScore": 26
-},
-{
-"pmid": "43168785",
-"title": "Trauma and Psychosis: A Scoping Review of Event-Related Potential Studies.",
-"authors": [
-"Sengupta N",
-"Bose A"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "There is growing recognition of the significant overlap between schizophrenia-spectrum disorders (SZ) and post-traumatic stress disorder (PTSD), particularly in terms of symptomatology such as hallucinations, self-disturbances, and cognitive dysfunctions. Individuals exposed to early traumatic life events are at an increased risk of developing psychotic symptoms later in life. Thus, trauma exposure may play a significant role in the development and progression of psychosis. However, the neurophysiological mechanisms linking trauma and psychosis remain underexplored. This scoping review aims to synthesize existing evidence from event-related potential (ERP) studies to identify shared and distinct neurophysiological deficits frequently expressed in individuals with SZ and PTSD, with a focus on trauma within a Research Domain Criteria (RDoC) framework. Following the PRISMA guidelines, we reviewed 16 empirical ERP studies examining domains, including sensory gating, mismatch negativity (MMN), working memory and information processing, emotion regulation, aberrant salience, and anomalous self-experiences in trauma-affected individuals and those diagnosed with schizophrenia-spectrum disorders. Findings indicate that both disorders exhibit overlapping deficits in early sensory processing (e.g., impaired P50 suppression), working memory, and attentional biases. Divergent MMN patterns underscore the importance of trauma history, symptom profiles, and illness stage. Notably, there is a striking lack of ERP research on key transdiagnostic phenomena such as self-disturbances and inner speech misattribution and their potential contribution to experience of symptoms. These gaps limit our understanding of how trauma contributes to the emergence of psychotic symptoms or plays a role in maintenance of psychosis-like symptoms. The review underscores the need for longitudinal, trauma-sensitive neurophysiological research to identify early biomarkers and guide the development of targeted interventions across the psychosis spectrum.",
-"doi": "10.1111/psyp.13217",
-"keywords": [
-"Event-related potential",
-"Mismatch negativity",
-"Post-traumatic stress disorder",
-"Psychosis",
-"Sensory gating",
-"Trauma"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43168785/",
-"impactScore": 26
-},
-{
-"pmid": "43168770",
-"title": "Childhood Trauma is Associated with Increased Cannabis Use in Adulthood and is Moderated by Psychological Distress and Gender.",
-"authors": [
-"Mora C",
-"Brown ME",
-"Rosa L",
-"Bidwell LC",
-"Lisano JK"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "Childhood trauma has been linked to an increased likelihood of developing depressive symptoms and problematic substance use later in life. The primary aim of these secondary analyses was to explore the relationships between childhood trauma, psychological distress, and gender on the frequency of cannabis use in adults who report using cannabis to cope with their anxiety. Participants with mild or greater anxiety (Generalized Anxiety Disorder-7 ≥ 5) retrospectively reported their childhood trauma via the Childhood Traumatic Events Scale (CTES) in addition to the Depression, Anxiety, and Stress Scale-21 (DASS), and the online timeline followback to report psychological distress and cannabis use, respectively. A generalized estimating equation (GEE) assessed the interaction of CTES×DASS×gender on the frequency of cannabis use. Childhood trauma was higher in females compared to males (p=0.002), and females were more likely to experience a traumatic sexual experience before the age of 17 compared to males (p < 0.001). GEE showed significant two-way interactions between CTES×DASS (p < 0.04) and CTES×gender (p < 0.02). In those with low and average trauma, increases in psychological distress were associated with increased cannabis use. This was not observed at high levels of trauma. Further, in females, not males, increases in trauma were associated with increases in cannabis use. These findings show that psychological distress and gender moderate the relationship between childhood trauma and cannabis use in adults with anxiety. Broadly, increases in emotional distress are associated with increased use, but trauma-related risk appears to be particularly pronounced among females. Future research should identify if individuals use cannabis as a trauma-related coping mechanism and assess if this behavior is linked to a specific type of trauma (i.e., sexual trauma).",
-"doi": "10.4088/jcp.08m04521",
-"keywords": [
-"Abuse",
-"Adolescent trauma",
-"Depression",
-"Marijuana"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43168770/",
-"impactScore": 26
-},
-{
-"pmid": "43162856",
-"title": "Developing an Adverse Childhood Experiences (ACEs) Index using Data from a Prospective Child Cohort Study in Aotearoa New Zealand.",
-"authors": [
-"Ghasemi M",
-"Meissel K",
-"McIntosh T",
-"Hashemi L"
-],
-"journal": "Journal of child & adolescent trauma",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "This study presents an index of Adverse Childhood Experiences (ACEs) including a range of adversities pertinent to the New Zealand (NZ) context, to explore the occurrence of individual and cumulative ACEs, and the reliability and construct validity of the broader index. Data to age 8 from an ethnically diverse longitudinal birth cohort of 5479 children, were analyzed. The ACEs index included exposure to child abuse, family dysfunction, ethnic discrimination, and peer bullying. The index showed strong construct validity and adequate internal consistency. Most children (87%) experienced at least one and 15.2% experienced 4 + ACEs. The index included items not currently in existing ACE indices, supporting the expansion of the ACEs list in the NZ context, with implications for similar contexts internationally.",
-"doi": "10.1177/2333794X221078708",
-"keywords": [
-"Adverse Childhood Experience",
-"Index",
-"Longitudinal"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43162856/",
 "impactScore": 26
 },
 {
@@ -5065,7 +4107,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197350/",
-"impactScore": 25
+"impactScore": 24
 },
 {
 "pmid": "43125517",
@@ -5084,7 +4126,7 @@
 "Published Erratum"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125517/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125516",
@@ -5105,7 +4147,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125516/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125510",
@@ -5150,7 +4192,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125510/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125509",
@@ -5173,7 +4215,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125509/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125508",
@@ -5196,7 +4238,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125508/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125507",
@@ -5238,7 +4280,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125507/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125506",
@@ -5259,7 +4301,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125506/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125505",
@@ -5282,7 +4324,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125505/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125504",
@@ -5303,7 +4345,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125504/",
-"impactScore": 24
+"impactScore": 23
 },
 {
 "pmid": "43125503",
@@ -5324,7 +4366,44 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125503/",
-"impactScore": 24
+"impactScore": 23
+},
+{
+"pmid": "43200166",
+"title": "Pathways linking climate-sensitive hazards to disruption of community-based drowning-prevention services in Southern Bangladesh: a participatory qualitative study.",
+"authors": [
+"Borkat MA",
+"Sindall R",
+"Hossain MS",
+"Aktar M",
+"Delic Z",
+"Rahman A"
+],
+"journal": "Injury epidemiology",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-10",
+"abstract": "Community-based childcare centres (Anchal) and survival-swimming (SwimSafe) interventions can reduce child drowning risk, but recurrent seasonal and climate-sensitive hazards may interrupt their delivery. Evidence is limited on how such hazards affect the continuity of drowning-prevention services in southern Bangladesh. This study examined stakeholder-perceived disruption pathways affecting Anchal and SwimSafe activities. We conducted a participatory qualitative study in Taltoli Upazila (sub-district), Barguna District, and Bakerganj Upazila (sub-district), Barishal District. A two-day workshop in Taltoli (22-23 September 2025) and a one-day workshop in Bakerganj (24 September 2025) involved 76 adult stakeholders. Data were generated through seasonal hazard calendars, journey mapping, problem-tree analysis, problem-impact-practice-solution matrices, and stakeholder reflection. Two researchers analysed the data using hybrid deductive-inductive thematic analysis and cross-site comparison; the workshop consultant subsequently reviewed the coding framework and interpretation. Participants described recurring pre-monsoon and monsoon disruption associated with heat, thunderstorms, heavy rainfall, flooding and waterlogging, with cyclone and tidal-surge concerns during pre- and post-monsoon periods and cold-related participation constraints in winter. Three interacting proximal pathways were identified: unsafe or restricted access; deterioration of service environments and infrastructure; and health-related constraints affecting children and frontline workers. These pathways were linked to reduced attendance, shortened or suspended sessions, temporary closure and delayed reopening. Participants described locally led coping practices, including schedule changes, home communication, protection of materials, pond inspection and treatment, infrastructure repair and intensified supervision, but formal decision thresholds, contingency resources and coordination mechanisms were limited. Stakeholders identified plausible pathways through which recurrent climate-sensitive hazards may weaken the continuity of community-based drowning-prevention services. Because drowning outcomes were not measured, the proposed Service Disruption Pathway Framework should be considered hypothesis-generating. Prospective studies should test whether hazard-related disruptions affect intervention coverage, service recovery, and drowning outcomes. Meanwhile, programmes should strengthen safe access, frontline decision support, health-sensitive operations, and recovery planning.",
+"doi": "10.1177/160940690600500107",
+"keywords": [
+"Child injury",
+"Childcare centre",
+"Community resilience",
+"Coping mechanisms",
+"Cyclone",
+"Disaster risk reduction",
+"Disruption pathways",
+"Monsoon",
+"Service continuity",
+"Survival swimming"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43200166/",
+"impactScore": 18
 },
 {
 "pmid": "43178697",
