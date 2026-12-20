@@ -1,67 +1,115 @@
 {
-"generatedAt": "2026-12-19T00:59:50.000Z",
+"generatedAt": "2026-12-20T00:26:14.000Z",
 "daysBack": 7,
 "journalCount": 59,
 "stats": {
-"total": 136,
+"total": 131,
 "byType": {
+"systematic-review": 1,
 "review": 12,
 "rct": 1,
-"original": 103,
-"letter": 12,
-"editorial": 7,
-"case-report": 1
+"letter": 13,
+"original": 96,
+"case-report": 2,
+"editorial": 6
 },
 "byTier": {
-"1": 62,
-"2": 50,
+"1": 64,
+"2": 43,
 "3": 24
 },
-"topScore": 56,
+"topScore": 69,
 "avgScore": 38
 },
 "articleOfWeek": {
-"pmid": "43200104",
-"title": "Deconstructing strain: a physiological framework for interpreting lung volume change in ARDS.",
+"pmid": "42242732",
+"title": "Ambulance offload delays and patient outcomes: a systematic review.",
 "authors": [
-"Norisue Y",
-"Kawamura A",
-"Nakayama R",
-"Shimatani T",
-"Bunya N",
-"Takeuchi M"
+"Fouche PF",
+"Stein C",
+"Nehme Z",
+"Strum RP",
+"Seaman G",
+"Andrews S",
+"Shannon B",
+"Flanagan B"
 ],
-"journal": "Critical care (London, England)",
+"journal": "Emergency medicine journal : EMJ",
 "journalTier": 1,
 "journalSJR": null,
-"articleType": "review",
+"articleType": "systematic-review",
 "pubDate": "2026-12-16",
-"abstract": "Global strain and stretch indices describe relative changes in lung volume, but similar values can arise from different physiological processes. In acute respiratory distress syndrome, an increase in lung gas volume may reflect distension of already aerated lung units, recruitment of previously closed units, or both. This Perspective presents a physiological framework for deconstructing the volume changes represented by strain and stretch indices. It distinguishes recruitment and distension at end-expiration and during tidal inflation, while recognizing that these processes may occur sequentially within the same lung unit. The proposed contributions are conceptual, not independently measurable anatomical compartments. Two figures and a table illustrate these contributions and selected responses to positive end-expiratory pressure (PEEP). At a fixed tidal volume (VT), an increase in end-expiratory lung volume (EELV) lowers the VT/EELV ratio by enlarging its denominator. This increase may reflect recruitment, distension, or both; a lower ratio therefore does not establish that the pool of open, non-overdistended lung units available for tidal ventilation (the end-expiratory functional region) has expanded, or that regional overdistension has decreased. Comparing deformation across PEEP levels requires a common reference volume. Regional imaging and computational modeling can provide additional information, although their clinical benefit requires further validation. Physiological deconstruction may help clinicians interpret changes observed during mechanical ventilation and researchers apply strain and stretch indices appropriately in their studies.",
-"doi": "10.1186/s13054-024-05130-8",
+"abstract": "Ambulance offload delay, also known as ambulance ramping, is increasingly common in emergency care systems experiencing capacity strain. While such delays may have operational and clinical consequences, the extent of patient harm remains uncertain. We conducted a systematic review to examine the association between ambulance offload delays and patient outcomes. Six electronic databases were searched for peer-reviewed research articles from inception to April 2025, alongside citation tracking. Eligible studies reported quantitative associations between offload delay and patient outcomes. Two reviewers independently extracted data and assessed risk of bias using the MASTER scale for observational studies. Narrative synthesis and causal inference principles guided data interpretation. Four observational studies (three cohort, one case-control) met inclusion criteria from 420 screened articles, encompassing over 3 26 474 patients across Australia and Canada. Only one study reported a statistically significant increase in 30-day mortality with longer offload times, whereas the others found no difference or inconsistent effects. Three studies consistently reported longer emergency department (ED) length of stay in delayed patients. One study found a modest increase in 30-day repeat ambulance attendance. No studies assessed time to treatment or clinical deterioration. Definitions of offload delay varied widely (≥15 min to≥60 min), study populations differed in acuity and case mix, and risk adjustment was limited, with only one study incorporating pre-handover physiological measures. Risk of bias was moderate to high across all studies, largely due to incomplete control for baseline illness risk and system-level confounding, since higher-acuity patients are often prioritised for rapid offload. Ambulance offload delays are consistently associated with prolonged ED stays, underscoring their significant operational burden on already strained health systems. However, direct evidence of clinical harm associated with offload delay remains unclear, largely due to methodological limitations and inconsistent definitions. Future research employing rigorous causal inference methods is urgently needed to determine whether ambulance offload delays directly contribute to adverse patient outcomes, thereby informing policies to strengthen timely and high-quality patient care.",
+"doi": "10.1136/emermed-2025-215483",
 "keywords": [
-"Acute respiratory distress syndrome",
-"Mechanical ventilation",
-"Recruitment",
-"Regional lung mechanics",
-"Volumetric strain",
-"Volumetric stretch"
+"Patient Care",
+"Systematic Review",
+"crowding",
+"emergency ambulance systems"
 ],
 "meshTerms": [
-"Respiratory Distress Syndrome",
 "Humans",
-"Tidal Volume",
-"Positive-Pressure Respiration",
-"Lung Volume Measurements",
-"Lung"
+"Ambulances",
+"Time Factors",
+"Treatment Delay",
+"Australia",
+"Length of Stay",
+"Emergency Medical Services",
+"Emergency Service, Hospital",
+"Time-to-Treatment"
 ],
 "pubTypes": [
 "Journal Article",
-"Review"
+"Systematic Review"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43200104/",
-"impactScore": 56
+"url": "https://pubmed.ncbi.nlm.nih.gov/42242732/",
+"impactScore": 69
 },
 "articles": [
+{
+"pmid": "42242732",
+"title": "Ambulance offload delays and patient outcomes: a systematic review.",
+"authors": [
+"Fouche PF",
+"Stein C",
+"Nehme Z",
+"Strum RP",
+"Seaman G",
+"Andrews S",
+"Shannon B",
+"Flanagan B"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "systematic-review",
+"pubDate": "2026-12-16",
+"abstract": "Ambulance offload delay, also known as ambulance ramping, is increasingly common in emergency care systems experiencing capacity strain. While such delays may have operational and clinical consequences, the extent of patient harm remains uncertain. We conducted a systematic review to examine the association between ambulance offload delays and patient outcomes. Six electronic databases were searched for peer-reviewed research articles from inception to April 2025, alongside citation tracking. Eligible studies reported quantitative associations between offload delay and patient outcomes. Two reviewers independently extracted data and assessed risk of bias using the MASTER scale for observational studies. Narrative synthesis and causal inference principles guided data interpretation. Four observational studies (three cohort, one case-control) met inclusion criteria from 420 screened articles, encompassing over 3 26 474 patients across Australia and Canada. Only one study reported a statistically significant increase in 30-day mortality with longer offload times, whereas the others found no difference or inconsistent effects. Three studies consistently reported longer emergency department (ED) length of stay in delayed patients. One study found a modest increase in 30-day repeat ambulance attendance. No studies assessed time to treatment or clinical deterioration. Definitions of offload delay varied widely (≥15 min to≥60 min), study populations differed in acuity and case mix, and risk adjustment was limited, with only one study incorporating pre-handover physiological measures. Risk of bias was moderate to high across all studies, largely due to incomplete control for baseline illness risk and system-level confounding, since higher-acuity patients are often prioritised for rapid offload. Ambulance offload delays are consistently associated with prolonged ED stays, underscoring their significant operational burden on already strained health systems. However, direct evidence of clinical harm associated with offload delay remains unclear, largely due to methodological limitations and inconsistent definitions. Future research employing rigorous causal inference methods is urgently needed to determine whether ambulance offload delays directly contribute to adverse patient outcomes, thereby informing policies to strengthen timely and high-quality patient care.",
+"doi": "10.1136/emermed-2025-215483",
+"keywords": [
+"Patient Care",
+"Systematic Review",
+"crowding",
+"emergency ambulance systems"
+],
+"meshTerms": [
+"Humans",
+"Ambulances",
+"Time Factors",
+"Treatment Delay",
+"Australia",
+"Length of Stay",
+"Emergency Medical Services",
+"Emergency Service, Hospital",
+"Time-to-Treatment"
+],
+"pubTypes": [
+"Journal Article",
+"Systematic Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42242732/",
+"impactScore": 69
+},
 {
 "pmid": "43200104",
 "title": "Deconstructing strain: a physiological framework for interpreting lung volume change in ARDS.",
@@ -101,7 +149,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43200104/",
-"impactScore": 56
+"impactScore": 55
 },
 {
 "pmid": "43198661",
@@ -134,7 +182,46 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198661/",
-"impactScore": 56
+"impactScore": 55
+},
+{
+"pmid": "42705904",
+"title": "Whiff of doubt: is inhaled isopropyl alcohol (alcohol wipes) an effective treatment for acute nausea in the emergency department?",
+"authors": [
+"Khamesi J",
+"Dabis R"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "review",
+"pubDate": "2026-12-16",
+"abstract": "A short evidence review was conducted to evaluate whether inhaled isopropyl alcohol (IPA) is an effective non-pharmacological treatment for acute nausea in adults presenting to the emergency department (ED). MEDLINE, EMBASE and the Cochrane Library were searched from database inception to the date of search using controlled subject headings and free-text terms. Following screening, six relevant studies were identified, comprising two systematic reviews/meta-analyses, two randomised controlled trials and two implementation studies. Current evidence suggests that inhaled IPA provides rapid short-term relief of acute nausea and may reduce the need for conventional antiemetics. Implementation studies further demonstrate that IPA can be administered rapidly, reduce treatment costs and integrate effectively as a simple, self-directed intervention within ED care pathways. Importantly, no included study evaluated nausea and vomiting of pregnancy or hyperemesis gravidarum, and several studies explicitly excluded pregnant patients. Although inhaled IPA appears to be an inexpensive, readily available and well-tolerated intervention for acute nausea in the ED, its efficacy and safety during pregnancy remain unknown. Well-designed pregnancy-specific randomised controlled trials are required before its use can be recommended in pregnancy.",
+"doi": "10.1136/emermed-2026-216455",
+"keywords": [
+"Randomized Controlled Trial",
+"clinical management",
+"effectiveness",
+"non invasive",
+"obstetrics"
+],
+"meshTerms": [
+"Humans",
+"2-Propanol",
+"Emergency Service, Hospital",
+"Administration, Inhalation",
+"Nausea",
+"Antiemetics",
+"Female",
+"Treatment Outcome",
+"Pregnancy"
+],
+"pubTypes": [
+"Journal Article",
+"Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42705904/",
+"impactScore": 55
 },
 {
 "pmid": "42637522",
@@ -172,7 +259,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42637522/",
-"impactScore": 56
+"impactScore": 55
 },
 {
 "pmid": "43182158",
@@ -219,7 +306,32 @@
 "Randomized Controlled Trial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43182158/",
-"impactScore": 52
+"impactScore": 51
+},
+{
+"pmid": "43212595",
+"title": "Visible errors, outcome-dependent sanction, and shame: a reply to Bornemann-Cimenti et al.",
+"authors": [
+"Takatani Y",
+"Minami T",
+"Kato G",
+"Carino GP",
+"Ohtsuru S"
+],
+"journal": "Critical care (London, England)",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-18",
+"abstract": "",
+"doi": "10.1007/s10730-015-9295-3",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43212595/",
+"impactScore": 48
 },
 {
 "pmid": "43210660",
@@ -268,7 +380,36 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210660/",
-"impactScore": 49
+"impactScore": 48
+},
+{
+"pmid": "43211253",
+"title": "Hyperacute rosette cataract developing from an initially clear lens after penetrating ocular injury.",
+"authors": [
+"Assadasombat K",
+"Chokchaitanasin R",
+"Choontanom R"
+],
+"journal": "The American journal of emergency medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "case-report",
+"pubDate": "2026-12-16",
+"abstract": "To describe the hyperacute development of a traumatic rosette cataract from an initially clear crystalline lens after penetrating ocular injury and highlight the importance of repeat examination when vision deteriorates. A 16-year-old boy presented approximately 30 min after a high-velocity metallic wire penetrated the inferotemporal limbal region of his left eye. Best-corrected visual acuity (BCVA) was 20/20, and the crystalline lens was clinically clear. The wire was removed, and serial visual acuity and slit-lamp examinations were performed. Within 60 min after wire removal, BCVA decreased to 5/200, and repeat slit-lamp examination revealed a newly developed posterior subcapsular rosette cataract. The cataract remained visually significant at one week. Lens aspiration with in-the-bag monofocal intraocular lens implantation was performed. Focal anterior and posterior capsular fibrosis along the presumed injury trajectory was consistent with a previous focal capsular breach. Postoperative BCVA improved to 20/20 and remained stable at three months. An initially clear crystalline lens does not exclude rapidly evolving traumatic cataract after penetrating ocular injury. Acute visual deterioration should prompt repeat visual acuity assessment and anterior-segment examination even when the initial lens examination is normal.",
+"doi": "10.1016/j.ajem.2026.12.008",
+"keywords": [
+"Case report",
+"Penetrating ocular injury",
+"Rosette cataract",
+"Traumatic cataract"
+],
+"meshTerms": [],
+"pubTypes": [
+"Case Reports",
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211253/",
+"impactScore": 48
 },
 {
 "pmid": "43205814",
@@ -302,7 +443,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205814/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43205813",
@@ -332,7 +473,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205813/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43205812",
@@ -360,7 +501,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205812/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43205579",
@@ -396,7 +537,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205579/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43203335",
@@ -421,7 +562,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43203335/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43203334",
@@ -447,7 +588,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43203334/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43159113",
@@ -475,7 +616,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159113/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43205936",
@@ -499,7 +640,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205936/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43205937",
@@ -523,7 +664,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205937/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43200119",
@@ -547,12 +688,25 @@
 "abstract": "While ICU psychologists' own practices have been described in previous national surveys, how healthcare teams perceive and collaborate with psychologists remains poorly documented. This multicentre survey of 206 healthcare professionals across 12 French university hospital ICUs found that the role of psychologists was widely considered important (81.7-94.7%). However, regular requests for psychological support were uncommon for staff themselves (6.5%), and formal psychological assessment was infrequently reported as a reason for regularly requesting the psychologist (14.4%). Several institutional, professional, and functional factors warrant further investigation to better understand this potential gap between the perceived importance of psychologists and the reported frequency of requests for their services. These findings highlight the need for a clearer definition of the psychologist's role.",
 "doi": "10.1186/s12888-022-04202-9",
 "keywords": [],
-"meshTerms": [],
+"meshTerms": [
+"Humans",
+"France",
+"Psychologists",
+"Intensive Care Units",
+"Patient Care Team",
+"Surveys and Questionnaires",
+"Attitude of Health Personnel",
+"Female",
+"Critical Care",
+"Male",
+"Perception"
+],
 "pubTypes": [
+"Journal Article",
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43200119/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43199150",
@@ -578,7 +732,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199150/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43198660",
@@ -618,7 +772,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198660/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43197927",
@@ -655,7 +809,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197927/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43197709",
@@ -698,7 +852,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43197708",
@@ -734,7 +888,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197708/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43196802",
@@ -770,7 +924,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196802/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43196790",
@@ -798,7 +952,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196790/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43196754",
@@ -838,7 +992,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196754/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43193352",
@@ -862,12 +1016,25 @@
 "keywords": [
 "Emergency Medicine"
 ],
-"meshTerms": [],
+"meshTerms": [
+"Humans",
+"England",
+"Emergency Service, Hospital",
+"Emergency Room Visits",
+"Holidays",
+"Female",
+"Male",
+"Middle Aged",
+"Adult",
+"Aged",
+"Seasons",
+"State Medicine"
+],
 "pubTypes": [
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43193352/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43098711",
@@ -893,7 +1060,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43098711/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "42901748",
@@ -919,7 +1086,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42901748/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "42901740",
@@ -949,35 +1116,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42901740/",
-"impactScore": 47
-},
-{
-"pmid": "42705904",
-"title": "Whiff of doubt: is inhaled isopropyl alcohol (alcohol wipes) an effective treatment for acute nausea in the emergency department?",
-"authors": [
-"Khamesi J",
-"Dabis R"
-],
-"journal": "Emergency medicine journal : EMJ",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-16",
-"abstract": "A short evidence review was conducted to evaluate whether inhaled isopropyl alcohol (IPA) is an effective non-pharmacological treatment for acute nausea in adults presenting to the emergency department (ED). MEDLINE, EMBASE and the Cochrane Library were searched from database inception to the date of search using controlled subject headings and free-text terms. Following screening, six relevant studies were identified, comprising two systematic reviews/meta-analyses, two randomised controlled trials and two implementation studies. Current evidence suggests that inhaled IPA provides rapid short-term relief of acute nausea and may reduce the need for conventional antiemetics. Implementation studies further demonstrate that IPA can be administered rapidly, reduce treatment costs and integrate effectively as a simple, self-directed intervention within ED care pathways. Importantly, no included study evaluated nausea and vomiting of pregnancy or hyperemesis gravidarum, and several studies explicitly excluded pregnant patients. Although inhaled IPA appears to be an inexpensive, readily available and well-tolerated intervention for acute nausea in the ED, its efficacy and safety during pregnancy remain unknown. Well-designed pregnancy-specific randomised controlled trials are required before its use can be recommended in pregnancy.",
-"doi": "10.1136/emermed-2026-216455",
-"keywords": [
-"Randomized Controlled Trial",
-"clinical management",
-"effectiveness",
-"non invasive",
-"obstetrics"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/42705904/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "42637520",
@@ -1003,7 +1142,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42637520/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "42264914",
@@ -1030,45 +1169,22 @@
 "non-trauma",
 "quality improvement"
 ],
-"meshTerms": [],
+"meshTerms": [
+"Humans",
+"Quality Improvement",
+"Low Back Pain",
+"Emergency Service, Hospital",
+"United Kingdom",
+"Patient Admission",
+"Prospective Studies",
+"Referral and Consultation",
+"Emergency Room Visits"
+],
 "pubTypes": [
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42264914/",
-"impactScore": 47
-},
-{
-"pmid": "42242732",
-"title": "Ambulance offload delays and patient outcomes: a systematic review.",
-"authors": [
-"Fouche PF",
-"Stein C",
-"Nehme Z",
-"Strum RP",
-"Seaman G",
-"Andrews S",
-"Shannon B",
-"Flanagan B"
-],
-"journal": "Emergency medicine journal : EMJ",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-16",
-"abstract": "Ambulance offload delay, also known as ambulance ramping, is increasingly common in emergency care systems experiencing capacity strain. While such delays may have operational and clinical consequences, the extent of patient harm remains uncertain. We conducted a systematic review to examine the association between ambulance offload delays and patient outcomes. Six electronic databases were searched for peer-reviewed research articles from inception to April 2025, alongside citation tracking. Eligible studies reported quantitative associations between offload delay and patient outcomes. Two reviewers independently extracted data and assessed risk of bias using the MASTER scale for observational studies. Narrative synthesis and causal inference principles guided data interpretation. Four observational studies (three cohort, one case-control) met inclusion criteria from 420 screened articles, encompassing over 3 26 474 patients across Australia and Canada. Only one study reported a statistically significant increase in 30-day mortality with longer offload times, whereas the others found no difference or inconsistent effects. Three studies consistently reported longer emergency department (ED) length of stay in delayed patients. One study found a modest increase in 30-day repeat ambulance attendance. No studies assessed time to treatment or clinical deterioration. Definitions of offload delay varied widely (≥15 min to≥60 min), study populations differed in acuity and case mix, and risk adjustment was limited, with only one study incorporating pre-handover physiological measures. Risk of bias was moderate to high across all studies, largely due to incomplete control for baseline illness risk and system-level confounding, since higher-acuity patients are often prioritised for rapid offload. Ambulance offload delays are consistently associated with prolonged ED stays, underscoring their significant operational burden on already strained health systems. However, direct evidence of clinical harm associated with offload delay remains unclear, largely due to methodological limitations and inconsistent definitions. Future research employing rigorous causal inference methods is urgently needed to determine whether ambulance offload delays directly contribute to adverse patient outcomes, thereby informing policies to strengthen timely and high-quality patient care.",
-"doi": "10.1136/emermed-2025-215483",
-"keywords": [
-"Patient Care",
-"Systematic Review",
-"crowding",
-"emergency ambulance systems"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/42242732/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "42167905",
@@ -1112,7 +1228,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42167905/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "41980801",
@@ -1135,12 +1251,18 @@
 "teaching",
 "training"
 ],
-"meshTerms": [],
+"meshTerms": [
+"Humans",
+"Emergency Medicine",
+"Risk Management",
+"Uncertainty",
+"Decision Making"
+],
 "pubTypes": [
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/41980801/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "41748139",
@@ -1161,7 +1283,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/41748139/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "41690694",
@@ -1209,7 +1331,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/41690694/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43190729",
@@ -1232,7 +1354,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190729/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43190728",
@@ -1256,7 +1378,38 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190728/",
-"impactScore": 47
+"impactScore": 46
+},
+{
+"pmid": "43211421",
+"title": "The prevalence of serious diagnoses in adult emergency department patients with abdominal pain in a national group.",
+"authors": [
+"Rice DR",
+"Oskvarek JJ",
+"Foster KM",
+"Thomas J",
+"Joya M",
+"Pallaci MJ",
+"Weinstock MB",
+"Pines JM"
+],
+"journal": "The American journal of emergency medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-15",
+"abstract": "We define a set of serious conditions associated with abdominal pain and their prevalence in a large sample of Emergency Department (ED) visits in a national ED group. Using data from 142 EDs staffed by US Acute Care Solutions (USACS) from January 2022 to December 2025 in 17U.S. states. A list of 789 International Classification of Diseases (ICD-10) codes were identified as serious conditions by author consensus. Descriptive statistics were used to tabulate the prevalence of these conditions by Clinical Classification Systems Revised (CCSR) code categories. We used logistical regression to estimate the association of serious diagnoses with ED visit and site characteristics. In 13,388,169 ED encounters, 1,572,189(11.7%) had a complaint of abdominal pain with 163,619 (10.4%) diagnosed with a serious condition in the ED. The most common CCSR categories represented were diseases of the digestive system (n=127,750; 8.1%), infectious and parasitic (n=27,294; 1.7%). As emergency severity index (ESI) level decreased, infectious and circulatory etiologies became more prevalent (ESI 1 dig 123[16.9%], 225[31.0%] infectious, and 218[30.0%] circulatory). The prevalence of serious diagnoses increased in patients who were older, male, covered by Medicare insurance, who had higher-acuity ESI levels, arrived by ambulance, and were seen in the western U.S. EDs. Approximately 1 in 10 ED patients with abdominal pain are diagnosed with a serious condition. The etiology of serious conditions was primarily due to vascular, infectious, or digestive pathologies. These data may serve as a priori pre-test probabilities for ED clinicians in the evaluation of abdominal pain.",
+"doi": "10.1016/j.ajem.2026.12.023",
+"keywords": [
+"Abdominal pain",
+"Emergency department"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211421/",
+"impactScore": 45
 },
 {
 "pmid": "43192624",
@@ -1292,7 +1445,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192624/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43192623",
@@ -1325,7 +1478,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192623/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43192622",
@@ -1362,7 +1515,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192622/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43192621",
@@ -1391,7 +1544,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192621/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43191873",
@@ -1424,7 +1577,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191873/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43191224",
@@ -1475,7 +1628,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191224/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43191151",
@@ -1496,7 +1649,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191151/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43186846",
@@ -1518,7 +1671,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186846/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43186845",
@@ -1540,7 +1693,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186845/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43188307",
@@ -1564,7 +1717,7 @@
 "Comment"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43188307/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43186916",
@@ -1600,7 +1753,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186916/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43186844",
@@ -1623,7 +1776,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186844/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43186174",
@@ -1656,7 +1809,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186174/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43186172",
@@ -1700,7 +1853,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186172/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43186163",
@@ -1726,7 +1879,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186163/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43186123",
@@ -1759,7 +1912,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186123/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43184751",
@@ -1784,7 +1937,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184751/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43183703",
@@ -1812,7 +1965,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43183703/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43183681",
@@ -1839,7 +1992,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43183681/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43183655",
@@ -1867,7 +2020,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43183655/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43205103",
@@ -1904,7 +2057,39 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205103/",
-"impactScore": 45
+"impactScore": 44
+},
+{
+"pmid": "43211420",
+"title": "Trends in cardiac arrest in emergency department charges and admission in the United States: A nationwide retrospective analysis.",
+"authors": [
+"Pourmand A",
+"Le KK",
+"Sahai I",
+"Pierce AZ",
+"Tran QK",
+"Elahy Z",
+"Pichardo-Gonzalez R"
+],
+"journal": "The American journal of emergency medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-13",
+"abstract": "Cardiac arrest is a life-threatening medical emergency that has significant morbidity and mortality, posing a major public health concern in the United States. This study aims to characterize national trends in patient and hospital characteristics, healthcare charges, and clinical outcomes of cardiac arrest-related emergency department (ED) visits. We performed a retrospective study utilizing the Healthcare Cost and Utilization Project's (HCUP) Nationwide Emergency Department Sample (NEDS) database from 2016 to 2022. ED visits among adult patients who have ICD-10 billing codes related to cardiac arrest in the U.S were analyzed. Descriptive analyses utilized multiple patient-level variables from the HCUP core datasets, including age, sex, median household income of residing zip code, hospital characteristics, and cost of care. A total of 2,724,352 weighted adult ED encounters with cardiac arrest were identified from 2016 to 2022. The mean age was 65.1 years, and 60.0% were male. Annual encounters rose from 331,412 in 2016 to a peak of 463,230 in 2021, then declined to 427,226 in 2022. The most common comorbidities were hypertension (50.6%), diabetes mellitus (29.2%), and heart failure (27.1%). Most encounters occurred in metropolitan teaching hospitals (65.5%) and in the South (44.7%). Overall, 42.1% of patients died in the ED and 51.6% were admitted, in-hospital mortality among admitted patients was 33.9%, for an overall mortality of 75.9%. Mean ED charges rose 72%, from $5510 to $9471, and mean inpatient charges rose 53%, from $139,494 to $213,307 (both p < 0.001). ED encounters with cardiac arrest increased over the study period and carried persistently high mortality, with roughly three-quarters of patients dying in the ED or after admission. Healthcare charges rose substantially without a corresponding improvement in survival. These findings underscore the ongoing clinical and economic burden of cardiac arrest and the need for new strategies to improve outcomes.",
+"doi": "10.1016/j.ajem.2026.12.015",
+"keywords": [
+"Admissions",
+"Cardiac arrest",
+"Charges",
+"Emergency department"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211420/",
+"impactScore": 43
 },
 {
 "pmid": "43205214",
@@ -1935,7 +2120,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205214/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43205104",
@@ -1967,7 +2152,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205104/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43180103",
@@ -1999,75 +2184,6 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43180103/",
-"impactScore": 43
-},
-{
-"pmid": "43173487",
-"title": "Reply to: Functional assessment of the NLRP3 inflammasome activity in sepsis: a missing component of precision medicine.",
-"authors": [
-"Neumann C",
-"Hickl F",
-"Kemnitzer J",
-"Leitner M",
-"Giamarellos-Bourboulis EJ",
-"Rubio I"
-],
-"journal": "Critical care (London, England)",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-11",
-"abstract": "",
-"doi": "10.1038/nri3452",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43173487/",
-"impactScore": 42
-},
-{
-"pmid": "43172355",
-"title": "High Frequency of Bronchiectasis after Chimeric Antigen Receptor T-Cell Therapy Potentially Associated with Hypogammaglobulinemia.",
-"authors": [
-"Epstein DJ",
-"Lai YK",
-"Marmor M",
-"Mirza AA",
-"Uemura R",
-"Guo HH",
-"Mardanzai A",
-"Omar SH",
-"Milla C",
-"Muffly L",
-"Sidana S",
-"Cheng GS",
-"Hsu JL"
-],
-"journal": "Chest",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "Chimeric antigen receptor T-cell (CAR-T) therapy is increasingly utilized for lymphoid malignancies. Immunologic impairment and infections are well-recognized and serious complications. However, bronchiectasis has not been well described. What is the frequency of bronchiectasis after CAR-T therapy? Is low immunoglobulin G (IgG) after CAR-T associated with an increased risk of bronchiectasis? Using a retrospective cohort (2016-2025) at a single high-volume cancer center, we aimed to (a) define the frequency and characteristics of bronchiectasis after CAR-T therapy, and (b) determine whether low IgG after CAR-T therapy is associated with bronchiectasis. Bronchiectasis was defined by consensus radiographic and clinical criteria. Of 887 patients who received CAR-T therapy, 75 (8.5%) had bronchiectasis. Forty-eight (64.0%) patients met criteria after CAR-T therapy. Of previously unaffected patients, the estimated incidence of bronchiectasis at 4 years after CAR-T therapy was 9.1% (95% CI 6.2-12.0%), with an estimated annual prevalence of 10.4% (95% CI 7.9-13.2%) in 2024. Sixty-eight (90.7%) patients with bronchiectasis had radiographically severe disease. Inhaled antibiotics, long-term azithromycin, or airway clearance therapies were prescribed to 21 (28.0%) patients. Pseudomonas aeruginosa and Haemophilus influenzae were the most commonly identified bacteria in respiratory cultures. In extended Cox proportional hazards analysis accounting for confounders, lower nadir IgG below 700 mg/dL was associated with an increased risk of bronchiectasis (hazard ratio 1.32, 95% CI 1.11-1.58, P = .002). IgG of less than 200 mg/dL was particularly associated with incident bronchiectasis. Bronchiectasis occurs frequently after CAR-T therapy, and hypogammaglobulinemia may be a modifiable risk factor.",
-"doi": "10.1016/j.chest.2026.11.040",
-"keywords": [
-"bronchiectasis",
-"cancer",
-"chimeric antigen receptor T-cell (CAR-T) therapy",
-"epidemiology",
-"hypogammaglobulinemia",
-"immunoglobulin G",
-"incidence",
-"lymphoid malignancies",
-"survivorship"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43172355/",
 "impactScore": 42
 },
 {
@@ -2098,7 +2214,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186527/",
-"impactScore": 38
+"impactScore": 37
 },
 {
 "pmid": "43186524",
@@ -2130,7 +2246,40 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186524/",
-"impactScore": 38
+"impactScore": 37
+},
+{
+"pmid": "43212555",
+"title": "Reply to \"Daily emergency department volume and in-hospital mortality: the importance of temporal alignment\".",
+"authors": [
+"Raven W",
+"Smit MD",
+"Lassen AT",
+"Candel BGJ",
+"Gaakeer MI",
+"Ter Avest E",
+"Sir Ö",
+"Lameijer H",
+"Hessels RAPA",
+"Reijnen R",
+"van Zwet E",
+"de Jonge E",
+"de Groot B"
+],
+"journal": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-18",
+"abstract": "",
+"doi": "10.1067/mem.2003.302",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43212555/",
+"impactScore": 34
 },
 {
 "pmid": "43210802",
@@ -2158,7 +2307,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210802/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43210732",
@@ -2196,7 +2345,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210732/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43152682",
@@ -2221,7 +2370,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43152682/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43209084",
@@ -2251,7 +2400,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43209084/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43204742",
@@ -2278,7 +2427,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43204742/",
-"impactScore": 34
+"impactScore": 33
 },
 {
 "pmid": "43199865",
@@ -2308,12 +2457,28 @@
 "Risk stratification",
 "ST-elevation myocardial infarction"
 ],
-"meshTerms": [],
+"meshTerms": [
+"Humans",
+"Female",
+"Male",
+"ST Elevation Myocardial Infarction",
+"Prospective Studies",
+"Middle Aged",
+"Aged",
+"Perfusion Index",
+"Emergency Service, Hospital",
+"Hospital Mortality",
+"Coronary Artery Bypass",
+"Coronary Angiography",
+"Risk Assessment",
+"ROC Curve"
+],
 "pubTypes": [
-"Journal Article"
+"Journal Article",
+"Observational Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199865/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43199661",
@@ -2342,12 +2507,27 @@
 "Outcomes",
 "Paratenon"
 ],
-"meshTerms": [],
+"meshTerms": [
+"Humans",
+"Achilles Tendon",
+"Weight-Bearing",
+"Female",
+"Male",
+"Rupture",
+"Adult",
+"Tendon Injuries",
+"Minimally Invasive Surgical Procedures",
+"Suture Techniques",
+"Range of Motion, Articular",
+"Treatment Outcome",
+"Middle Aged",
+"Patient Satisfaction"
+],
 "pubTypes": [
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199661/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43197802",
@@ -2378,7 +2558,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197802/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43197665",
@@ -2413,7 +2593,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197665/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43197364",
@@ -2437,7 +2617,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197364/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43196846",
@@ -2474,7 +2654,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196846/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43196250",
@@ -2505,7 +2685,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196250/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43196231",
@@ -2540,7 +2720,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196231/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43194520",
@@ -2569,7 +2749,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43194520/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43148028",
@@ -2594,7 +2774,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43148028/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43199811",
@@ -2625,7 +2805,37 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199811/",
-"impactScore": 32
+"impactScore": 31
+},
+{
+"pmid": "43211210",
+"title": "Association of admission TyG-BRI with in-hospital mortality in elderly patients with intertrochanteric femur fractures treated with A-PFN.",
+"authors": [
+"Sarıtaş TB",
+"Yavuz S",
+"Ertürk C"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-15",
+"abstract": "Intertrochanteric femur fractures carry high in-hospital mortality in elderly patients, and simple, early prognostic biomarkers are clinically valuable. The triglyceride-glucose-body roundness index (TyG-BRI) is a composite marker integrating insulin resistance and visceral adiposity. We investigated whether TyG-BRI calculated at hospital admission predicts in-hospital mortality in elderly patients treated with an antirotator proximal femoral nail (A-PFN) for intertrochanteric femur fracture. In this single-center retrospective cohort study, patients aged ≥ 65 years with low-energy intertrochanteric femur fracture treated with A-PFN within 48 h (January 2021-January 2026) were reviewed; 296 of 678 eligible patients were included. TyG-BRI was calculated from admission fasting triglyceride, fasting glucose, waist circumference, and height. The primary outcome was all-cause in-hospital mortality. Discrimination was assessed by receiver operating characteristic (ROC) analysis; associations were tested with univariate and hierarchical multivariable logistic regression (Model A: age, sex; Model B: additionally hypertension, diabetes mellitus, cerebrovascular disease, and smoking). In-hospital mortality was 13.9% (41/296). TyG-BRI did not differ between non-survivors and survivors (median 40.0 vs 35.2; p = 0.234). The ROC area under the curve for TyG-BRI was 0.558 (95% CI, 0.467-0.652), which was non-significant, and the confidence intervals of all evaluated indices included 0.500. TyG-BRI was not associated with mortality in univariate analysis (OR, 1.008; 95% CI, 0.989-1.027; p = 0.403) or in the fully adjusted model (Model B adjusted OR, 1.008; 95% CI, 0.989-1.028; p = 0.407). Smoking was the only independent predictor of in-hospital mortality (adjusted OR, 2.312; 95% CI, 1.117-4.785; p = 0.024). Admission TyG-BRI does not predict in-hospital mortality in elderly patients undergoing A-PFN for intertrochanteric femur fracture. In-hospital mortality in this population appears to be driven by acute systemic stress and comorbidity burden rather than chronic metabolic-anthropometric risk, and smoking emerged as a stronger, readily available predictor. III (prognostic).",
+"doi": "10.1016/j.injury.2026.113997",
+"keywords": [
+"Geriatric hip fracture",
+"In-hospital mortality",
+"Insulin resistance",
+"Intertrochanteric femur fracture",
+"Proximal femoral nail",
+"TyG-BRI index"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211210/",
+"impactScore": 31
 },
 {
 "pmid": "43192979",
@@ -2661,7 +2871,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192979/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43192066",
@@ -2694,7 +2904,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192066/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43191868",
@@ -2729,7 +2939,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191868/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43191863",
@@ -2763,7 +2973,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191863/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43191862",
@@ -2798,7 +3008,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191862/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43191855",
@@ -2821,7 +3031,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191855/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43191854",
@@ -2852,7 +3062,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191854/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43190970",
@@ -2884,7 +3094,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190970/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43188611",
@@ -2918,7 +3128,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43188611/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43187971",
@@ -2972,7 +3182,7 @@
 "Observational Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43187971/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43044057",
@@ -3017,7 +3227,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43044057/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43125515",
@@ -3057,7 +3267,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125515/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43125514",
@@ -3089,7 +3299,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125514/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43125513",
@@ -3124,7 +3334,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125513/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43125512",
@@ -3162,7 +3372,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125512/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43125511",
@@ -3204,7 +3414,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125511/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43184891",
@@ -3233,7 +3443,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184891/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43184748",
@@ -3283,7 +3493,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184748/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43184739",
@@ -3329,7 +3539,7 @@
 "Observational Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184739/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43184724",
@@ -3382,7 +3592,7 @@
 "Comparative Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184724/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43181991",
@@ -3414,7 +3624,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181991/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43181032",
@@ -3453,7 +3663,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181032/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43181031",
@@ -3490,7 +3700,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181031/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43173343",
@@ -3520,7 +3730,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43173343/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43198415",
@@ -3559,7 +3769,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198415/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43186526",
@@ -3596,7 +3806,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186526/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43186521",
@@ -3627,7 +3837,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186521/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43179346",
@@ -3654,381 +3864,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43179346/",
-"impactScore": 29
-},
-{
-"pmid": "43170860",
-"title": "Artificial intelligence and the future of electrocardiogram education.",
-"authors": [
-"McLaren JTT",
-"El-Baba M",
-"Patocka C"
-],
-"journal": "CJEM",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "editorial",
-"pubDate": "2026-12-11",
-"abstract": "",
-"doi": "10.1016/j.cjca.2024.06.014",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Editorial"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170860/",
-"impactScore": 29
-},
-{
-"pmid": "43188256",
-"title": "Validation, clinical utility, and strategic implementation of the Pediatric Polytrauma CT-Indication (PePCI) score: a multicenter analysis of the TraumaRegister DGU®.",
-"authors": [
-"Wintges K",
-"Maack C",
-"Strahl A",
-"Frosch KH",
-"Lefering R",
-"Cramer C"
-],
-"journal": "Scandinavian journal of trauma, resuscitation and emergency medicine",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "Injuries remain the leading cause of death in children and adolescents across high-income countries. Whole-body computed tomography (WBCT) is widely utilized in pediatric trauma resuscitation, yet its liberal application exposes children to cumulative ionizing radiation and an elevated lifetime attributable malignancy risk. Existing criteria rely heavily on the injury mechanism, which demonstrates low specificity for identifying life-threatening anatomical lesions. We previously developed the Pediatric Polytrauma CT-Indication (PePCI) score, a physiology-based algorithm designed to guide imaging utilization. This study externally validates the PePCI score in a large multicenter registry cohort. A retrospective multicenter registry analysis was conducted using the TraumaRegister DGU® (TR-DGU), including pediatric and adolescent patients (≤16 years, Abbreviated Injury Scale ≥ 2) treated in Germany, Austria, or Switzerland between 2014 and 2023. Sequential exclusions comprised documentation via basic dataset only, age > 16 years, inter-hospital transfers, and records with incomplete data on any PePCI component. The PePCI score (range 0-17 points) integrates the corrected Glasgow Coma Scale (cGCS), BE, initial unconsciousness, eFAST status, and the number of affected body regions. Patients were stratified into three risk categories: low (score 0-4), intermediate (5-10), and high (>10). The primary discriminative endpoint was severe anatomical injury (Injury Severity Score [ISS] ≥24). Of 8,041 included patients (mean age 11.2 years; 65.8% male), 4,330 (53.9%), 2,089 (26.0%), and 1,622 (20.2%) were classified as low-, intermediate-, and high-risk, respectively. Mean ISS increased progressively from 11.0 ± 6.2 (low-risk) to 18.2 ± 9.4 (intermediate-risk) and 28.4 ± 15.7 (high-risk), with ISS ≥ 24 present in 5.7%, 25.9%, and 62.6% of cases, respectively. Mortality was 0.1%, 1.2%, and 24.7%, respectively, with 93.0% of all deaths occurring in the high-risk group. The PePCI score discriminated severe injury (ISS ≥ 24) with an AUC of 0.844 (95% CI 0.832-0.856). A PePCI threshold > 4 demonstrated a sensitivity of 86.4% and an NPV of 94.3% for ISS ≥ 24, while higher threshold > 10 achieved high specificity of 90.3%. Despite near-zero mortality in the low-risk group, 53.9% of these patients underwent WBCT (n = 2,334). WBCT utilization rates increased across tiers to 75.1% in the intermediate-risk group and 78.5% in the high-risk group. The PePCI score demonstrates external validity for stratifying injury severity and mortality in pediatric trauma room activations. Stratification effectively discriminates high-risk patients requiring immediate WBCT from a low-risk cohort exhibiting minimal mortality in whom conservative or selective diagnostics may be safely considered. Implementing physiology-based scoring aligns pediatric trauma workflows with ALARA and ALADAIP radiation protection principles.",
-"doi": "10.3390/diagnostics13071218",
-"keywords": [
-"ALADAIP",
-"ALARA",
-"External validation",
-"PePCI score",
-"Pediatric trauma",
-"Radiation exposure",
-"Selective CT",
-"TraumaRegister DGU®",
-"Triage",
-"Whole-body computed tomography"
-],
-"meshTerms": [
-"Humans",
-"Retrospective Studies",
-"Registries",
-"Tomography, X-Ray Computed",
-"Multiple Trauma",
-"Child",
-"Male",
-"Female",
-"Adolescent",
-"Child, Preschool",
-"Infant",
-"Switzerland",
-"Germany",
-"Austria",
-"Injury Severity Score",
-"Glasgow Coma Scale"
-],
-"pubTypes": [
-"Journal Article",
-"Multicenter Study",
-"Validation Study"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43188256/",
 "impactScore": 28
-},
-{
-"pmid": "43186525",
-"title": "The fate of free bone fragments in open long bone fractures. Should we keep them or bin them? A case series, proposal of the Bone Preservation Scoring System (BPSS) and review of the literature.",
-"authors": [
-"Apostolou CD",
-"Chatzipanagiotou G",
-"Masouros P",
-"Garnavos C",
-"Yiannakopoulos C"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "The management of devitalized and contaminated free bone fragments in open long bone fractures remains controversial. Retaining such fragments may increase the risk of infection and nonunion, whereas discarding them can result in significant bone defects requiring complex reconstruction. To present a case series of patients with open long bone fractures of lower limb and free critical-sized bone fragments and to propose a novel scoring system to assist in decision-making. We retrospectively reviewed seven patients, treated in our Hospital, with open long bone fractures (six tibial and one femoral) associated with extruded or free bone fragments measuring 3-10 cm. We propose the Bone Preservation Scoring System (BPSS), based on six parameters: fracture location, patient age, vascular status, fragment size, contamination level and attached or not attached to soft tissues (range 0-8). The BPSS was retrospectively applied to assess its potential utility in guiding treatment decisions. We reviewed also the literature concerning extruded lower limb fragment cases which reimplanted and retrospectively calculated the BPSS for these verified united cases. Bone union was achieved in all seven patients within 3-7 months. In five patients the bone fragment was retained, while in two patients it was discarded and managed with the induced membrane technique. No major complications were observed. All patients regained pain-free ambulation. The BPSS score was found to be ≥ 5 in patients in whom the free bone fragment was preserved, and ≤ 4 in patients in whom it was discarded. Of the fifteen successful cases, found in the literature twelve had a calculated BPSS equal or greater than 5, two had a score of lower than 5, and one had a score of 4 or 5 due to insufficient data regarding limb vascularity. Preservation of free critical-sized bone fragments in selected patients appears to be safe and feasible. The BPSS may serve as a useful decision-support tool; however, further validation in larger cohorts is required. BPSS ≥ 5 is favorable for successful fragment reimplantation.",
-"doi": "10.1016/j.injury.2026.113986",
-"keywords": [
-"Bone defect",
-"Bone loss",
-"Femur",
-"Open fracture",
-"Tibia",
-"Trauma"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186525/",
-"impactScore": 28
-},
-{
-"pmid": "43186522",
-"title": "Is a mandatory cranial computed tomography in elderly patients on anticoagulation without any neurological symptoms after a low-energy trauma necessary?",
-"authors": [
-"N C F Nascimento D",
-"Tehlen S",
-"Wild M"
-],
-"journal": "Injury",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "Current Guidelines recommends a cranial computed tomography scan (CCT) to rule out intracranial hemorrhage (ICH) after a traumatic brain injury (TBI) in patients ≥ 65 years old who are receiving anticoagulation. This study aimed to investigate whether these patients really require a CCT after a low energy fall in the absence of neurological symptoms. We performed a retrospective study in a level 1 trauma center between January 1st 2013 and December 31st 2022. All patients ≥ 65 years with oral anticoagulation presenting to the Emergency Department (ED) after a low-energy trauma receiving a CCT due a TBI were included. We analyzed demographic data, including age, anticoagulation and clinical data like Glasgow Coma Scale (GCS), existence and type of ICH, treatment and mortality. Among 14,712 patients who underwent CCT, 4523 fulfilled the criteria and were included in this study. The number of CCTs and patients receiving anticoagulant therapy has statistically increased over the past 10 years, respectively 46% increase in CCTs and 115% increase in anticoagulant intake. 264 patients (5.8%) were diagnosed with an ICH, but only 29 patients (0.6%) required surgery and 187 (4,1%) patients were ≥ 80 years old. The mortality rate in the overall sample was 0.8% (37 patients). Significant factors (p < 0.05) for ICH occurrence included monotherapy with clopidogrel, the use of multiple oral anticoagulants and a GCS less than 15. The current guidelines do not adequately consider the specific characteristics of anticoagulated elderly patients. Future studies should assess whether CCT is mandatory in these patients following low-energy TBI, given that ICH are rare and, with few exceptions, have no therapeutic consequences. If a CCT were indicated only for patients taking clopidogrel or a combination therapy with a GCS less than 15 and aged 80 years or older, the number of CCTs could be reduced by 23.5%, with an overall mortality rate of only 0.09%. This would reduce both patient radiation exposure and hospital costs. While the findings suggest that CCT may be overused, further evidence is required before CCT imaging can be safely withheld in this patient population.",
-"doi": "10.1016/j.injury.2026.113965",
-"keywords": [
-"Anticoagulation",
-"Cranial computed tomography",
-"Elderly",
-"Traumatic brain injury"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186522/",
-"impactScore": 28
-},
-{
-"pmid": "43170975",
-"title": "Pancreatic trauma in the Netherlands: incidence, management and outcomes.",
-"authors": [
-"Tol MC",
-"Scharringa SA",
-"van Diepen M",
-"Krijnen P",
-"Huurman VAL",
-"de Koning EJP",
-"Schipper IB",
-"PARAAT Study Group"
-],
-"journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "Pancreatic trauma is rare, and its management and long-term endocrine outcomes remain incompletely characterised. We estimated national incidence and described injury patterns, management and outcomes in a Dutch multicentre cohort. As a secondary exploratory aim, we assessed barriers to autologous islet transplantation (IAT) among patients undergoing pancreatic resection in this study. National incidence of hospital-admitted pancreatic injury was estimated using aggregated Dutch National Trauma Registry data for 2012-2021. A separate retrospective cohort from 14 hospitals provided detailed clinical data. Pancreatic resection frequencies and exploratory unadjusted associations with resection were described. The IAT assessment characterised potential barriers rather than confirmed eligibility or clinical effectiveness. The national registry identified 453 patients, corresponding to an incidence of 2.65 per 10⁶ person-years. The detailed cohort included 271 patients, of whom 90 had high-grade injuries. Partial resection was performed in 24/271 patients (8.9%, 95% CI 6.0-12.8%): 1/181 with low-grade injuries (0.6%) and 23/90 with high-grade injuries (25.6%). Among adults with high-grade injury, 22/62 underwent resection (35.5%). One resected patient had non-viable pancreatic tissue, a study-defined absolute barrier to IAT, and 13 had concomitant liver injury, a relative contraindication requiring individual assessment. Pancreatic trauma is uncommon, and resection was used selectively, also for high-grade injuries, in this multicentre cohort. These data do not establish the comparative effectiveness of treatment strategies. Most resected patients had no documented absolute IAT contraindication as defined for this study, but actual suitability, technical feasibility and clinical benefit remain unestablished.",
-"doi": "10.1016/j.transproceed.2004.04.057",
-"keywords": [
-"Diabetes mellitus",
-"Islet transplantation",
-"Pancreas resection",
-"Pancreatic injury",
-"Visceral trauma"
-],
-"meshTerms": [
-"Humans",
-"Netherlands",
-"Female",
-"Incidence",
-"Male",
-"Pancreas",
-"Adult",
-"Registries",
-"Retrospective Studies",
-"Middle Aged",
-"Pancreatectomy",
-"Islets of Langerhans Transplantation",
-"Aged",
-"Abdominal Injuries"
-],
-"pubTypes": [
-"Journal Article",
-"Multicenter Study"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170975/",
-"impactScore": 28
-},
-{
-"pmid": "43170951",
-"title": "Activity-based prognostication of clinical outcomes in older adults with burn injuries: a retrospective study.",
-"authors": [
-"Lee JH",
-"Jinsi M",
-"Feldman MJ",
-"Hobgood S"
-],
-"journal": "Journal of burn care & research : official publication of the American Burn Association",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "Older adults with burn injuries experience disproportionately poor outcomes, yet the contribution of baseline functional status to burn prognostication remains incompletely understood. We evaluated whether pre-injury dependence in activities of daily living (ADLs) and instrumental activities of daily living (IADLs) independently predicts in-hospital mortality and discharge disposition among older adults with burn injuries. We conducted a retrospective cohort study of 325 adults aged ≥65 years admitted to an American Burn Association-verified burn center between 2020 and 2024. Multivariable logistic regression was used to evaluate associations between baseline ADL and IADL dependence and in-hospital mortality and discharge disposition after adjustment for total body surface area (TBSA), inhalation injury, renal insufficiency, comorbidities, and burn location. ADL dependence was associated with in-hospital mortality in the parsimonious model, although this association was no longer statistically significant after full adjustment. In fully adjusted analyses, renal insufficiency and respiratory comorbidity were independently associated with mortality. IADL dependence, TBSA, inhalation injury, and renal insufficiency were independently associated with discharge to post-acute care. Pre-injury functional status demonstrated outcome-specific associations in older adults with burn injuries. IADL dependence was independently associated with post-acute care placement after adjustment for burn severity and other clinical characteristics, whereas ADL and IADL dependence were not independently associated with in-hospital mortality in the fully adjusted model. These findings suggest that pre-injury IADL status may provide additional information for anticipating post-acute care needs beyond traditional measures of burn severity.",
-"doi": "10.1093/jbcr/irag204",
-"keywords": [
-"activities of daily living",
-"burn",
-"instrumental activities of daily living",
-"older adults"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170951/",
-"impactScore": 28
-},
-{
-"pmid": "43170859",
-"title": "Practice patterns in the management of skin and soft tissue infections: a survey of Canadian emergency physicians.",
-"authors": [
-"Barnabi P",
-"Ohle R",
-"Savage DW",
-"Yan JW",
-"Deb S",
-"Adler S",
-"Sandino-Gold G",
-"Yadav K"
-],
-"journal": "CJEM",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "Cellulitis and skin abscess are the most common skin and soft tissue infections; however, current practice patterns remain unclear. The objective was to characterize management of skin and soft tissue infections by Canadian emergency department (ED) physicians. A researcher with expertise in survey methodology developed an electronic survey regarding current management strategies for skin and soft tissue infections. The survey was distributed to members of the Canadian Association of Emergency Physicians with additional surveys distributed to five Ontario EDs due to a low response rate. Residents and medical students were excluded. Quantitative data were described using descriptive statistics with 95% confidence intervals (CI). A total of 148 emergency physicians responded to the survey: 64.2% male, 37.2% practicing for 0-9 years, and 68.2% working in urban centres. Cephalexin was the first-choice oral antibiotic to treat cellulitis for most respondents (87.8%, 95% CI 81.6-92.2%). Only 9.5% (95% CI 5.7-15.3%) prescribed cefadroxil despite more convenient twice-daily dosing. Most respondents did not prescribe nonsteroidal anti-inflammatory drugs as adjunctive treatment (73.6%). For patients with skin abscess and methicillin-resistant Staphylococcus aureus risk factors requiring intravenous (IV) antibiotics, 83.1% selected either vancomycin or clindamycin. No respondent selected single-dose IV dalbavancin. In this predominantly Ontario-based sample, practice patterns of emergency physicians largely align with current Canadian best practice recommendations. Most physicians choose oral cephalexin to treat uncomplicated cellulitis, and IV vancomycin or clindamycin for the management of more severe cellulitis with methicillin-resistant Staphylococcus aureus risk factors. The minimal use of cefadroxil and dalbavancin (a single-dose antibiotic) suggests that barriers to the adoption of more convenient antibiotic regimens must be explored.",
-"doi": "10.1186/s12913-018-3751-0",
-"keywords": [
-"Antibiotics",
-"Cellulitis",
-"Emergency medicine"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170859/",
-"impactScore": 28
-},
-{
-"pmid": "43170810",
-"title": "Emergency department-based comparison of inflammatory biomarkers and established scoring systems for mortality prediction in Fournier's gangrene.",
-"authors": [
-"Ertürk N",
-"Ercan FG",
-"İçme F",
-"Avcıoğlu G",
-"Özensoy HS"
-],
-"journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "Fournier gangrene (FG) is a rapidly progressing, life-threatening emergency where early risk assessment can help determine the prognosis. Traditional scoring systems, including the Fournier Gangrene Severity Index (FGSI), Simplified FGSI (SFGSI), Laboratory Risk Indicator for Necrotizing Fasciitis (LRINEC), and Fournier Gangrene Mortality Index (FGMI), require multiple parameters and may be less practical in emergency settings. This study aimed to evaluate the discriminative performance of readily available inflammatory biomarkers, including the neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte ratio (PLR), C-reactive protein-to-albumin ratio (CAR), systemic immune-inflammation index (SII), and procalcitonin (PCT), for in-hospital mortality and to compare their performance with that of established scoring systems in patients with FG. This retrospective observational cohort study included adult patients hospitalized with FG from the emergency department of a tertiary care hospital between April 2019 and August 2024. Demographic, clinical, and laboratory data were obtained from electronic medical records. Inflammatory biomarkers and FG-specific scoring systems (FGSI, SFGSI, LRINEC, and FGMI) were retrospectively calculated based on initial admission values. Discriminative performance was assessed using receiver operating characteristic (ROC) curve analysis. A p-value < 0.05 was considered statistically significant. A total of 154 patients were included, of whom 32 (20.8%) died during hospitalization. FGMI showed the numerically highest observed AUC (0.750, 95% CI 0.661-0.839), followed by CAR (AUC 0.743, 95% CI 0.641-0.846), FGSI (AUC 0.702, 95% CI 0.597-0.807), SFGSI (AUC 0.697, 95% CI 0.602-0.793), PCT (AUC 0.689, 95% CI 0.597-0.781), and LRINEC (AUC 0.672, 95% CI 0.568-0.776). SII and PLR did not show statistically significant discrimination for in-hospital mortality. NLR showed limited discrimination (AUC, 0.625; 95% CI, 0.514-0.736). After adjustment for multiple pairwise comparisons, FGMI had significantly higher AUCs than SII and NLR; no other pairwise differences remained statistically significant. FGMI had the highest observed AUC, followed by CAR, and demonstrated moderate discrimination for in-hospital mortality. After Holm correction, the AUC of FGMI was significantly higher than those of SII and NLR, while no other pairwise differences remained statistically significant. Prospective studies assessing calibration and clinical utility are required before these measures can be recommended for clinical decision-making.",
-"doi": "10.1093/jnci/dju124",
-"keywords": [
-"Emergency department",
-"Fournier’s gangrene",
-"Fournier’s gangrene mortality ındex",
-"Mortality prediction",
-"Risk stratification",
-"İnflammatory biomarkers"
-],
-"meshTerms": [
-"Humans",
-"Fournier Gangrene",
-"Male",
-"Biomarkers",
-"Female",
-"Emergency Service, Hospital",
-"Retrospective Studies",
-"Middle Aged",
-"Severity of Illness Index",
-"Hospital Mortality",
-"Aged",
-"C-Reactive Protein",
-"Procalcitonin",
-"Risk Assessment",
-"Prognosis",
-"ROC Curve",
-"Predictive Value of Tests"
-],
-"pubTypes": [
-"Journal Article",
-"Observational Study",
-"Comparative Study"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170810/",
-"impactScore": 28
-},
-{
-"pmid": "43062363",
-"title": "Terminology Without Consensus: A Thematic Analysis of Nomenclature Choice and Program Structure Among Expanded EMS Programs in a Single State.",
-"authors": [
-"Stanciu E",
-"Kamholz JC",
-"Gage CB",
-"Powell JR",
-"Riel KM",
-"van den Bergh SL",
-"O'Connor L",
-"Rowe J",
-"Panchal AR",
-"Ulintz AJ"
-],
-"journal": "Prehospital emergency care",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-11",
-"abstract": "Expanded emergency medical services (E-EMS) programs, such as mobile integrated health care (MIH) and community paramedicine (CP), are increasingly common in the United States (U.S.). Although an international consensus definition exists specifically for CP, the terminology used by active U.S. E-EMS programs is poorly described, yet has important implications for program visibility, stakeholder engagement, evaluation, and policy. We sought to characterize how E-EMS programs in a single state describe themselves and factors associated with their chosen terminology. We conducted a qualitative thematic analysis of semi-structured interviews with E-EMS programs in Ohio. We used \"E-EMS\" as a historically established, neutral umbrella term to avoid prespecifying MIH, CP, or MIH-CP terminology during program identification. We identified E-EMS programs through voluntary reports to Ohio EMS, the Emergency Triage, Treat, and Transport (ET3) roster, publicly reported E-EMS programs on national dashboards, and snowball sampling. An interviewee from each E-EMS program participated in a recorded semi-structured interview focused on E-EMS program terminology, goals, services, and partnerships. Interview transcripts were reviewed by two coders, with discrepancies discussed with and adjudicated by a third reviewer. We used an inductive approach to develop the codebook, followed by thematic analysis to identify themes and subthemes. We identified 58 E-EMS programs meeting inclusion criteria; 23 participated and were included in the analysis. Participants described inconsistent use and varying interpretation of common terms such as MIH, CP, or MIH-CP; one in four used alternative terminology (e.g., neighborhood paramedic, EMS outreach). Participants attributed their terminology choices to the variability in MIH definitions and to limited understanding of MIH or CP among patients or external stakeholders. Despite variation in program terminology, program goals were consistently focused on filling unmet community needs, and program services were uniformly described as adaptable and reliant upon partnerships outside of EMS. The terminology used to describe E-EMS programs in a single state varied considerably. Despite this, E-EMS program goals and services were consistent, suggesting early convergence upon the core mission of E-EMS programs. Participants perceived inconsistent or unfamiliar terminology as a barrier to patient awareness, referral generation, and stakeholder engagement.",
-"doi": "10.1080/10903127.2026.2765886",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43062363/",
-"impactScore": 28
-},
-{
-"pmid": "43171032",
-"title": "Multimodality Imaging of Coronary Microvascular Dysfunction in HFpEF: Phenotyping, Diagnosis, and Prognostic Implications.",
-"authors": [
-"El Marzouki I",
-"Salvat M",
-"Polatera EU",
-"Riou L",
-"Djaïleb L",
-"Barone-Rochette G"
-],
-"journal": "Current heart failure reports",
-"journalTier": 3,
-"journalSJR": null,
-"articleType": "review",
-"pubDate": "2026-12-11",
-"abstract": "Coronary microvascular dysfunction (CMD) is increasingly recognized as an important potential contributor to the pathophysiology of heart failure with preserved ejection fraction (HFpEF), linking comorbidities, myocardial ischemia and diastolic dysfunction. This review summarizes the mechanistic rationale for CMD in HFpEF and discusses how contemporary imaging can support diagnosis, phenotyping, and prognostic assessment. Multimodality imaging now enables noninvasive and invasive evaluation of myocardial blood flow, coronary flow reserve, and microvascular resistance in HFpEF. Positron emission tomography remains the most established noninvasive reference standard for absolute myocardial blood flow quantification, while cadmium-zinc-telluride single-photon emission computed tomography, cardiovascular magnetic resonance, transthoracic Doppler echocardiography, myocardial contrast echocardiography, cardiac computed tomography, and invasive coronary function testing provide complementary information. Across studies, CMD has frequently been associated with worse diastolic function, higher natriuretic peptide levels, increased risk of heart failure hospitalization, and adverse cardiovascular outcomes. However, current evidence remains predominantly observational, diagnostic thresholds are heterogeneous, and different modalities interrogate overlapping but non-identical physiological domains. Emerging imaging strategies may help distinguish structural, functional, and vasomotor endotypes and support more precise risk stratification. CMD represents a measurable and prognostically relevant HFpEF endotype, although its causal role remains unresolved. Integrating multimodality imaging into HFpEF evaluation may improve mechanistic phenotyping and support precision-medicine approaches, but standardized diagnostic pathways and prospective outcome-driven trials remain needed.",
-"doi": "10.1007/s11897-026-00794-5",
-"keywords": [
-"Cardiovascular Imaging",
-"Coronary Microvascular Dysfunction",
-"Heart Failure with Preserved Ejection Fraction",
-"Myocardial Flow Reserve"
-],
-"meshTerms": [
-"Humans",
-"Multimodal Imaging",
-"Prognosis",
-"Heart Failure",
-"Coronary Circulation",
-"Phenotype",
-"Stroke Volume",
-"Microcirculation",
-"Coronary Vessels"
-],
-"pubTypes": [
-"Journal Article",
-"Review"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171032/",
-"impactScore": 27
 },
 {
 "pmid": "43207861",
@@ -4206,6 +4042,35 @@
 "impactScore": 26
 },
 {
+"pmid": "43212453",
+"title": "Acute quadriparesis with high-degree atrioventricular block: a metabolic mimic.",
+"authors": [
+"Ganesh MMS",
+"Amrithanand VT",
+"Somasundaram A"
+],
+"journal": "International journal of emergency medicine",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-17",
+"abstract": "Hypokalaemia is a common electrolyte disturbance in the emergency department, typically associated with cardiac repolarisation abnormalities and, in severe cases, potentially life-threatening dysrhythmias [1, 2]. Severe potassium depletion can also cause acute flaccid paralysis and, less commonly, atrioventricular (AV) conduction abnormalities. We describe profound hypokalaemia associated with proximal renal tubular acidosis, presenting with acute ascending quadriparesis and reversible high-degree AV block. This case highlights advanced AV conduction disturbance in the setting of renal potassium depletion and the importance of bedside ECG recognition and electrolyte assessment in identifying a reversible metabolic cause. A 56-year-old man with known proximal renal tubular acidosis presented to the emergency department with a two-day history of progressive, symmetrical ascending flaccid quadriparesis, preceded by severe vomiting and interruption of oral potassium supplementation. A 12-lead ECG obtained on arrival revealed a ventricular rate of 43 beats/min, high-degree AV block, diffuse ST-segment depression and prominent U waves with apparent QT-interval prolongation. Laboratory evaluation confirmed profound hypokalaemia (serum potassium 1.67 mEq/L). Cardiac troponin was not elevated, thyroid function was normal, and echocardiography showed preserved biventricular systolic function without regional wall-motion abnormalities. The patient received intravenous and oral potassium chloride replacement under continuous cardiac monitoring. 1:1 AV conduction was restored within 8 h of initiating potassium replacement. Neuromuscular weakness improved alongside electrolyte correction, with complete recovery of motor strength within 72 h. Profound hypokalaemia can present with concurrent neurological and cardiac manifestations, mimicking primary neurological and cardiac conditions. In patients presenting with acute flaccid weakness and bradyarrhythmia, bedside ECG recognition and early electrolyte assessment are essential to identifying a potentially reversible metabolic cause. Timely, monitored potassium replacement can result in rapid recovery of cardiac conduction and neuromuscular function.",
+"doi": "10.14740/jmc.v9i6.3058",
+"keywords": [
+"Atrioventricular block",
+"Electrocardiogram",
+"Hypokalaemia",
+"Metabolic mimic",
+"Quadriparesis"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43212453/",
+"impactScore": 23
+},
+{
 "pmid": "43197350",
 "title": "Diagnostic performance of a retrospectively simulated four-slice brain CT protocol for detecting ventriculoperitoneal shunt malfunction in children.",
 "authors": [
@@ -4237,7 +4102,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197350/",
-"impactScore": 23
+"impactScore": 22
 },
 {
 "pmid": "43125517",
@@ -4256,7 +4121,7 @@
 "Published Erratum"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125517/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125516",
@@ -4277,7 +4142,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125516/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125510",
@@ -4322,7 +4187,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125510/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125509",
@@ -4345,7 +4210,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125509/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125508",
@@ -4368,7 +4233,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125508/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125507",
@@ -4410,7 +4275,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125507/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125506",
@@ -4431,7 +4296,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125506/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125505",
@@ -4454,7 +4319,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125505/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125504",
@@ -4475,7 +4340,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125504/",
-"impactScore": 22
+"impactScore": 21
 },
 {
 "pmid": "43125503",
@@ -4496,7 +4361,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125503/",
-"impactScore": 22
+"impactScore": 21
 }
 ]
 }
