@@ -1,25 +1,24 @@
 {
-"generatedAt": "2026-12-22T02:59:23.000Z",
+"generatedAt": "2026-12-23T01:56:32.000Z",
 "daysBack": 7,
 "journalCount": 59,
 "stats": {
-"total": 125,
+"total": 131,
 "byType": {
 "systematic-review": 1,
-"review": 10,
+"review": 11,
 "letter": 14,
-"original": 93,
-"rct": 1,
+"original": 100,
 "case-report": 1,
-"editorial": 5
+"editorial": 4
 },
 "byTier": {
-"1": 62,
+"1": 68,
 "2": 39,
 "3": 24
 },
-"topScore": 67,
-"avgScore": 36
+"topScore": 66,
+"avgScore": 37
 },
 "articleOfWeek": {
 "pmid": "42242732",
@@ -63,7 +62,7 @@
 "Systematic Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42242732/",
-"impactScore": 67
+"impactScore": 66
 },
 "articles": [
 {
@@ -108,7 +107,48 @@
 "Systematic Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42242732/",
-"impactScore": 67
+"impactScore": 66
+},
+{
+"pmid": "43226844",
+"title": "Cellular therapies for ARDS: promising strategies to address translational challenges.",
+"authors": [
+"Salve P",
+"Warren AJM",
+"Rezoagli E",
+"Camprubri-Rimblas M",
+"Li Bassi G",
+"Krasnodembskaya A",
+"English K",
+"Curley GF",
+"Zhang H",
+"Matthay MA",
+"Artigas A",
+"Shankar-Hari M",
+"Laffey JG"
+],
+"journal": "Intensive care medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "review",
+"pubDate": "2026-12-22",
+"abstract": "In preclinical studies of acute respiratory distress syndrome (ARDS), allogenic mesenchymal stromal cells (MSCs) exert a broad range of potentially beneficial immunomodulatory effects, reducing excessive inflammation, decreasing lung oedema, exerting antimicrobial effects, and promoting lung injury resolution and repair. Despite these promising immunomodulatory and reparative mechanisms of action, clinical trials to date have not demonstrated consistent benefit for MSCs in patients with ARDS. Specific translational challenges exist regarding clinical testing of MSC therapies that need to be overcome prior to definitive trials to determine whether MSC therapies exert benefit-or not-for patients with ARDS. This review critically examines the translational gap between preclinical efficacy and clinical outcomes and proposes approaches to unlock their therapeutic potential for ARDS. We focus on emerging cell-free approaches to circumvent the limitations of whole-cell therapies such as extracellular vesicles, engineered nanocarriers, and programmable 'living' therapeutics, and consider how precision medicine frameworks could optimise patient selection to maximise therapeutic response to better realise the clinical potential of MSC-based interventions in patients with ARDS. Cell-based therapies, particularly mesenchymal stromal cells (MSCs), demonstrate promising immunomodulatory and reparative mechanisms of action but have not shown consistent benefit in patients with ARDS. This review critically examines the translational gap between preclinical efficacy and clinical outcomes and proposes approaches to unlock their therapeutic potential for ARDS.",
+"doi": "10.1164/rccm.202303-0558ws",
+"keywords": [
+"Acute lung injury",
+"Cell therapies",
+"Critical illness",
+"Micro-RNA",
+"Nanotherapy",
+"Precision medicine"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article",
+"Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226844/",
+"impactScore": 58
 },
 {
 "pmid": "43200104",
@@ -149,7 +189,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43200104/",
-"impactScore": 53
+"impactScore": 52
 },
 {
 "pmid": "43198661",
@@ -182,7 +222,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198661/",
-"impactScore": 53
+"impactScore": 52
 },
 {
 "pmid": "42705904",
@@ -221,7 +261,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42705904/",
-"impactScore": 53
+"impactScore": 52
 },
 {
 "pmid": "42637522",
@@ -259,7 +299,154 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42637522/",
-"impactScore": 53
+"impactScore": 52
+},
+{
+"pmid": "43226843",
+"title": "U-PHOENYCS-a universal classification tool for hospital-acquired pneumonia patients.",
+"authors": [
+"Martin FP",
+"Motos A",
+"Roquilly A"
+],
+"journal": "Intensive care medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-22",
+"abstract": "",
+"doi": "10.1183/13993003.01314-2015",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226843/",
+"impactScore": 49
+},
+{
+"pmid": "43224486",
+"title": "Preserved anabolic capacity after critical illness: yes, but where to go next?",
+"authors": [
+"Sundström Rehal M",
+"Fischer-Hammerschmied A",
+"Mandić M",
+"Tardif N",
+"Rooyackers O"
+],
+"journal": "Critical care (London, England)",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-21",
+"abstract": "",
+"doi": "10.1113/jphysiol.2008.153916",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43224486/",
+"impactScore": 48
+},
+{
+"pmid": "43223444",
+"title": "Serial ETCO2 Measurements During Cardiopulmonary Resuscitation: Association with ROSC and Prognostic Relevance to Termination of Resuscitation - A Multicentre Prospective Observational Study.",
+"authors": [
+"Yılmaz G",
+"Özer MR",
+"Köylü R",
+"Bora ES",
+"Aksu ŞH",
+"Arıkan C",
+"Çekmen B",
+"Ataş İ",
+"İnan G",
+"Arslan M",
+"Bol O",
+"Demir O",
+"Şahin N",
+"Şahin H",
+"Erdoğan A",
+"Demir HA",
+"Küçükceran K",
+"Ayrancı MK",
+"Akıllı NB",
+"Güler EE",
+"Coşkun F",
+"Torun A",
+"Ersunan G",
+"Bilir Ö",
+"Baykan N",
+"Toker İ",
+"Salt Ö",
+"Çelik A",
+"Hür İ",
+"Gönüllü H",
+"Bekfelavi A",
+"Kadıoğlu E",
+"Can O",
+"Özkaya E",
+"Gedik S",
+"Sarbay İ",
+"Çalık M",
+"Aktaş İ"
+],
+"journal": "Resuscitation",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "To investigate the association between serial end-tidal carbon dioxide (ETCO2) measurements and return of spontaneous circulation (ROSC) during cardiopulmonary resuscitation (CPR), and their potential prognostic relevance to termination of resuscitation (TOR). This prospective multicentre observational study included adults with nontraumatic cardiac arrest. We monitored ETCO2 after intubation and recorded it every minute until ROSC or resuscitation termination. Discrimination was assessed using receiver operating characteristic curves. Additional analyses assessed measurement timing and the incremental value of ETCO2 change at 10 minutes. Among 516 patients, 246 had in-hospital, and 270 had out-of-hospital cardiac arrest; 151(29.3%) achieved ROSC. Initial ETCO2 was not significantly associated with ROSC in the adjusted model. Outcome-group differences remained significant from minute 3 through minute 30 after Holm adjustment. Unadjusted AUCs at 10,20,and 30 minutes were 0.748,0.803,and 0.899,respectively,with corresponding negative predictive values of 86.5%, 95.3%,and 99.6%. The 30-minute estimate was based on only 10 ROSC events and decreased to 0.793 after excluding terminal-minute measurements. None of the 66 patients with ETCO2 <10 mmHg at minute 20 achieved ROSC (95% CI,0-5.4%). In an exploratory 10-minute analysis, models including current ETCO2, ΔETCO2, and both variables yielded mean internally cross-validated AUCs of 0.704,0.765,and 0.767,respectively. Serial ETCO2 monitoring may provide prognostic information beyond a single initial measurement. However, the unknown interval between cardiac arrest and monitoring initiation precludes interpretation of time-specific thresholds as absolute resuscitation time points. Serial ETCO2 changes may complement clinical assessment of ROSC likelihood. External prospective validation is required before incorporation into TOR decision algorithms.",
+"doi": "10.1016/j.resuscitation.2026.111444",
+"keywords": [
+"Termination of resuscitation",
+"cardiopulmonary resuscitation",
+"end-tidal carbon dioxide",
+"return of spontaneous circulation"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223444/",
+"impactScore": 48
+},
+{
+"pmid": "43223443",
+"title": "Temporal Trends in CPR Quality Across Canada Among Adults with Out-of-Hospital Cardiac Arrest: Insights from the Canadian Resuscitation Outcomes Consortium (CanROC).",
+"authors": [
+"Khattab N",
+"Truong C",
+"Drennan I",
+"Grunau B",
+"Christenson J",
+"Austin MA",
+"Chandra K",
+"Cournoyer A",
+"Goldstein J",
+"Fordyce C",
+"Cheskes S"
+],
+"journal": "Resuscitation",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "High-quality cardiopulmonary resuscitation (CPR) is a key determinant of out-of-hospital cardiac arrest (OHCA) survival, yet longitudinal trends in CPR quality metrics remain poorly described. We examined temporal trends in CPR quality among non-traumatic OHCA patients treated by Canadian paramedic services using Canadian Resuscitation Outcomes Consortium (CanROC) registry data. We conducted a retrospective cohort study of adult OHCA cases of presumed cardiac etiology in CanROC between January 1, 2016 and December 31, 2023. Primary outcomes were chest compression fraction (CCF), compression rate, and compression depth, summarized as mean ± standard deviation (SD). Temporal trends were assessed using generalized estimating equation models adjusted for clustering by paramedic service. A total of 30,745 adult OHCA cases were included. Overall mean CCF was 0.80 (+/- 0.17), compression rate 109 (+/- 10.8) compressions/minute, and compression depth 5.48 cm (+/- 2.55). Across the study period, mean CPR quality remained stable and within guideline-recommended targets. Small but statistically significant declines were observed in CCF (β = -0.0026/year, 95% CI -0.0038 to -0.0014; p < 0.001) and compression rate (β = -0.51 compressions/min/year, 95% CI -0.57 to -0.44; p < 0.001). Compression depth did not change significantly over time (β = -0.022 cm/year, 95% CI -0.05 to 0.00; p = 0.086). Across eight years of Canadian OHCA data, mean CPR quality metrics remained within guideline targets, with statistically significant but clinically negligible changes over time. Further research examining CPR quality at the patient-level may clarify the need for ongoing CPR quality surveillance in this population.",
+"doi": "10.1016/j.resuscitation.2026.111443",
+"keywords": [
+"CPR",
+"OHCA",
+"Paramedic",
+"Resuscitation"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223443/",
+"impactScore": 48
 },
 {
 "pmid": "43222129",
@@ -283,7 +470,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43222129/",
-"impactScore": 49
+"impactScore": 48
 },
 {
 "pmid": "43221853",
@@ -313,54 +500,457 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43221853/",
-"impactScore": 49
+"impactScore": 48
 },
 {
-"pmid": "43182158",
-"title": "Effectiveness of Simple Body-Pressure Redistribution Devices on Disaster Cardboard Beds: A Randomized Crossover Trial.",
+"pmid": "43113391",
+"title": "Association between ED boarding time and antibiotic delays in patients with suspected sepsis.",
 "authors": [
-"Hashiba R",
-"Shimizu M",
-"Ito Y",
-"Kayukawa S",
-"Uno A",
-"Izumi K",
-"Wakatsuki T",
-"Koyama S"
+"Coralic Z",
+"Michaels B",
+"Montoy JCC",
+"Chung C",
+"Kanzaria H",
+"Fee C",
+"Sokolove PE",
+"Raven M"
 ],
-"journal": "Prehospital and disaster medicine",
-"journalTier": 2,
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
 "journalSJR": null,
-"articleType": "rct",
-"pubDate": "2026-12-14",
-"abstract": "Cardboard beds used in evacuation shelters have limited pressure-redistribution capacity and may increase the risk of sacral pressure injuries. Therefore, practical pressure-redistribution strategies using readily available shelter materials are needed. The aim of this study is to evaluate the effects of simple overlays on sacral pressure redistribution, user comfort, and caregiver-rated ease of assisted turning on a cardboard bed. This single-center, five-period, randomized crossover study was conducted in a controlled laboratory setting. Thirty-three healthy adults were evaluated under five bedding conditions: (A) cardboard bed only, (B) blanket, (C) bath towel, (D) bubble wrap, and (E) bath-towel-plus-blanket. Peak sacral interface pressure and sacral contact area were measured twice, each after 10 seconds in the supine position under each condition, and analyzed using linear mixed-effects models. Subjective ratings and caregiver-rated ease of assisted turning were assessed using a 10-point linear rating scale and analyzed using the Friedman test with Bonferroni-adjusted pairwise comparisons. Participants were randomized to 33 unique measurement sequences. Outcome assessors were not informed of the randomized sequence in advance; however, blinding to the current bedding condition was not feasible. All participants completed all five conditions, and no adverse events occurred. Bedding condition was significantly associated with peak sacral interface pressure and sacral contact area (both P < 0.001). Compared with Condition A, all overlay conditions significantly reduced peak interface pressure and increased sacral contact area (all adjusted P < 0.001). The mean (SD) peak interface pressure was 187.8 (SD = 26.1) mmHg under Condition A, whereas the lowest values were observed under Condition C and Condition D at 93.4 (SD = 26.1) and 92.5 (SD = 18.6) mmHg, respectively. The mean (SD) sacral contact area was 74.6 (SD = 18.6) pixels under Condition A, whereas the largest values were observed under Condition C and Condition B at 93.0 (SD = 18.7) and 92.6 (SD = 19.0) pixels, respectively. Subjective ratings were significantly higher under almost all overlay conditions than under Condition A. Caregiver-rated ease of assisted turning was significantly higher under Condition A than under all overlay conditions. During short-term laboratory testing in healthy young adults, overlays made from blankets, bath towels, and bubble wrap improved sacral pressure redistribution and user comfort on cardboard beds but reduced caregiver-rated ease of assisted turning.",
-"doi": "10.1017/S1049023X26109297",
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Rapid antibiotic administration in sepsis is critical, as delays are associated with increased mortality. Emergency department (ED) boarding has been linked to delays in care. We aimed to evaluate the association between ED boarding times and time to intravenous antibiotic administration in patients with suspected sepsis. This single-centre retrospective cohort study, conducted at the University of California, San Francisco, USA, from January 2019 through December 2024, included adults admitted from the ED who met physiologic sepsis criteria at triage (≥2 systemic inflammatory response syndrome criteria, hypotension or lactate >2 mmol/L) and received an intravenous antibiotic. Patients were grouped according to the median daily ED boarding time on the day of triage (<4, 4 to <6, 6 to <8 and ≥8 hours). The primary outcome was time from triage to administration of the first intravenous antibiotic, assessed using univariable and multivariable quantile regression adjusted for age, sex, suspected septic shock, ED pharmacist presence, bacterial blood culture positivity, COVID-19 positivity, day of week and calendar year. A prespecified subgroup analysis evaluated patients with suspected septic shock. Among 13 639 patients (44.7% female), 59.8% were triaged on days with a median ED boarding time of ≥8 hours. In adjusted analyses, boarding ≥8 hours was associated with a 30.6 min longer median time to first intravenous antibiotic administration (95% CI 17.9 to 43.4) compared with <4 hours. Significant delays were also observed Tuesday through Saturday (17.1-30.1 min compared with Sunday) and in 2023-2024 (19.1-21.6 min compared with 2019). Shorter times to antibiotic administration were associated with male sex (18.5 min), older age (8.8 min per decade), ED pharmacist presence (50.7 min) and positive bacterial blood cultures (33.9 min). Patients with suspected septic shock received antibiotics 106.6 min (95% CI 92.1 to 121.1) sooner, with no significant boarding-related differences within this subgroup. Prolonged ED boarding was independently associated with delayed intravenous antibiotic administration in patients with suspected sepsis. Delays in nursing assignment and antibiotic ordering suggest that boarding-related strain on early ED care processes may contribute to treatment delays, underscoring the need for hospital-wide efforts to improve patient throughput and preserve timely sepsis care.",
+"doi": "10.1136/emermed-2025-215800",
 "keywords": [
-"Bedding and Linens",
-"Emergency Shelter",
-"Nursing Care",
-"Patient Positioning",
-"Pressure Ulcer"
+"Emergency Medicine",
+"care systems",
+"infections"
 ],
-"meshTerms": [
-"Humans",
-"Cross-Over Studies",
-"Female",
-"Beds",
-"Adult",
-"Pressure Ulcer",
-"Male",
-"Pressure",
-"Bedding and Linens",
-"Middle Aged",
-"Equipment Design"
-],
+"meshTerms": [],
 "pubTypes": [
-"Journal Article",
-"Randomized Controlled Trial"
+"Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43182158/",
-"impactScore": 49
+"url": "https://pubmed.ncbi.nlm.nih.gov/43113391/",
+"impactScore": 48
+},
+{
+"pmid": "43098713",
+"title": "Emergency department mental health visits among children and adolescents in out-of-home care in Australia: a multicentre retrospective cohort study.",
+"authors": [
+"McDonald ML",
+"Sheen J",
+"Melvin G",
+"Newberry-Dupe J",
+"John-White MR",
+"Babl FE",
+"Borland M",
+"Bourke EM",
+"Brownlea S",
+"Dunlop T",
+"Gaitsgory O",
+"George S",
+"Buntine P",
+"Charters B",
+"Coleman M",
+"Hamilton M",
+"Kochar A",
+"Tham D",
+"Tonge B",
+"Tran V",
+"Woerwag-Mehta S",
+"Beattie A",
+"Millar R",
+"Borschmann R",
+"Craig S"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Children and adolescents in out-of-home care (OOHC) experience high levels of trauma, complex mental health difficulties and fragmented access to community services. While evidence suggests greater reliance on crisis care, patterns of mental health-related emergency department (ED) use among this population in Australia remain poorly characterised. This study compared ED presentation characteristics and re-presentation among children and adolescents in OOHC and those not in OOHC. We conducted a multicentre retrospective cohort study of mental health-related ED presentations among children and adolescents aged 0-17 years across 23 Australian hospitals in 2018. Demographic, clinical, treatment and discharge data were extracted from health records. Group differences were examined using logistic regression models accounting for hospital clustering, adjusted for age, gender identity and Aboriginal and/or Torres Strait Islander status. Among 2077 eligible patients, 299 (14.4%) were in OOHC. Mean age was 14.4 years (SD 2.6), and 59.6% were female. Compared with non-OOHC peers, those in OOHC had higher adjusted odds of documented emotional, physical and sexual abuse, of trauma and stressor-related disorders (41.5% vs 25.3%; adjusted OR=1.99, 95% CI 1.47 to 2.69), and of disruptive, impulse-control and conduct disorders (15.7% vs 11.2%; adjusted OR=1.82, 95% CI 1.16 to 2.84). Physical restraint (8.7% vs 3.7%) and prehospital police involvement (9.1% vs 3.9%) were more common in the OOHC group, while sedation did not differ. Frequent ED re-presentation (≥4 visits within 12 months) was also more common in OOHC (18.7% vs 6.5%; adjusted OR=3.24, 95% CI 2.27 to 4.62). Children and adolescents in OOHC presenting to EDs had higher documented trauma-related and behavioural complexity, greater exposure to restrictive interventions and higher odds of frequent re-presentation than their peers. These findings support trauma-informed ED responses and improved continuity of mental health support following discharge.",
+"doi": "10.1136/emermed-2026-216025",
+"keywords": [
+"Emergency Medicine",
+"Health Services Research",
+"Mental Disorders",
+"management",
+"pediatrics"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43098713/",
+"impactScore": 48
+},
+{
+"pmid": "42951351",
+"title": "Integrative review of consumers' experiences of care in emergency departments for suicidality.",
+"authors": [
+"Cooper KL",
+"McFadden T",
+"Goodhew M",
+"Razavy S",
+"Boustany C",
+"Webb G",
+"Murphy G"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "To synthesise evidence on consumers' experiences of care when presenting to emergency departments (EDs) with suicidal ideation or behaviour. An integrative review of studies published between 2015 and 2026 was conducted using five databases. 18 studies were included and appraised using the Mixed Methods Appraisal Tool. Data were analysed using Whittemore and Knafl's constant comparative method. Four themes were identified: (1) Chaotic and dehumanising ED, (2) relationships and communication which has two subthemes: (2a) helpful approaches and (2b) unhelpful relationships and communication, (3) polarising experiences of assessment and (4) feeling lost and vulnerable: experiences of hospital discharge and follow-up care. Consumers reported long wait times, lack of privacy and pressured atmosphere. Experiences of care were shaped by inconsistent knowledge and treatment from staff ranging from empathetic approaches fostering trust to stigmatising and dismissive behaviour which undermined engagement. Suicide assessments in ED were typically perceived as superficial. Moreover, inadequate discharge preparation, limited care continuity and insufficient follow-up support were identified as issues affecting participants. System-level and staff training are needed to enhance engagement, perceived safety and suicide prevention outcomes for consumers experiencing suicidality in emergency settings.",
+"doi": "10.1136/emermed-2026-216460",
+"keywords": [
+"assessment",
+"management",
+"suicide"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42951351/",
+"impactScore": 48
+},
+{
+"pmid": "42951350",
+"title": "Will a sweet treat make cough retreat? In children presenting with acute cough due to upper respiratory tract infection, does honey treatment reduce cough severity?",
+"authors": [
+"Williams J",
+"Fitzgibbon-Cadiou A"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Honey is a common remedy for sore throat and cough. A short systematic review was undertaken to evaluate whether honey administration was associated with a reduction in cough symptoms in children with upper respiratory tract infections, compared with no treatment, placebo or over-the-counter pharmacological treatments. After a literature search, we evaluated eight relevant randomised controlled trials, finding that honey appears to be associated with an improvement in cough severity and frequency.",
+"doi": "10.1136/emermed-2026-216314",
+"keywords": [
+"Emergency Medicine",
+"pediatric emergency medicine",
+"pediatrics"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42951350/",
+"impactScore": 48
+},
+{
+"pmid": "42951349",
+"title": "Is Doppler ultrasound superior to nuclear scintigraphy for diagnosing testicular torsion?",
+"authors": [
+"Philippou P",
+"Darbyshire D"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "A short systematic review was undertaken to assess whether Doppler ultrasound is superior to nuclear scintigraphy for diagnosing testicular torsion. A structured search of MEDLINE, EMBASE and Cochrane databases identified relevant papers. The author, year, country, study type, patient characteristics, key results and study weaknesses were tabulated. Five studies were identified though most were small, single centre, involved paediatric patients and had various limitations. The bottom line is that Doppler ultrasound appears to have comparable diagnostic accuracy to nuclear scintigraphy. Larger prospective comparative studies are needed to strengthen recommendations.",
+"doi": "10.1136/emermed-2026-216606",
+"keywords": [
+"Diagnostic Tests",
+"Emergency Medicine",
+"Technology",
+"Ultrasonography",
+"urogenital system"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42951349/",
+"impactScore": 48
+},
+{
+"pmid": "42901749",
+"title": "Does dispensing medication from the emergency department reduce return visits and subsequent hospitalisation? A systematic review and meta-analysis.",
+"authors": [
+"Agostinis A",
+"Botros J",
+"O'Connell K",
+"Wudwud A",
+"Scott AM",
+"Sikora L",
+"Yadav K"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Up to one-third of discharged emergency department (ED) patients do not fill their prescriptions. We systematically reviewed the impact of directly dispensing medications in the ED on return visits and hospitalisations. We conducted a systematic review and meta-analysis (registered on PROSPERO). MEDLINE, Embase, CINAHL, CENTRAL, ClinicalTrials.gov and Google Scholar were searched from inception to 16 July 2025 for studies evaluating direct medication dispensing at ED discharge. We included randomised trials and cohort studies. Risk of bias was assessed using the Newcastle-Ottawa Scale and Cochrane Risk of Bias 2 tool, and certainty of evidence using Grading of Recommendations, Assessment, Development and Evaluations. Outcomes included 30- and 7-day ED return visits, 30-day hospitalisation and medication adherence. Random-effects models were used for meta-analysis. Of 6932 citations, five studies (four cohort studies and one randomised trial; n=84 440) met inclusion criteria. Two studies evaluated antibiotics, one on asthma medications and two on various medications. Risk of bias was rated good (two cohort studies), fair (two cohort studies) or some concerns (one randomised trial). There was no difference in 30-day ED return visits between direct dispensing and prescription (two studies, n=1449; relative risk (RR) 1.32, 95% CI 0.77 to 2.27, p=0.32; very low certainty evidence). No difference was found in 7-day ED return visits (four studies, n=83 729; RR 0.79, 95% CI 0.43 to 1.45, p=0.44; very low certainty evidence). Hospitalisation within 30 days was lower among patients receiving directly dispensed medications (three studies, n=78 734; RR 0.64, 95% CI 0.57 to 0.72, p<0.00001; very low certainty evidence). Direct ED medication dispensing was not associated with fewer return visits but may reduce subsequent hospitalisation. These findings must be interpreted cautiously given heterogeneity and few included studies. This review highlights ED dispensing as a promising intervention to improve care efficiency and reduce hospital utilisation. CRD420251066096.",
+"doi": "10.1136/emermed-2026-216378",
+"keywords": [
+"Emergency Medicine"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42901749/",
+"impactScore": 48
+},
+{
+"pmid": "42901747",
+"title": "Troponin elevation strongly predicts hospital admission but not 30-day outcomes in emergency department paroxysmal SVT: a propensity-matched cohort study.",
+"authors": [
+"Yu SH",
+"Liou JH",
+"Su YC",
+"Hung TY"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Cardiac troponin testing is frequently performed in emergency department (ED) patients with paroxysmal supraventricular tachycardia (PSVT), yet whether its influence on clinical decision-making is proportionate to its prognostic yield remains unclear. We conducted a multicentre retrospective cohort study across five branches of Taipei City Hospital (2016-2022). Of 611 initially identified encounters, 540 met inclusion criteria for chart-confirmed PSVT; 447 underwent troponin testing (124 troponin-positive and 323 troponin-negative). Variable-ratio propensity matching (sex exact, age ±2 years) yielded a matched cohort of 360 encounters. Primary outcomes were hospital admission and 30-day major adverse cardiac events (MACE), analysed by conditional logistic regression and receiver operating characteristic (ROC) analysis. Troponin elevation was strongly associated with hospital admission (adjusted OR 7.95, 95% CI 2.81 to 22.54; p<0.001) and stable to mean arterial pressure adjustment. It was not independently associated with 30-day MACE (adjusted OR 2.05, 95% CI 0.66 to 6.41; p=0.217; 18 events). Troponin alone demonstrated moderate discrimination for admission (area under the curve (AUC) 0.727, 95% CI 0.646 to 0.802) but limited and statistically uncertain discrimination for MACE (AUC 0.575, 95% CI 0.460 to 0.687; positive predictive value (PPV, 6.5%). A multivariable clinical model improved MACE discrimination (AUC 0.772, 95% CI 0.701 to 0.877). Troponin elevation was strongly associated with hospital admission yet demonstrated limited discriminatory performance for 30-day MACE. This discordance, combined with a MACE PPV of 6.5% and evidence that clinical context substantially improves risk stratification, suggests that troponin results alone may not sufficiently inform disposition decisions in ED PSVT. Prospective studies defining a calibrated, clinically guided testing strategy are needed.",
+"doi": "10.1136/emermed-2026-216291",
+"keywords": [
+"Cardiovascular Diseases",
+"Clinical Decision-Making",
+"Diagnostic Tests",
+"Risk Assessment",
+"emergency department"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42901747/",
+"impactScore": 48
+},
+{
+"pmid": "42901746",
+"title": "Beyond the desk: digital self-registration as a redesign of the emergency department front door.",
+"authors": [
+"Hession E"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Emergency departments are increasingly adopting digital self-registration, allowing patients to enter their own details rather than having them recorded at a staffed desk. Evaluations have largely focused on the speed and accuracy of this administrative task. Registration, however, forms part of a wider front-door system in which staff answer questions, assist patients and pass concerns to clinical colleagues. Some of this work is informal and absent from process maps or job descriptions. Introducing self-registration changes who performs the work, how patients remain visible and where responsibility lies, even when staff remain present. Safe implementation should begin with understanding how the existing pathway functions in practice and assigning responsibility within the redesigned pathway. Evaluation should examine whether patients can use the process safely and whether deterioration is recognised and escalated without delay. Digital self-registration should therefore be approached as a redesign of the emergency department front door.",
+"doi": "10.1136/emermed-2026-216453",
+"keywords": [
+"Health Services Research",
+"Technology",
+"emergency department",
+"risk management",
+"triage"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42901746/",
+"impactScore": 48
+},
+{
+"pmid": "42901744",
+"title": "Absence of miosis does not exclude opioid exposure in emergency department patients with respiratory depression: a diagnostic accuracy study.",
+"authors": [
+"Greene S",
+"Hodgson SE",
+"Weber C",
+"Smith J",
+"Hampton SJ",
+"Abouchedid R",
+"Koutsogiannis Z"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Miosis is classically taught as a key sign of opioid toxicity and is used to guide naloxone administration in patients with respiratory depression. We evaluated the diagnostic accuracy of miosis for analytically confirmed opioid exposure in Emergency Department (ED) patients with respiratory depression. This retrospective diagnostic accuracy study used the Emerging Drugs Network of Australia-Victoria (EDNAV) registry between September 2020 and December 2025. All cases underwent comprehensive blood toxicological analysis. The primary cohort comprised patients with RR <10 breaths/min and a documented pretreatment pupil examination. Miosis was defined as clinically documented constricted or pinpoint pupils; normal or dilated pupils were classified as absent. Severity analyses examined RR <8 breaths/min and RR <10 breaths/min plus hypoxaemia or supplemental oxygen requirement. In opioid-positive patients, exploratory multivariable logistic regression examined associations between miosis and codetected sedatives, stimulants and morphine detection versus non-morphine opioids. 468 patients met the primary inclusion criteria. Opioid exposure was confirmed in 267 (57.1%) patients; 65 of these (24.3%; 95% CI 19.6 to 29.8) patients did not exhibit miosis. Sensitivity of miosis for opioid exposure was 75.7% (95% CI 70.2% to 80.4%), specificity 52.7% (95% CI 45.8% to 59.5%) and negative likelihood ratio (LR-) 0.46 (95% CI 0.36 to 0.59). Findings were similar in severity analyses. Codetected sedatives and stimulants were not significantly associated with miosis; morphine detection was associated with miosis (adjusted OR 5.49; 95% CI 2.80 to 10.91). In this heroin-dominant cohort, absence of miosis did not reliably exclude analytically detected opioid exposure in ED patients with respiratory depression. Absent miosis should not be a reason to withhold naloxone; treatment decisions should be guided by respiratory status and clinical context. Transferability to fentanyl-predominant opioid supplies is uncertain. The four fentanyl detections in our cohort were consistent with pharmaceutical exposure.",
+"doi": "10.1136/emermed-2026-216276",
+"keywords": [
+"Diagnostic Tests",
+"Emergency Medicine",
+"clinical care",
+"drug overdoses",
+"toxicology"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42901744/",
+"impactScore": 48
+},
+{
+"pmid": "42901741",
+"title": "Diagnostic accuracy of a prehospital 0/1-hour point of care high-sensitivity troponin testing pathway.",
+"authors": [
+"Body R",
+"Gilman J",
+"Alghamdi A",
+"Carlton E",
+"Cooper JG",
+"Cook E",
+"Siriwardena AN",
+"Phillips J",
+"Thompson A",
+"Bell S",
+"Kirby K",
+"Rosser A",
+"Peel J",
+"Hann M"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "To present a world-first evaluation of the diagnostic accuracy of a prehospital care pathway involving serial point of care (POC) high-sensitivity troponin (hs-cTn) testing over 1 hour. In a preplanned secondary analysis from a prospective multicentre diagnostic accuracy study (2019-2020), paramedics enrolled patients with suspected acute myocardial infarction (AMI), drawing venous blood on arrival and 1 hour later. POC hs-cTnI (Abbott Point of Care i-STAT) was measured in plasma. Type 1 myocardial infarction (T1MI) was adjudicated by two researchers referring to hospital hs-cTn results, blinded to POC hs-cTnI. We derived optimal cut-offs to 'rule in' and 'rule out' AMI using POC hs-cTn alone. We also evaluated History, ECG, Age, Risk factors and Troponin (HEART) and Troponin-only Manchester Acute Coronary Syndromes (T-MACS) pathways using the original decision aids alongside serial (0/1 hour) sampling. 642 patients were included in this analysis, of which 80 (12.5%) had T1MI. To 'rule out' T1MI, optimal POC hs-cTnI cut-offs (either <5 ng/L on arrival or <10 ng/L with an absolute delta of <1 ng/L at 1 hour) achieved 98.8% (95% CI 93.2% to 100.0%) sensitivity with 99.7% negative predictive value (NPV, 95% CI 97.9% to 100.0%), 'ruling out' T1MI for 328 (51.1%) patients. T-MACS had 98.8% sensitivity (95% CI 93.2% to 100.0%), 99.4% NPV (95% CI 96.0% to 99.9%) and 'ruled out' 171 (28.0%) patients. The HEART pathway had 97.5% sensitivity (95% CI 91.2% to 99.7%), 99.1% NPV (95% CI 96.6% to 99.8%), 'ruling out' 226 (36.5%) patients. For 'ruling in' AMI, T-MACS achieved the highest positive predictive value (95.4%, 95% CI 93.8% to 96.7%) of the pathways evaluated, 'ruling in' 64 (10.5%) of patients. Using optimal POC hs-cTnI cut-offs (>33 ng/L on arrival or a delta of >9 ng/L), positive predictive value was 75.3% (95% CI 66.7% to 82.3%), 'ruling in' 89 (13.9%) patients. Using a novel POC hs-cTnI assay, we have derived a care pathway that would rule out T1MI for over half of all patients with high sensitivity and NPV. The optimal cut-offs derived require prospective validation in whole blood.Trial registration numberNCT03561051.",
+"doi": "10.1136/emermed-2026-216120",
+"keywords": [
+"Point-of-Care Testing",
+"acute coronary syndrome",
+"acute myocardal infarct",
+"diagnosis",
+"pre-hospital care"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42901741/",
+"impactScore": 48
+},
+{
+"pmid": "42869641",
+"title": "Paramedic perspectives on organ donation after out-of-hospital cardiac arrest.",
+"authors": [
+"Lawson B",
+"Williams B"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Organ donation after out-of-hospital cardiac arrest (OHCA) remains limited, with most donors identified in hospital settings. Uncontrolled donation after circulatory death (uDCD) offers a potential pathway to expand the donor pool; however, its feasibility in the out-of-hospital environment is unclear, particularly from a paramedic perspective. The aim of this study was to explore operational paramedics' perceptions of organ donation following OHCA and identify barriers and enablers to implementing out-of-hospital uDCD pathways. Qualitative study using reflexive thematic analysis. Operational paramedics from Australian jurisdictional ambulance services were recruited via purposive and snowball sampling. Participants were registered clinicians authorised for independent practice. Semistructured interviews explored experiences with OHCA, organ donation and uDCD feasibility. Nine paramedics participated (predominantly metropolitan varied experience). Five themes were identified: recognising organ donation opportunities requires experience, clinical judgement and shared decision-making; operational feasibility depends on resources, geography and communication; successful implementation requires integrated systems and organisational support; preparing paramedics and the community for practice change; and balancing ethical responsibilities with patient and family wishes. Organ donation was rarely considered during routine OHCA, although participants most commonly associated donation opportunities with severe intracranial pathology. Decision-making was influenced by cognitive load, team dynamics and clinical experience. Barriers included limited access to donor information, resource constraints, geographic variability and clinician discomfort with end-of-life conversations. Enablers included structured guidelines, early consultation with specialist teams, use of mechanical Cardiopulmonary Resuscitation (CPR) and targeted education. Participants emphasised the importance of separating resuscitation goals from donation processes. Paramedics view organ donation after OHCA as meaningful but complex. Implementation of out-of-hospital uDCD pathways requires clear clinical governance, structured communication processes, integration with hospital and donation services and targeted training. Addressing ethical, logistical and system-level challenges is essential to support safe and acceptable integration into paramedic practice.",
+"doi": "10.1136/emermed-2026-216227",
+"keywords": [
+"Out-of-Hospital Cardiac Arrest",
+"emergency care systems",
+"pre-hospital care"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42869641/",
+"impactScore": 48
+},
+{
+"pmid": "42869638",
+"title": "Rhabdo-RRT score: development and external validation of an emergency department tool for predicting renal replacement therapy in rhabdomyolysis.",
+"authors": [
+"Comoglu E",
+"Gemcioglu E",
+"Furkan Demir B",
+"Gurbuz I",
+"Akdag SI",
+"Kayhan S",
+"Dede F",
+"Ates I"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Early identification of patients with rhabdomyolysis who will require renal replacement therapy (RRT) remains challenging in the emergency department (ED). A simple ED-applicable tool focused on RRT risk may improve early risk stratification. This retrospective two-centre cohort study included adults presenting to the ED with rhabdomyolysis between February 2019 and September 2025. Ankara Bilkent City Hospital served as the derivation cohort and Ankara Etlik City Hospital as the external validation cohort. The primary outcome was in-hospital RRT requirement. Independent predictors were identified by multivariable logistic regression, converted into a weighted point-based score and applied unchanged to the validation cohort without recalibration or modification. A total of 701 patients were included: 485 in the derivation cohort and 216 in the validation cohort. RRT was required in 133 patients (19.0%), including 79 (16.3%) and 54 (25.0%) patients in the derivation and validation cohorts, respectively. The Rhabdo-RRT Score ranged from 0 to 13 points and included age, admission creatine kinase, serum albumin and rhabdomyolysis aetiology. Discrimination was strong, with an area under the curve of 0.946 (95% CI 0.914 to 0.977) in the derivation cohort and 0.862 (95% CI 0.802 to 0.922) in the validation cohort. With scores of 0-4 defining the low-risk category, the corresponding negative predictive value was 98.4% (95% CI 96.1% to 99.4%) in the derivation cohort and 94.7% (95% CI 88.3% to 97.7%) in the validation cohort. At the ≥9-point high-risk threshold, specificity was 98.3% (95% CI 96.5% to 99.2%) and 95.7% (95% CI 91.4% to 97.9%), and positive predictive value was 89.4% (95% CI 79.7% to 94.8%) and 79.4% (95% CI 63.2% to 89.7%) in the derivation and validation cohorts, respectively. The Rhabdo-RRT Score is a simple admission-based tool for estimating RRT risk in ED patients with rhabdomyolysis. External validation supports its potential use for early risk stratification and RRT resource planning in acute care.",
+"doi": "10.1136/emermed-2026-216273",
+"keywords": [
+"Clinical Decision-Making",
+"Risk Assessment",
+"emergency department",
+"renal",
+"triage"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42869638/",
+"impactScore": 48
+},
+{
+"pmid": "42869637",
+"title": "Association of caregiver burden with the healthcare use and outcomes of older patients attending the ED.",
+"authors": [
+"Reijerse L",
+"Jagtenberg EM",
+"Van Heugten CM",
+"Janssen-Heijnen M",
+"Klijnsma P",
+"Knarren L",
+"Lekx A",
+"van Osch F",
+"Zaalberg T",
+"Mooijaart SP",
+"Barten D"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "While growing numbers of older patients live independently at home, the availability of home care services is increasingly limited. Therefore, ageing societies increasingly rely on informal caregivers. These caregivers may experience high burden, potentially leading to increased healthcare utilisation. This study explores associations between caregiver burden and healthcare use and outcomes in older patients attending the emergency department (ED). We conducted a prospective observational cohort study in a Dutch teaching hospital. Primary caregivers of older ED patients (≥70 years) were interviewed at baseline and after 1 month. Caregiver burden and mastery were assessed using the Caregiver Strain Index (CSI) and Caregiver Mastery Scale, respectively. Subsequently, we evaluated the association of caregiver burden with hospital admission, hospital length of stay, in-hospital mortality and unscheduled ED revisits. 298 patients (mean age 82.3 years) were included. High caregiver burden was reported in 125/298 (42%) of patients. On average, these patients were more dependent and had a lower estimated 10-year survival. High burden was associated with increased hospitalisation (71% vs 56%, p=0.008) and longer length of stay (median 5 days vs 2 days, p<0.001), but not with mortality or ED revisits. However, the association between CSI and hospitalisation could not be confirmed in multivariable analysis in this sample. Patients whose primary caregiver reported high caregiver burden were on average more frail and more dependent. Furthermore, burden was more common in caregivers with lower caregiver mastery. Associations with clinical outcomes were less pronounced: caregiver burden was not significantly associated with mortality or ED revisits, and the association with hospitalisation and longer length of stay did not remain significant after multivariable adjustment.",
+"doi": "10.1136/emermed-2025-215630",
+"keywords": [
+"Emergency Medicine",
+"Frail Elderly",
+"care systems",
+"geriatrics"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42869637/",
+"impactScore": 48
+},
+{
+"pmid": "42869636",
+"title": "Counterfeit and unregulated GLP-1 receptor agonists: an unmeasured variable in emergency department procedural sedation risk.",
+"authors": [
+"Ochani S"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-21",
+"abstract": "Emergency clinicians are increasingly advised to ask about glucagon-like peptide-1 (GLP-1) receptor agonist use before procedural sedation because delayed gastric emptying may raise aspiration risk. Point-of-care gastric ultrasound studies confirm that a substantial minority of patients retain significant gastric content despite standard withholding intervals, but larger cohort studies have not found a corresponding increase in clinical aspiration events, so existing concern may already overstate actual risk. Current guidance further assumes that a patient reporting GLP-1 use is taking a verified product at a known concentration and schedule. This assumption fails where informal and unregulated supply chains are common: the World Health Organization has documented rising falsified-semaglutide reports globally since 2022, and market-surveillance data show substantial deviation between labelled and actual drug content in products purchased online without prescription. Detailed characterisation of this informal supply remains concentrated in the UK, EU and North American surveillance systems, with no comparable published data from South Asia or other low- and middle-income settings, including Pakistan. We argue this is not a problem specific to GLP-1 agonists but one of unlicensed or informally sourced medication use generally, carrying three distinct risks: unpredictable drug concentration, undisclosed adulterants and patient reluctance or inability to disclose use. We propose a draft framework for evaluation: source-agnostic history-taking that does not rely on brand recognition; use of gastric point-of-care ultrasound, where available, in preference to fixed withholding intervals when a product's source cannot be verified; and, where ultrasound is unavailable, a more conservative sedation technique rather than routine procedural deferral, given the absence of confirmed elevated aspiration rates even among verified GLP-1 users. We call for a prospective, multicentre study of this framework, powered to detect a difference in either direction, rather than assuming unverified-source use carries greater risk.",
+"doi": "10.1136/emermed-2026-216495",
+"keywords": [
+"Clinical Decision-Making",
+"anaesthesia",
+"assessment",
+"clinical management",
+"emergency care systems"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42869636/",
+"impactScore": 48
 },
 {
 "pmid": "43216611",
@@ -381,7 +971,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43216611/",
-"impactScore": 47
+"impactScore": 46
 },
 {
 "pmid": "43212595",
@@ -406,7 +996,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43212595/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43210660",
@@ -455,7 +1045,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210660/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43211253",
@@ -484,7 +1074,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43211253/",
-"impactScore": 46
+"impactScore": 45
 },
 {
 "pmid": "43205814",
@@ -518,7 +1108,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205814/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43205813",
@@ -548,7 +1138,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205813/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43205812",
@@ -576,7 +1166,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205812/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43205579",
@@ -612,7 +1202,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205579/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43203335",
@@ -637,7 +1227,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43203335/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43203334",
@@ -663,7 +1253,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43203334/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43159113",
@@ -691,7 +1281,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159113/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43205936",
@@ -715,7 +1305,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205936/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43205937",
@@ -739,7 +1329,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43205937/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43200119",
@@ -780,7 +1370,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43200119/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43199150",
@@ -806,7 +1396,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199150/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43198660",
@@ -846,7 +1436,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198660/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43197927",
@@ -883,7 +1473,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197927/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43197709",
@@ -926,7 +1516,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43197708",
@@ -962,7 +1552,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197708/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43196802",
@@ -998,7 +1588,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196802/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43196790",
@@ -1026,7 +1616,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196790/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43196754",
@@ -1066,7 +1656,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196754/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43193352",
@@ -1108,7 +1698,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43193352/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43098711",
@@ -1134,7 +1724,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43098711/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "42901748",
@@ -1160,7 +1750,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42901748/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "42901740",
@@ -1190,7 +1780,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42901740/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "42637520",
@@ -1216,7 +1806,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42637520/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "42264914",
@@ -1258,7 +1848,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42264914/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "42167905",
@@ -1302,7 +1892,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/42167905/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "41980801",
@@ -1336,7 +1926,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/41980801/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "41748139",
@@ -1357,7 +1947,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/41748139/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "41690694",
@@ -1405,7 +1995,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/41690694/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43190729",
@@ -1428,7 +2018,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190729/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43190728",
@@ -1452,7 +2042,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190728/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43211421",
@@ -1483,7 +2073,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43211421/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43192624",
@@ -1519,7 +2109,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192624/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43192623",
@@ -1552,7 +2142,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192623/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43192622",
@@ -1589,7 +2179,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192622/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43192621",
@@ -1618,7 +2208,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192621/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43191873",
@@ -1651,7 +2241,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191873/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43191224",
@@ -1702,7 +2292,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191224/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43191151",
@@ -1723,378 +2313,129 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191151/",
-"impactScore": 43
-},
-{
-"pmid": "43186846",
-"title": "How global is global hypoxic-ischemic brain injury?",
-"authors": [
-"Faiver L",
-"Elmer J"
-],
-"journal": "Resuscitation",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "editorial",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1016/j.resuscitation.2026.111435",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Editorial"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186846/",
-"impactScore": 43
-},
-{
-"pmid": "43186845",
-"title": "Gastric distension after cardiac arrest: Marker, mediator, or bystander?",
-"authors": [
-"Roy-Hart M",
-"Lupton JR"
-],
-"journal": "Resuscitation",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "editorial",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1016/j.resuscitation.2026.111434",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Editorial"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186845/",
-"impactScore": 43
-},
-{
-"pmid": "43188307",
-"title": "Comparability of cohorts and the propensity-matched estimate in the ​PRiVENT study.",
-"authors": [
-"Jha L",
-"Sahni N",
-"Saini V"
-],
-"journal": "Critical care (London, England)",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1016/j.jclinepi.2016.04.014",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter",
-"Comment"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43188307/",
 "impactScore": 42
 },
 {
-"pmid": "43186916",
-"title": "Pooled Analysis of Sotatercept in Low-Risk Pulmonary Arterial Hypertension Using REVEAL 2.0.",
+"pmid": "43226829",
+"title": "[Proportionate billing rules for complex intensive care treatment : Arbitration decision S20260001 on OPS 8-98f and proposals for further development].",
 "authors": [
-"Benza RL",
-"Souza R",
-"Preston IR",
-"Waxman AB",
-"Miller B",
-"Shi Y",
-"Lin J",
-"Perchenet L",
-"Richard JF",
-"Cornell AG",
-"Gomberg-Maitland M"
+"Buerke M",
+"John S",
+"Wolfrum S",
+"Busch HJ"
 ],
-"journal": "Chest",
-"journalTier": 1,
+"journal": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
+"journalTier": 2,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1016/j.chest.2026.12.010",
+"pubDate": "2026-12-22",
+"abstract": "Daily rounds by a specialist in intensive care medicine are a minimum requirement of the German procedure code OPS 8-98f. Under arbitration decision S20260001, a single missing record of a round within the first 13 calendar days excludes the code for the entire ICU stay. For ICU stays of up to 13 calendar days, no missing documentation is tolerated. The evidence supports intensivist-led care but neither the 13-day threshold nor this reimbursement consequence. The authors propose day-based consequences, uniform documentation criteria and an evaluation. Daily specialist rounds remain mandatory.",
+"doi": "10.1001/jama.2016.3463",
 "keywords": [
-"REVEAL 2.0 risk score",
-"pooled randomized clinical trial",
-"pulmonary arterial hypertension",
-"sotatercept"
+"Clinical coding",
+"Critical care",
+"Documentation",
+"Quality indicators, health care",
+"Reimbursement mechanisms"
 ],
 "meshTerms": [],
 "pubTypes": [
+"English Abstract",
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186916/",
-"impactScore": 42
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226829/",
+"impactScore": 35
 },
 {
-"pmid": "43186844",
-"title": "Prognostic and Physiological Interpretation of EtCO2 During i-gel Ventilation Remains Uncertain.",
+"pmid": "43226612",
+"title": "Pattern and Disparities in the Triage of Pediatric Burns.",
 "authors": [
-"Serfözö PD",
-"Beysard N",
-"Pasquier M"
+"Justin C",
+"Shah JK",
+"Stanton E",
+"Sheckter CC"
 ],
-"journal": "Resuscitation",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1016/j.resuscitation.2026.111433",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186844/",
-"impactScore": 42
-},
-{
-"pmid": "43186174",
-"title": "Novel concepts in severe traumatic brain injury: What you need to know.",
-"authors": [
-"Rubiano AM",
-"Godoy DA",
-"Msheik A",
-"Kitagawa R",
-"Valadka A",
-"Peralta R",
-"Bogota, Colombia"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
+"journal": "Journal of burn care & research : official publication of the American Burn Association",
+"journalTier": 2,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "Severe traumatic brain injury (sTBI) management remains one of the most challenging scenarios in trauma and acute care surgery. Despite decades of clinical research, mortality and disability rates remain high. sTBI management has been traditionally focused on reactive protocols, regularly indicating action when there are imaging and clinical signs or symptoms of impaired brain function. Recently, emerging evidence has reshaped our understanding of pathophysiology, diagnostics, and treatment of sTBI. For example, one of the cornerstones of the classic Monro-Kellie doctrine has evolved to a fourth iteration, highlighting the importance of early monitoring of intracranial interactions between dynamic and static components after the primary injury. New concepts like intracranial compartment syndrome, new cerebral edema phenotypes, and posttraumatic disturbances of newly recognized processes, like the glymphatic system, may represent clinically actionable areas that enable more personalized approaches. The recently introduced NIH-NINDS CBI-M framework provides a multidimensional classification scheme integrating clinical, biomarker, imaging, and modifier data. Blood-based biomarkers such as GFAP, UCH-L1, and neurofilament light chain offer additional possibilities for more precise definitions of severity and prognosis. New trends like the use of noninvasive systems have expanded to include optic nerve sheath diameter ultrasonography, quantitative pupillometry, transcranial Doppler ultrasonography, noninvasive intracranial pressure waveform analysis, near-infrared spectroscopy, and other technologies for early recognition of cases that require more aggressive management. These innovations for understanding and preventing secondary injury open new doors for medical and surgical therapies. Artificial intelligence helps to integrate these multimodal data streams in real time. This review synthesizes current innovations and their clinical implications for adult sTBI management and proposes a comprehensive integrative algorithm for the trauma and acute care scenario.",
-"doi": "10.1093/jsprm/snaf015",
+"pubDate": "2026-12-22",
+"abstract": "The American Burn Association (ABA) verifies pediatric burn centers to ensure high-quality care for children with burn injuries. However, population-level data on referral patterns to these centers remain limited. This study examines whether race, travel distance, social deprivation index (SDI), and insurance status influence triage to verified burn centers and identifies children at risk for under-referral. Using California's Health Care Access and Information (HCAI) database (2010-2019), we analyzed all pediatric emergency department (ED) and inpatient burn admissions. Facilities were categorized as verified pediatric burn centers, non-verified burn centers, or non-burn centers. The primary outcome was admission to a verified pediatric burn center, modeled using multivariable logistic regression adjusting for age, total body surface area (TBSA), non-accidental trauma, and inhalation injury. Among 108 582 pediatric emergency burn encounters, 10 101 (9.3%) resulted in admission or transfer. Of admissions after the ED visit, 45.5% were to verified pediatric burn centers, 32.4% to non-verified burn centers, and 22.1% to non-burn centers. Transfers occurred in 6.0% of cases, with 42.6% directed to verified burn centers. Increasing age (aOR 0.97, 95% CI 0.96-0.99, p < 0.01), higher social deprivation index (aOR 0.99, 95% CI 0.99-0.99, p < 0.01) and governmental health insurance (aOR 0.50, 95% CI 0.42-0.59, p < 0.01) were associated with lower odds of verified pediatric burn center admission. Children with higher social deprivation or public insurance face significant barriers to accessing verified pediatric burn centers, highlighting economic disparities in burn care. Enhanced referral guidelines and targeted educational initiatives are critical to ensuring equitable access to specialized pediatric burn care.",
+"doi": "10.1093/jbcr/irag206",
 "keywords": [
-"Brain Edema",
-"CBIM Classification",
-"Glymphatic System",
-"Intracranial Compartment Syndrome",
-"Traumatic Brain Injury"
+"burn verification",
+"health disparities",
+"pediatric burn care",
+"triage",
+"verified burn centers"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186174/",
-"impactScore": 42
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226612/",
+"impactScore": 35
 },
 {
-"pmid": "43186172",
-"title": "Western Trauma Association critical decisions in trauma: Update on the management of abdominal vascular trauma.",
+"pmid": "43226224",
+"title": "Quantification of Mouse Total Body Surface Area: Implications for Preclinical Burn Research.",
 "authors": [
-"Privette AR",
-"Coimbra R",
-"Bower K",
-"Croft C",
-"Hartwell JL",
-"Hynes AM",
-"Inaba K",
-"Keric N",
-"Kerwin A",
-"Kopelman T",
-"Lorenzo M",
-"Magee GA",
-"Schellenberg M",
-"Schuster KM",
-"Stein DM",
-"Tesoriero R",
-"Charleston, South Carolina"
+"Barlow A",
+"Morales M",
+"Barre M",
+"Kingren M",
+"Porter C"
 ],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
+"journal": "Journal of burn care & research : official publication of the American Burn Association",
+"journalTier": 2,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1097/TA.0000000000005251",
+"pubDate": "2026-12-22",
+"abstract": "Burn severity is reported as the size of burn wounds relative to total body surface area (TBSA). This nomenclature is also used in rodent models of burns. We compared common approaches to determine rodent TBSA to demonstrate the impact these different approaches can have on the calculation of relative burn sizes. C57BL/6J mice (55% male, ~4 to 45 weeks old) were used. Euthanized mice were weighed and placed into clear polypropylene sheet protectors to trace dorsal and ventral surfaces and all four limbs (dorsal-ventral (DV) tracing). Next, the pelt was excised and traced when both relaxed and pinned (stretched). The ears and tail were traced separately. Traced images were analyzed in ImageJ. Stretched pelt measurements of TBSA were 34% (P<0.001) and 30% (P<0.001) greater than relaxed pelt TBSA measurements in male and female mice, respectively. TBSA estimated by DV tracing was 9% (P=0.05) greater in males and 15% (P<0.05) greater in females compared to measurements made on relaxed pelts. TBSA estimated from stretched pelts significantly underestimates relative burn size in both sexes. The ears and tail combined represent ~15% or TBSA in mice, which leads to underestimation of relative burn size. The approach used to determine TBSA in mice significantly influences measured areas, where measurements made from relaxed pelts or by DV tracing likely provide a more accurate estimates of actual TBSA and thus relative burn size. Exclusion of the tail and ears TBSA estimate may be useful when relating relative burn sizes of mice to humans.",
+"doi": "10.1093/jbcr/irag209",
 "keywords": [
-"Abdominal trauma",
-"Vascular trauma",
-"Western Trauma Association",
-"algorithm",
-"arterial injury",
-"venous injury"
+"Mouse models",
+"Total body surface area, burn size",
+"rigor and reproducibility"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186172/",
-"impactScore": 42
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226224/",
+"impactScore": 35
 },
 {
-"pmid": "43186163",
-"title": "Beyond myocardial contusion: Coronary ischemia in significant blunt cardiac injury.",
+"pmid": "43224959",
+"title": "Implementation of a Standardized Checklist for Pre-Sedation Time-out: A Quality Initiative.",
 "authors": [
-"Sharma A",
-"Rodha MS",
-"Chawla S",
-"Rohila AK",
-"Sarathy SK",
-"Pathak K"
+"Kim S",
+"Yaphockun K",
+"Roderick D",
+"Berman J",
+"Hollenbach K",
+"Bryl AW",
+"Zimmerman E"
 ],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
+"journal": "Pediatric emergency care",
+"journalTier": 2,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1097/TA.0000000000005286",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186163/",
-"impactScore": 42
-},
-{
-"pmid": "43186123",
-"title": "Risk factors for postoperative bleeding after fracture fixation.",
-"authors": [
-"Salottolo K",
-"Corrigan CM",
-"McGuire E",
-"Palacio C",
-"Zaw-Mon C",
-"Fisher M",
-"Bar-Or D"
-],
-"journal": "The journal of trauma and acute care surgery",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "There is a significant knowledge gap regarding sex differences in platelet biology and response to therapeutics, especially in the setting of traumatic injury. Aspirin irreversibly inhibits platelet cyclooxygenase-1 and thromboxane A2 production, increasing bleeding risk. This powered study examined whether the association between chronic aspirin use and postoperative clinically significant hemorrhage (CSH) differs by sex for trauma patients undergoing operative fracture fixation. This multicenter retrospective cohort study included adult trauma admissions with hip, femur, or pelvic fractures; patients with penetrating injury, chronic anticoagulant use, bleeding disorders, or severe head/neck injury were excluded. The primary outcome was CSH within 48 hours postoperatively based on consensus definition. Multivariable logistic regression with Firth correction assessed the association between aspirin use and bleeding, including sex-stratified analyses and interaction testing. Results presented as adjusted odds ratios (AOR) and 95% confidence intervals. Among 861 patients (60% female; median age 76 y; 70% hip fracture), 22% were chronic aspirin users. The overall rate of CSH was 3.5%; 13 of 30 CSHs required a second intervention. After adjustment, aspirin use was associated with increased odds of CSH [AOR: 2.5 (1.0-5.9)], but a significant sex interaction was observed. In females, aspirin use was associated with CSH [AOR: 3.3 (1.2-9.0)] but not in males [AOR: 1.1 (0.2-5.4)]. These findings suggest that perioperative antiplatelet risk assessment should incorporate biological sex. This association has broad clinical relevance due to the prevalence of chronic aspirin therapy in this population. (J Trauma Acute Care Surg. 2026;00: 000-000 Copyright © 2026 The Author(s). Published by Wolters Kluwer Health, LLC. on behalf of the American Association for the Surgery of Trauma.). Prognostic/Epidemiological; Level III.",
-"doi": "10.1097/TA.0000000000005228",
+"pubDate": "2026-12-22",
+"abstract": "Procedural sedation is routinely performed in pediatric emergency departments (EDs); however, it can be associated with adverse events, including laryngospasm, respiratory depression, and apnea. A root cause analysis of a sedation-related clinical event in our ED identified an opportunity to improve safety checks through the implementation of a standardized Pre-Sedation checklist. This initiative aimed to increase the use of a Pre-Sedation checklist in the pediatric ED from 0% to 90% in 12 months. A multidisciplinary team of ED physicians, ED nurses, and anesthesiologists created a Pre-Sedation checklist and integrated it into the electronic medical record system. Plan-Do-Study-Act cycles were performed. The primary process measure was the use of the Pre-Sedation checklist for moderate sedations completed in the ED. The primary outcome measure was the number of sedations conducted since the last \"Tracking and Reporting Outcomes Of Procedural Sedation\" tool sentinel event (TTSE). TTSEs were defined as the need for intubation, cardiopulmonary resuscitation, neuromuscular blockade, or unplanned hospitalization. The secondary outcome measure was the rate of intermediate adverse events. The balancing measure was the ED length of stay (LOS) for discharged sedated patients. Statistical process control was used to examine changes in measures over time. There were 3462 sedations performed over 37 months; 940 were preintervention, and 2522 were postintervention. Most sedations were with ketamine for orthopedic reductions of fractured bones. Use of the standardized Pre-Sedation checklist increased from 0% to 99%. There have been 2904 sedations since the last TTSE. The rate of intermediate adverse events remained at 0.5%. ED LOS for discharged sedated patients remained unchanged at 381 minutes. We successfully implemented a standardized pre-sedation checklist in our ED, enhancing safety without increasing LOS.",
+"doi": "10.1097/PEC.0000000000003767",
 "keywords": [
-"Antiplatelet therapy",
-"hemorrhage",
-"orthopedic surgery",
-"sex disparities",
-"venous thromboembolism"
+"checklist",
+"quality",
+"safety",
+"sedation"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186123/",
-"impactScore": 42
-},
-{
-"pmid": "43184751",
-"title": "Interpreting the early reintubation benefit of high-flow oxygen during breaks from noninvasive ventilation. Author's reply.",
-"authors": [
-"Thille AW",
-"Chamblet L",
-"Ragot S",
-"Coudroy R",
-"Frat JP"
-],
-"journal": "Intensive care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1007/s00134-026-08701-1",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43184751/",
-"impactScore": 42
-},
-{
-"pmid": "43183703",
-"title": "High-Flow Nasal Oxygen in Acute Hypoxemic Respiratory Failure: Is Avoiding Intubation Enough?",
-"authors": [
-"Granton D",
-"Frat JP"
-],
-"journal": "Critical care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1097/CCM.0000000000007472",
-"keywords": [
-"acute hypoxemic respiratory failure",
-"conventional oxygen therapy",
-"critical care",
-"high-flow nasal cannula oxygen",
-"intubation"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43183703/",
-"impactScore": 42
-},
-{
-"pmid": "43183681",
-"title": "When Pregnancy Becomes Critical.",
-"authors": [
-"Lapinsky SE"
-],
-"journal": "Critical care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1097/CCM.0000000000007474",
-"keywords": [
-"critical illness",
-"high-risk",
-"maternal mortality",
-"obstetric critical care",
-"pregnancy"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43183681/",
-"impactScore": 42
-},
-{
-"pmid": "43183655",
-"title": "Speaking the Same Language: Building Evidence for Language-Concordant Critical Care.",
-"authors": [
-"Sheu D",
-"Kohn R"
-],
-"journal": "Critical care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "",
-"doi": "10.1097/CCM.0000000000007473",
-"keywords": [
-"critical care",
-"health equity",
-"interpreter services",
-"language concordance",
-"limited English proficiency"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43183655/",
-"impactScore": 42
+"url": "https://pubmed.ncbi.nlm.nih.gov/43224959/",
+"impactScore": 35
 },
 {
 "pmid": "43222128",
@@ -2134,7 +2475,7 @@
 "Published Erratum"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43222128/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43221658",
@@ -2155,7 +2496,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43221658/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43218927",
@@ -2183,7 +2524,28 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43218927/",
-"impactScore": 35
+"impactScore": 34
+},
+{
+"pmid": "43223794",
+"title": "Comment on \"Does the number of debridement procedures impact risk of infection in open fractures?\".",
+"authors": [
+"Chen S"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-19",
+"abstract": "",
+"doi": "10.1016/j.injury.2026.114014",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223794/",
+"impactScore": 32
 },
 {
 "pmid": "43217686",
@@ -2209,7 +2571,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43217686/",
-"impactScore": 33
+"impactScore": 32
 },
 {
 "pmid": "43216253",
@@ -2236,7 +2598,39 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43216253/",
-"impactScore": 33
+"impactScore": 32
+},
+{
+"pmid": "43222886",
+"title": "Beyond clinical indication: Patterns of computed tomography angiography overuse in orthopedic extremity trauma without signs of vascular injury.",
+"authors": [
+"Calame SC",
+"Cannada L",
+"Hall T"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-18",
+"abstract": "Computed tomography angiography (CTA) is frequently utilized to evaluate potential vascular injuries in extremity trauma patients. While CTA provides detailed imaging, it exposes patients to significant radiation-sometimes equivalent to a full year of background exposure. This study evaluates CTA utilization patterns in orthopedic extremity trauma to identify opportunities to reduce unnecessary radiation while maintaining appropriate vascular injury detection. A retrospective analysis was conducted of 53 patients who underwent extremity CTA from December 2023-August 2025. Data collected included demographics, injury mechanism, Injury Severity Score (ISS), fracture details, vascular injury signs (hard and soft), preliminary screening studies, and interventions. The cohort consisted of 39 males and 14 females with mean age of 37 years (range 18-77). Injury mechanisms included gunshot wound (20), motor vehicle collision (10), pedestrian struck (8), fall (7), motorcycle collision (5), stabbing (2), and crush injury (1). Injuries prompting CTA included 15 femur fractures, 22 tibia fractures, 3 humerus fractures, 3 knee dislocations, and 5 forearm fractures. Mean ISS was 13 (range 1-50). Only 19 patients (36%) underwent Doppler ultrasound, and 1 patient had ankle-brachial index (ABI) measurement prior to CTA. 22 patients (42%) demonstrated soft signs and 14 (26%) demonstrated hard signs of vascular injury; 17 patients (32%) had no documented signs. CTA identified vascular injury in 20 patients (38%), but only 5 (9%) required intervention: 4 underwent reperfusion procedures and 1 received pharmacologic therapy. Notably, all 5 patients requiring intervention had clinical signs of vascular compromise-4 with hard signs and 1 with soft signs. This study reveals a concerning pattern of CTA overutilization in extremity trauma. The low intervention rate (9%) and absence of interventions in patients without clinical signs of vascular injury suggests inadequate screening criteria. Notably, 64% of patients underwent CTA without documented use of non-invasive screening tools such as Doppler ultrasound. Given the young, multi-trauma patient population and non-benign implications of cumulative radiation exposure, implementation of evidence-based protocols emphasizing thorough physical examination and selective imaging could reduce unnecessary radiation exposure and healthcare costs while maintaining appropriate vascular injury detection.",
+"doi": "10.1016/j.injury.2026.114012",
+"keywords": [
+"Angiography",
+"CTA",
+"Extremity",
+"Hard signs",
+"Orthopedic trauma",
+"Radiation",
+"Soft signs",
+"Vascular injury"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222886/",
+"impactScore": 31
 },
 {
 "pmid": "43212555",
@@ -2269,7 +2663,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43212555/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43210802",
@@ -2297,7 +2691,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210802/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43210732",
@@ -2335,7 +2729,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210732/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43152682",
@@ -2360,7 +2754,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43152682/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43209084",
@@ -2390,7 +2784,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43209084/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43204742",
@@ -2417,7 +2811,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43204742/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43199865",
@@ -2468,7 +2862,7 @@
 "Observational Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199865/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43199661",
@@ -2517,7 +2911,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199661/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43197802",
@@ -2548,7 +2942,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197802/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43197665",
@@ -2583,7 +2977,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197665/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43197364",
@@ -2607,7 +3001,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197364/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43196846",
@@ -2644,7 +3038,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196846/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43196250",
@@ -2675,7 +3069,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196250/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43196231",
@@ -2710,7 +3104,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196231/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43194520",
@@ -2739,7 +3133,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43194520/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43148028",
@@ -2764,7 +3158,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43148028/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43199811",
@@ -2795,7 +3189,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199811/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43211210",
@@ -2825,7 +3219,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43211210/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43192979",
@@ -2861,7 +3255,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192979/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43192066",
@@ -2894,7 +3288,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192066/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43191868",
@@ -2929,7 +3323,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191868/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43191863",
@@ -2963,7 +3357,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191863/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43191862",
@@ -2998,7 +3392,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191862/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43191855",
@@ -3021,7 +3415,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191855/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43191854",
@@ -3052,7 +3446,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191854/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43190970",
@@ -3084,7 +3478,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190970/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43188611",
@@ -3118,7 +3512,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43188611/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43187971",
@@ -3172,7 +3566,7 @@
 "Observational Study"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43187971/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43044057",
@@ -3217,7 +3611,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43044057/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43125515",
@@ -3257,7 +3651,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125515/",
-"impactScore": 28
+"impactScore": 27
 },
 {
 "pmid": "43125514",
@@ -3289,7 +3683,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125514/",
-"impactScore": 28
+"impactScore": 27
 },
 {
 "pmid": "43125513",
@@ -3324,7 +3718,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125513/",
-"impactScore": 28
+"impactScore": 27
 },
 {
 "pmid": "43125512",
@@ -3362,7 +3756,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125512/",
-"impactScore": 28
+"impactScore": 27
 },
 {
 "pmid": "43125511",
@@ -3404,217 +3798,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125511/",
-"impactScore": 28
-},
-{
-"pmid": "43184891",
-"title": "Comparison of a large language model (Claude Opus 4.5), physician clinical judgment, and HEART score in predicting acute coronary syndrome and major adverse cardiac events in the emergency department.",
-"authors": [
-"Kurt SZE",
-"Bahadirli S"
-],
-"journal": "Internal and emergency medicine",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "To compare 30-day major adverse cardiac event (MACE) prediction by a large language model (LLM), Claude Opus 4.5, with the HEART score and emergency physician judgment in emergency department (ED) patients with chest pain. This retrospective single-center diagnostic accuracy study included 299 consecutive adults with chest pain at a tertiary ED. Index tests were the HEART score; physician gestalt, abstracted from ED documentation and mapped to a 0-100% probability; and Claude Opus 4.5, queried zero-shot (temperature 0) with a standardized prompt. The outcome was 30-day MACE (acute myocardial infarction, urgent revascularization, or cardiac death). Pre-specified LLM rule-out thresholds were ≤ 15% and ≤ 20%. MACE occurred in 106 patients (35.5%). The area under the receiver operating characteristic curve was 0.775 (95% CI 0.722-0.826) for HEART, 0.756 (0.704-0.811) for the LLM, and 0.729 (0.662-0.792) for gestalt (all pairwise p > 0.05). The expected/observed ratio was 1.07 for the LLM and 0.72 for gestalt; Hosmer-Lemeshow testing indicated miscalibration across risk strata for both. At ≤ 15%, the LLM classified 72 patients (24.1%) as low risk, missing 3 events (sensitivity 97.2%; negative predictive value 95.8%); HEART ≤ 3 missed 12 and gestalt ≤ 10% missed 17. In this high-prevalence single-center cohort, Claude Opus 4.5 showed discrimination comparable to the HEART score and better overall calibration than physician gestalt, and at a conservative pre-specified threshold met a clinically relevant rule-out safety target. Because its inputs were clinician-documented and calibration and thresholds may not transport to other settings, prospective external validation is required before clinical implementation.",
-"doi": "10.1186/s12916-023-02779-w",
-"keywords": [
-"Acute coronary syndrome",
-"Artificial intelligence",
-"Chest pain",
-"Emergency service",
-"Major adverse cardiac events",
-"Risk assessment"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43184891/",
-"impactScore": 28
-},
-{
-"pmid": "43184748",
-"title": "Surgery within 24 h associated with reduced complications and mortality after geriatric hip fracture: an analysis of the registry for Geriatric Trauma (ATR-DGU).",
-"authors": [
-"Pass B",
-"Kuroczik T",
-"Neuerburg C",
-"Schmidt H",
-"Bliemel C",
-"Ruchholtz S",
-"Korschinsky A",
-"Knauf T",
-"Lendemans S",
-"Schoeneberg C",
-"Registry for Geriatric Trauma (ATR-DGU)"
-],
-"journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "Early surgical hip fracture treatment is associated with improved outcomes; however, the optimal time threshold remains debatable. In Germany, a Federal Joint Committee (G-BA) regulation mandates surgery within 24 h. This study evaluates outcomes after surgery within 24 or after 24 h while highlighting non-surgical complications. We conducted a registry-based cohort study using data from the Registry for Geriatric Trauma (AltersTraumaRegister DGU®, ATR-DGU) between 2022 and 2024. Hip fracture patients ≥ 70 years who underwent surgery were included. Pathologic, peri-implant, periprosthetic fractures, and surgeries performed > 72 h after admission were excluded. Outcomes from patients treated within ≤ 24 and > 24 h were compared. Baseline differences were adjusted. Primary outcomes were in-hospital non-surgical complications (including delirium, urinary tract infections, acute kidney injury, and pneumonia) and mortality. Secondary outcomes included re-surgeries and 120-day follow-up outcomes. Of 39,239 patients included, 33,117 (84.4%) underwent surgery within 24 h. Patients treated after 24 h presented higher rates of non-surgical complications (45.97% versus 38.03%; p < 0.001) and in-hospital mortality (7.72% versus 4.89%; p < 0.001). Delayed surgery remained independently associated with increased non-surgical complications, intensive care unit transfers, and in-hospital mortality. At the 120-day follow-up, delayed surgery was associated with higher mortality, while complication and re-surgery rates did not differ significantly. Hip fracture surgery within 24 h was associated with significantly lower rates of non-surgical complications and mortality. These findings support current guideline recommendations for early surgical intervention and highlight evaluation of large-scale registry data for real-world outcomes.",
-"doi": "10.1016/S0140-6736(20)30058-1",
-"keywords": [
-"Frailty",
-"Geriatric trauma",
-"Hip fracture",
-"Orthogeriatric"
-],
-"meshTerms": [
-"Humans",
-"Registries",
-"Female",
-"Hip Fractures",
-"Male",
-"Postoperative Complications",
-"Aged",
-"Germany",
-"Aged, 80 and over",
-"Hospital Mortality",
-"Time-to-Treatment",
-"Time Factors",
-"Proximal Femoral Fractures"
-],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43184748/",
-"impactScore": 28
-},
-{
-"pmid": "43184739",
-"title": "Dynamics of circulating PAD2 and its association with traumatic hemorrhagic shock and multiple organ dysfunction syndrome in severely injured trauma patients: a single-center exploratory study.",
-"authors": [
-"Wang Q",
-"Jin F",
-"Ye J",
-"Zhou J",
-"Wang T"
-],
-"journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "Peptidylarginine deiminase 2 (PAD2) is involved in diverse physiological and pathological processes, including cell cycle regulation, gene transcription, and inflammatory responses. However, its post-traumatic dynamics and clinical significance remain unclear. This study aimed to characterize the kinetic profile of PAD2 following trauma and to explore its associations with traumatic hemorrhagic shock (THS) and multiple organ dysfunction syndrome (MODS), as well as its preliminary predictive performance for MODS. This was a single-center, prospective, observational study conducted between April 2024 and March 2025. Serum PAD2 concentrations were measured by ELISA. Non-parametric tests, ROC analysis, linear regression, multivariable logistic regression, and LOWESS non-parametric regression were used to establish a reference interval for serum PAD2 in healthy individuals, to characterize PAD2 concentration distributions across trauma severity categories and its dynamic changes over time post-injury, to evaluate the exploratory diagnostic performance of PAD2 for hemorrhagic shock and its association with MODS in severely injured trauma patients, and to analyze the association between the dynamic slope of PAD2 and MODS development in time-stratified subgroups. A total of 604 participants were enrolled, including 348 healthy volunteers and 256 trauma patients (177 with mild-to-moderate trauma and 79 with severe trauma). The reference interval for healthy individuals was 0-9.5 ng/mL. Serum PAD2 concentrations increased progressively across healthy individuals, mild-to-moderate trauma, severe trauma without shock, and post-traumatic shock (p < 0.0001). Using healthy individuals as controls, PAD2 showed an expectedly high discrimination for shock (AUC = 1.00), but this comparison has limited clinical relevance. In the clinically relevant comparison among severe trauma patients, PAD2 discriminated shock from non-shock with an AUC of 0.72 (cutoff 30 ng/mL; specificity 88.46%, sensitivity 48.15%). After adjustment for ISS and GCS, PAD2 remained independently associated with shock (OR = 5.36, 95% CI 1.54-20.73). PAD2 showed time-dependent changes post-injury; however, only sustained elevation > 48 h was consistent in the first-sample sensitivity analysis, whereas early rising and declining trends were not robust. PAD2 was correlated with multiple organ- or system-related indicators (Benjamini-Hochberg FDR-adjusted). PAD2 ≥ 30 ng/mL and GCS < 8 were independently associated with MODS, and a nomogram combining both had a C-index of 0.72 (bootstrap-corrected C-index 0.73). Exploratory time-stratified analysis suggested different early PAD2 trajectories between patients who did and did not develop MODS, but group overlap and inter-individual variability were substantial. In this single-center, exploratory observational study, circulating PAD2 was independently associated with traumatic hemorrhagic shock and MODS after adjustment for ISS and GCS; these findings indicate association rather than causality or established clinical utility. Exploratory longitudinal analyses suggested an association between early post-traumatic PAD2 kinetic patterns and MODS risk, although substantial group overlap and inter-individual variability were observed. These findings require validation in larger multicenter studies with standardized sampling.",
-"doi": "10.2478/jtim-2022-0012",
-"keywords": [
-"MODS",
-"PAD2",
-"Reference interval",
-"Shock",
-"Trauma"
-],
-"meshTerms": [
-"Humans",
-"Female",
-"Shock, Hemorrhagic",
-"Multiple Organ Failure",
-"Male",
-"Prospective Studies",
-"Adult",
-"Middle Aged",
-"Wounds and Injuries",
-"Protein-Arginine Deiminase Type 2",
-"Injury Severity Score",
-"Biomarkers",
-"Shock, Traumatic"
-],
-"pubTypes": [
-"Journal Article",
-"Observational Study"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43184739/",
-"impactScore": 28
-},
-{
-"pmid": "43184724",
-"title": "The NEMESIS-trial - new method of sonographic intraoperative screw-assessment: intraoperative ultrasound is a valid and safe method compared to dorsal tangential view for dorsal cortex screw penetration in volar plating of the distal radius.",
-"authors": [
-"Stein S",
-"Rimmele F",
-"Bewersdorf TN",
-"Grossner T",
-"Mick P",
-"Boepple JC",
-"Ferbert T",
-"Findeisen S",
-"Hoeppchen AJ",
-"Schmidmaier G",
-"Schamberger C"
-],
-"journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "Distal radius fractures are the most common upper extremity fractures, representing 16-20% of all fractures worldwide. Volar plate osteosynthesis is a widely adopted surgical method for their treatment, offering advantages such as stable fixation and rapid recovery. However, complications like dorsal screw penetration can occur, leading to tendon irritation or rupture in 1.5% to 7.5% of cases. Traditionally, intraoperative screw positioning is assessed using dorsal tangential view (DTV) X-ray imaging, which has limitations in detecting dorsal screw penetration and exposes the patient to radiation. Intraoperative sonography, a radiation-free imaging technique, has emerged as a potential alternative, but its efficacy in comparison to DTV X-ray has not been fully evaluated. In this prospective study, 103 patients undergoing volar plate osteosynthesis for distal radius fractures were evaluated. All surgeons involved received specialized training in intraoperative sonography before the study began. Screw placement was assessed intraoperatively using both DTV X-ray and a high-frequency (12 MHz) ultrasound transducer placed dorsally on the wrist. Sonographic assessments were conducted by the operating surgeon in real-time. The primary outcome measure was the detection of dorsal screw penetration. Surgical time and ultrasound duration were also recorded to evaluate the efficiency of the sonographic method. DTV X-ray detected dorsal screw penetration in 6.8% of cases, while intraoperative sonography identified penetrations in 24.3%, revealing a significantly higher sensitivity. The average time for ultrasound evaluation was 108.6 s, with no significant extension of overall surgery time. The detection rate for dorsal screw penetration was consistently higher across different types of distal radius fractures classified by the AO/OTA system. No differences in sonographic assessment accuracy were observed based on patient BMI or fracture complexity. Intraoperative sonography proved superior to DTV X-ray in detecting dorsal screw penetration during volar plate osteosynthesis of distal radius fractures. It offers several advantages, including greater sensitivity, shorter assessment time, and the elimination of radiation exposure. These findings support the adoption of intraoperative sonography as a reliable and more sensitive alternative to traditional X-ray imaging in orthopedic surgery, with the added benefit of eliminating ionising radiation exposure. Further multicenter ​studies are recommended to confirm these results and explore its broader clinical applications. : , , volar plate osteosynthesis, dorsal tangetial view, sonography, wrist.",
-"doi": "10.1016/j.jhsa.2011.12.013",
-"keywords": [
-"Distal radius fracture",
-"Sonography",
-"Sorsal tangetial vie",
-"Ultrasound",
-"Volar plate osteosynthesis",
-"Wrist"
-],
-"meshTerms": [
-"Humans",
-"Bone Screws",
-"Fracture Fixation, Internal",
-"Radius Fractures",
-"Prospective Studies",
-"Bone Plates",
-"Female",
-"Ultrasonography",
-"Wrist Fractures",
-"Male",
-"Middle Aged",
-"Adult",
-"Aged"
-],
-"pubTypes": [
-"Journal Article",
-"Comparative Study"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43184724/",
-"impactScore": 28
-},
-{
-"pmid": "43181991",
-"title": "Caregiver Satisfaction and Influencing Factors of Pediatric Observation Units: A Cross-Sectional Study.",
-"authors": [
-"Kwon JH",
-"Park SH",
-"Kim MJ",
-"Song HY",
-"Byun YH",
-"Kim JH",
-"Kim SH",
-"Paek SH"
-],
-"journal": "Pediatric emergency care",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-14",
-"abstract": "While pediatric observation units (POUs) improve clinical efficiency, caregiver satisfaction with POU admission remains underdocumented. This study evaluated caregiver satisfaction within a POU at a South Korean pediatric emergency center and identified factors associated with achieving a perfect satisfaction score. Participants were caregivers of pediatric patients aged younger than 15 years discharged after POU admission between August 1, 2023, and July 31, 2025. In this Korean system, up to 6 children share a unit for a maximum stay of 72 hours with one designated caregiver. Satisfaction was assessed across 9 domains (39 items) using a modified Korean Picker Patient Experience Questionnaire. The instrument was validated by 8 pediatric emergency specialists, and internal consistency was verified. Multivariable logistic regression identified independent factors associated with achieving a perfect satisfaction score. Of 368 eligible caregivers, 109 participated (response rate: 29.6%). Mean scores across all domains were consistently high, ranging from 5.93 ± 0.93 to 6.76 ± 0.44 on a 7-point Likert scale. In multivariable analysis, \"facilities\" [odds ratio, 3.97; 95% CI (1.46, 10.81)] and \"respect for patient preferences\" [odds ratio, 30.97; 95% CI (1.41, 680.30)] were significantly associated with a perfect overall satisfaction score. Admission characteristics did not significantly affect the likelihood of achieving a perfect score. Facilities and respect for patient preferences are strongly associated with caregiver satisfaction in this Korean POU model. Successful POU operation depends not only on clinical efficiency but also on supportive environments and the prioritization of family-centered care. These findings offer valuable insights for enhancing caregiver satisfaction and guide health care systems planning to expand unique POU services in pediatric emergency settings.",
-"doi": "10.1097/PEC.0000000000003774",
-"keywords": [
-"child care",
-"community pediatrics",
-"emergency medicine"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43181991/",
-"impactScore": 28
+"impactScore": 27
 },
 {
 "pmid": "43207861",
@@ -3763,33 +3947,26 @@
 "impactScore": 26
 },
 {
-"pmid": "43195206",
-"title": "The Past is Always Present: Parents' Personal Histories and Their Interpretations of Their Child's Weight.",
+"pmid": "43224575",
+"title": "Preventing drowning under a changing climate: an immediate, yet under-researched threat.",
 "authors": [
-"Spivak-Lavi Z",
-"Darvish T",
-"Yassour-Borochowitz D",
-"Latzer Y"
+"Saunders CJ",
+"Peden AE"
 ],
-"journal": "Journal of child & adolescent trauma",
+"journal": "Injury epidemiology",
 "journalTier": 3,
 "journalSJR": null,
-"articleType": "original",
-"pubDate": "2027-03-01",
-"abstract": "The child's body can become a site onto which broader cultural narratives about weight and worth converge with parents' own personal histories. While childhood obesity is often reduced to clinical metrics, this qualitative study explored how parents interpret and make meaning of their child's weight, and how their own experiences of shame within their family of origin may inform these interpretations. Using reflexive thematic analysis informed by a constructivist epistemological stance, 23 parents of children aged 5 to 11 years were interviewed. Selected participant accounts are presented to illustrate the identified themes. The findings revealed three interrelated themes: (1) from cultural norms to internal moral judgment, which traces the internalization of societal contempt as a personal moral failure; (2) echoes of the past, which explores how experiences of ancestral shame may shape an internalized sense of shame informing the meanings parents attribute to the child's body; and (3) the past in the present, which analyzes the shifting faces of anxiety as parents oscillate between conscious corrective efforts and repetitions of inherited relational trauma. These findings highlight the importance of attending not only to children's eating behaviors but also to the broader relational and intergenerational contexts that shape family experiences surrounding childhood obesity, presented as parents' own retrospective interpretations and narratives rather than as evidence of established causal or psychodynamic effects on the child.",
-"doi": "10.1080/15298868.2017.1403373",
-"keywords": [
-"Childhood obesity",
-"Intergenerational transmission",
-"Parenting pathways",
-"Weight stigma"
-],
+"articleType": "editorial",
+"pubDate": "2026-12-21",
+"abstract": "",
+"doi": "10.1016/S2542-5196(24)00090-1",
+"keywords": [],
 "meshTerms": [],
 "pubTypes": [
-"Journal Article"
+"Editorial"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43195206/",
-"impactScore": 26
+"url": "https://pubmed.ncbi.nlm.nih.gov/43224575/",
+"impactScore": 25
 },
 {
 "pmid": "43212453",
@@ -3818,7 +3995,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43212453/",
-"impactScore": 21
+"impactScore": 20
 },
 {
 "pmid": "43197350",
@@ -3852,7 +4029,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197350/",
-"impactScore": 20
+"impactScore": 19
 },
 {
 "pmid": "43125517",
@@ -3871,7 +4048,7 @@
 "Published Erratum"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125517/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125516",
@@ -3892,7 +4069,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125516/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125510",
@@ -3937,7 +4114,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125510/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125509",
@@ -3960,7 +4137,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125509/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125508",
@@ -3983,7 +4160,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125508/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125507",
@@ -4025,7 +4202,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125507/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125506",
@@ -4046,7 +4223,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125506/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125505",
@@ -4069,7 +4246,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125505/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125504",
@@ -4090,7 +4267,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125504/",
-"impactScore": 19
+"impactScore": 18
 },
 {
 "pmid": "43125503",
@@ -4111,7 +4288,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43125503/",
-"impactScore": 19
+"impactScore": 18
 }
 ]
 }
