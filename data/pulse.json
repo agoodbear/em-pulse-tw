@@ -1,124 +1,217 @@
 {
-"generatedAt": "2026-12-30T02:23:51.000Z",
+"generatedAt": "2026-12-31T02:07:36.000Z",
 "daysBack": 7,
 "journalCount": 59,
 "stats": {
-"total": 72,
+"total": 100,
 "byType": {
-"guideline": 1,
-"review": 7,
-"original": 49,
-"letter": 7,
+"review": 10,
+"letter": 9,
+"original": 73,
 "editorial": 8
 },
 "byTier": {
-"1": 30,
-"2": 41,
-"3": 1
+"1": 42,
+"2": 42,
+"3": 16
 },
-"topScore": 72,
+"topScore": 57,
 "avgScore": 37
 },
 "articleOfWeek": {
-"pmid": "43228259",
-"title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+"pmid": "43254572",
+"title": "Evaluating machine learning in emergency medicine and acute care: a framework for critical appraisal.",
 "authors": [
-"Douketis JD",
-"Connors JM",
-"Keshavarz H",
-"Carlin S",
-"Frere C",
-"Goldin M",
-"Tang LV",
-"Arcelus JI",
-"Barkun AN",
-"Eikelboom R",
-"Levy JH",
-"Ntaios G",
-"Samama CM",
-"Sardo LA",
-"Siegal DM",
-"Tafur AJ",
-"Moores LK"
+"Humphries C",
+"Dear JW",
+"Hillis JM",
+"Kilpatrick AM",
+"McNairn KC",
+"Nelson APK",
+"Schumacher LJ",
+"Smith JE"
 ],
-"journal": "Chest",
+"journal": "Emergency medicine journal : EMJ",
 "journalTier": 1,
 "journalSJR": null,
-"articleType": "guideline",
-"pubDate": "2026-12-22",
-"abstract": "The American College of Chest Physicians (CHEST) Clinical Practice Guideline on the Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients taking Oral Anticoagulant Therapy addresses 8 Patient, Intervention, Comparator, Outcome (PICO) questions relating to the management of such patients. This guideline aims to inform management of patients receiving a vitamin K antagonist (VKA) or a direct oral anticoagulant (DOAC) and require anticoagulant reversal due to serious/life-threatening bleeding, referred to as major bleeding, or the need for urgent surgery, specifically addressing whether anticoagulant reversal is needed and reversal agent choice. The management of anticoagulant therapy after bleeding is also addressed. The PICO questions and guideline statements are separated into three categories to reflect common scenarios assessed in clinical practice: patients receiving a VKA with major bleeding or who need urgent/emergency surgery; patients receiving a DOAC with major bleeding or who need urgent/emergency surgery; and resumption of VKA or DOAC therapy after major bleeding. Strong or conditional practice recommendations were generated based on the certainty of evidence using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) methodology for clinical practice guidelines. There were 8 PICO questions assessed that yielded 7 recommendations for patients taking anticoagulants who had major bleeding or required urgent/emergency surgery. There were no strong recommendations. Key conditional recommendations were: (i) in VKA-treated patients with major bleeding, we suggest anticoagulant reversal with PCC over FFP; (ii) in VKA-treated patients who need urgent/emergent surgery, we suggest anticoagulant reversal with FFP or PCC over no reversal; (iii) in DOAC-treated patients with major bleeding, we suggest anticoagulant reversal over no reversal when there is potential to limit or stop further bleeding; and (iv) in VKA-treated and DOAC-treated patients with major bleeding, we suggest resuming anticoagulant therapy over not resuming. Despite considerable study, conclusive evidence for the management of patients taking anticoagulants who develop major bleeding or require urgent/emergency surgery is limited. Additional studies are needed to inform best practices in this clinical domain.",
-"doi": "10.1016/j.chest.2026.11.048",
+"articleType": "review",
+"pubDate": "2026-12-29",
+"abstract": "Machine learning studies are appearing with increasing frequency in the acute care and emergency medicine literature, yet the methods used differ in important ways from traditional clinical research. This article provides a practical framework for critical appraisal. It is the second in a series of linked articles: the first introduces machine learning for emergency medicine clinicians. We describe the key methodological considerations, including data quality, the relationship between model type and clinical question, validation strategies (including nested and grouped cross-validation), performance metrics, the sample size problem, overfitting, interpretability, fairness, reporting standards and clinical impact assessment. Practical examples illustrate common pitfalls. An appraisal checklist and a structured pathway from model development to clinical deployment are provided. This framework complements existing critical appraisal principles and equips the reader to assess whether a machine learning study provides valid, generalisable and clinically useful findings.",
+"doi": "10.1136/emermed-2026-216055",
 "keywords": [
-"andexanet-alfa",
-"anticoagulant",
-"direct oral anticoagulant",
-"emergency surgery",
-"fresh frozen plasma",
-"idarucizumab",
-"life - threatening bleeding",
-"major bleeding",
-"prothrombin complex concentrate",
-"urgent surgery",
-"vitamin K antagonist"
+"Artificial Intelligence",
+"Emergency Medicine",
+"Machine Learning",
+"Models, Statistical",
+"acute care"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article",
-"Practice Guideline"
+"Review"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43228259/",
-"impactScore": 72
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254572/",
+"impactScore": 57
 },
 "articles": [
 {
-"pmid": "43228259",
-"title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+"pmid": "43254572",
+"title": "Evaluating machine learning in emergency medicine and acute care: a framework for critical appraisal.",
 "authors": [
-"Douketis JD",
-"Connors JM",
-"Keshavarz H",
-"Carlin S",
-"Frere C",
-"Goldin M",
-"Tang LV",
-"Arcelus JI",
-"Barkun AN",
-"Eikelboom R",
-"Levy JH",
-"Ntaios G",
-"Samama CM",
-"Sardo LA",
-"Siegal DM",
-"Tafur AJ",
-"Moores LK"
+"Humphries C",
+"Dear JW",
+"Hillis JM",
+"Kilpatrick AM",
+"McNairn KC",
+"Nelson APK",
+"Schumacher LJ",
+"Smith JE"
 ],
-"journal": "Chest",
+"journal": "Emergency medicine journal : EMJ",
 "journalTier": 1,
 "journalSJR": null,
-"articleType": "guideline",
-"pubDate": "2026-12-22",
-"abstract": "The American College of Chest Physicians (CHEST) Clinical Practice Guideline on the Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients taking Oral Anticoagulant Therapy addresses 8 Patient, Intervention, Comparator, Outcome (PICO) questions relating to the management of such patients. This guideline aims to inform management of patients receiving a vitamin K antagonist (VKA) or a direct oral anticoagulant (DOAC) and require anticoagulant reversal due to serious/life-threatening bleeding, referred to as major bleeding, or the need for urgent surgery, specifically addressing whether anticoagulant reversal is needed and reversal agent choice. The management of anticoagulant therapy after bleeding is also addressed. The PICO questions and guideline statements are separated into three categories to reflect common scenarios assessed in clinical practice: patients receiving a VKA with major bleeding or who need urgent/emergency surgery; patients receiving a DOAC with major bleeding or who need urgent/emergency surgery; and resumption of VKA or DOAC therapy after major bleeding. Strong or conditional practice recommendations were generated based on the certainty of evidence using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) methodology for clinical practice guidelines. There were 8 PICO questions assessed that yielded 7 recommendations for patients taking anticoagulants who had major bleeding or required urgent/emergency surgery. There were no strong recommendations. Key conditional recommendations were: (i) in VKA-treated patients with major bleeding, we suggest anticoagulant reversal with PCC over FFP; (ii) in VKA-treated patients who need urgent/emergent surgery, we suggest anticoagulant reversal with FFP or PCC over no reversal; (iii) in DOAC-treated patients with major bleeding, we suggest anticoagulant reversal over no reversal when there is potential to limit or stop further bleeding; and (iv) in VKA-treated and DOAC-treated patients with major bleeding, we suggest resuming anticoagulant therapy over not resuming. Despite considerable study, conclusive evidence for the management of patients taking anticoagulants who develop major bleeding or require urgent/emergency surgery is limited. Additional studies are needed to inform best practices in this clinical domain.",
-"doi": "10.1016/j.chest.2026.11.048",
+"articleType": "review",
+"pubDate": "2026-12-29",
+"abstract": "Machine learning studies are appearing with increasing frequency in the acute care and emergency medicine literature, yet the methods used differ in important ways from traditional clinical research. This article provides a practical framework for critical appraisal. It is the second in a series of linked articles: the first introduces machine learning for emergency medicine clinicians. We describe the key methodological considerations, including data quality, the relationship between model type and clinical question, validation strategies (including nested and grouped cross-validation), performance metrics, the sample size problem, overfitting, interpretability, fairness, reporting standards and clinical impact assessment. Practical examples illustrate common pitfalls. An appraisal checklist and a structured pathway from model development to clinical deployment are provided. This framework complements existing critical appraisal principles and equips the reader to assess whether a machine learning study provides valid, generalisable and clinically useful findings.",
+"doi": "10.1136/emermed-2026-216055",
 "keywords": [
-"andexanet-alfa",
-"anticoagulant",
-"direct oral anticoagulant",
-"emergency surgery",
-"fresh frozen plasma",
-"idarucizumab",
-"life - threatening bleeding",
-"major bleeding",
-"prothrombin complex concentrate",
-"urgent surgery",
-"vitamin K antagonist"
+"Artificial Intelligence",
+"Emergency Medicine",
+"Machine Learning",
+"Models, Statistical",
+"acute care"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article",
-"Practice Guideline"
+"Review"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43228259/",
-"impactScore": 72
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254572/",
+"impactScore": 57
+},
+{
+"pmid": "43254570",
+"title": "Regional anaesthesia for hip fracture in emergency departments: advances and opportunities.",
+"authors": [
+"Di Pietro S",
+"Novak A",
+"Metcalfe D",
+"Cloete D",
+"Barrett L",
+"Perlini S",
+"Regional Anaesthesia in Emergency Medicine (RAEM) Research Group"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "review",
+"pubDate": "2026-12-29",
+"abstract": "Peripheral nerve blocks are increasingly used in emergency departments to provide rapid, effective analgesia for older adults with hip fracture. New techniques offer the potential to improve pain control, reduce opioid requirements and improve patient outcomes. Despite advances within the field of regional anaesthesia, access to effective analgesia remains inconsistent for patients with hip fracture. This review summarises recent technical and educational developments, appraises the evidence supporting different approaches and highlights research and implementation priorities to make safe, effective regional anaesthesia more widely available.",
+"doi": "10.1136/emermed-2026-215932",
+"keywords": [
+"Emergency Medicine",
+"Frail Elderly",
+"Pain Management",
+"anaesthesia",
+"fractures"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article",
+"Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254570/",
+"impactScore": 57
+},
+{
+"pmid": "43254301",
+"title": "DeBakey's Unwritten Lesson: Ethical Complexity of Treatment Refusal in His Own Case of Acute Aortic Dissection.",
+"authors": [
+"Rajsic S",
+"Belda-Hofheinz SM",
+"Metaxa V",
+"Lorusso R",
+"Tonna JE",
+"Shekar K",
+"Belohlavek J",
+"Jonah R",
+"Robinson EM",
+"Siddiqui S",
+"Breitkopf R"
+],
+"journal": "Chest",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "review",
+"pubDate": "2026-12-29",
+"abstract": "Using the case of Dr. Michael E. DeBakey as a framework, this work explores five central challenges in critical care ethics concerning prior treatment refusal, surrogate decision-making, proportionality, the ethical relevance of advanced age, and procedural justice. We emphasize that the authority of a prior refusal depends on its scope and applicability to changed clinical circumstances, while surrogate decisions should remain grounded in the patient's previously expressed wishes and values. Dr. DeBakey's remarkable survival does not resolve the ethical controversy, as ethical decisions must be evaluated prospectively, based on the information available at the time, the degree of uncertainty, the expected benefits and burdens of treatment, and the patient's values. This case ultimately highlights the importance of transparent, patient-centered, and accountable decision-making when certainty is impossible.",
+"doi": "10.1016/j.chest.2026.12.031",
+"keywords": [
+"Aortic dissection",
+"Autonomy",
+"Ethics",
+"Surrogate decision-making",
+"Treatment refusal"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article",
+"Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254301/",
+"impactScore": 57
+},
+{
+"pmid": "43254300",
+"title": "Updates in Familial Pulmonary Fibrosis: A Pulmonary Fibrosis Foundation Working Group Document.",
+"authors": [
+"Newton CA",
+"Antin-Ozerkis D",
+"Applegate CD",
+"Barnes H",
+"Belloli EA",
+"Bemiss BC",
+"Bhatt N",
+"Davis N",
+"Dilling DF",
+"Flashner B",
+"Hamzeh N",
+"Hunninghake GM",
+"Kropski JA",
+"Lederer J",
+"Patel N",
+"Paul TK",
+"Krishna R",
+"Raghu G",
+"Safdar Z",
+"Schmidt SL",
+"Schratz KE",
+"Scholand MB",
+"Simokaitis J",
+"Talbert J",
+"Thavarajah K",
+"Vagher J",
+"Zhang D",
+"Lee JS"
+],
+"journal": "Chest",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "review",
+"pubDate": "2026-12-29",
+"abstract": "Familial pulmonary fibrosis (FPF) represents an important but underrecognized subset of fibrotic interstitial lung disease characterized by shared genetic susceptibility within families. Historically, FPF has been defined by the presence of pulmonary fibrosis in two or more biologically related individuals. Emerging evidence demonstrates that interstitial lung abnormalities (ILA) are also common among relatives of pulmonary fibrosis patients and may represent early or preclinical fibrotic lung disease. These observations suggest that the burden of familial disease extends beyond clinically evident pulmonary fibrosis and that reliance solely on symptomatic pulmonary fibrosis to define FPF may underestimate the true spectrum of disease. Accordingly, incorporation of ILA detected in relatives may provide a more biologically and clinically meaningful framework for recognizing familial disease, while acknowledging that this broader conceptualization of FPF is still evolving. In this narrative review, we summarize current knowledge regarding the epidemiology, genetic architecture, clinical evaluation, and management of FPF. We highlight the importance of systematic family history ascertainment and active clinical and genetic screening of at-risk relatives. We propose a practical diagnostic and management framework that integrates family history, genetic counseling and testing, and screening for ILA among relatives. Recognizing FPF as a disease spectrum, from genetic susceptibility to ILA to clinically manifest pulmonary fibrosis, may improve identification of affected families, enable earlier detection of disease, and support more personalized monitoring and treatment strategies for patients and their at-risk relatives.",
+"doi": "10.1016/j.chest.2026.12.033",
+"keywords": [
+"Familial Pulmonary Fibrosis",
+"Genetics"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article",
+"Review"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254300/",
+"impactScore": 57
 },
 {
 "pmid": "43250765",
@@ -153,7 +246,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250765/",
-"impactScore": 57
+"impactScore": 56
 },
 {
 "pmid": "43250764",
@@ -194,7 +287,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250764/",
-"impactScore": 57
+"impactScore": 56
 },
 {
 "pmid": "43250762",
@@ -226,7 +319,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250762/",
-"impactScore": 57
+"impactScore": 56
 },
 {
 "pmid": "43238913",
@@ -269,7 +362,7 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238913/",
-"impactScore": 52
+"impactScore": 51
 },
 {
 "pmid": "43234046",
@@ -315,48 +408,488 @@
 "Review"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43234046/",
-"impactScore": 52
+"impactScore": 51
 },
 {
-"pmid": "43226844",
-"title": "Cellular therapies for ARDS: promising strategies to address translational challenges.",
+"pmid": "43254581",
+"title": "Early identification and management of severe heat illness: a survey of UK prehospital and in-hospital providers.",
 "authors": [
-"Salve P",
-"Warren AJM",
-"Rezoagli E",
-"Camprubri-Rimblas M",
-"Li Bassi G",
-"Krasnodembskaya A",
-"English K",
-"Curley GF",
-"Zhang H",
-"Matthay MA",
-"Artigas A",
-"Shankar-Hari M",
-"Laffey JG"
+"Wood F",
+"Wallett L",
+"Sawaryn MA",
+"Leckie T",
+"Welby-Everard P"
 ],
-"journal": "Intensive care medicine",
+"journal": "Emergency medicine journal : EMJ",
 "journalTier": 1,
 "journalSJR": null,
-"articleType": "review",
-"pubDate": "2026-12-22",
-"abstract": "In preclinical studies of acute respiratory distress syndrome (ARDS), allogenic mesenchymal stromal cells (MSCs) exert a broad range of potentially beneficial immunomodulatory effects, reducing excessive inflammation, decreasing lung oedema, exerting antimicrobial effects, and promoting lung injury resolution and repair. Despite these promising immunomodulatory and reparative mechanisms of action, clinical trials to date have not demonstrated consistent benefit for MSCs in patients with ARDS. Specific translational challenges exist regarding clinical testing of MSC therapies that need to be overcome prior to definitive trials to determine whether MSC therapies exert benefit-or not-for patients with ARDS. This review critically examines the translational gap between preclinical efficacy and clinical outcomes and proposes approaches to unlock their therapeutic potential for ARDS. We focus on emerging cell-free approaches to circumvent the limitations of whole-cell therapies such as extracellular vesicles, engineered nanocarriers, and programmable 'living' therapeutics, and consider how precision medicine frameworks could optimise patient selection to maximise therapeutic response to better realise the clinical potential of MSC-based interventions in patients with ARDS. Cell-based therapies, particularly mesenchymal stromal cells (MSCs), demonstrate promising immunomodulatory and reparative mechanisms of action but have not shown consistent benefit in patients with ARDS. This review critically examines the translational gap between preclinical efficacy and clinical outcomes and proposes approaches to unlock their therapeutic potential for ARDS.",
-"doi": "10.1164/rccm.202303-0558ws",
+"articleType": "letter",
+"pubDate": "2026-12-29",
+"abstract": "",
+"doi": "10.1136/emermed-2026-216468",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254581/",
+"impactScore": 48
+},
+{
+"pmid": "43254580",
+"title": "Clinician perspectives on point-of-care biomarkers and artificial intelligence for mild traumatic brain injury in UK emergency departments: a reflexive thematic analysis.",
+"authors": [
+"Smith BG",
+"Hobbs L",
+"Kohler K",
+"Forsyth F",
+"Lecky F",
+"Bashford T",
+"Newcombe V",
+"POCkET and BRaINS-TBI investigators and collaborators"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Mild traumatic brain injury (mTBI) is a common presentation to emergency departments (EDs). Variation in assessment practices, clinical pathways and the use of clinical decision support tools (CDSTs) may influence resource and staff utilisation and, in turn, impact patient outcomes. This study aimed to explore clinicians' accounts of current UK ED practice in mTBI management and the perceived utility of blood biomarkers and artificial intelligence (AI)-based CDSTs and to identify barriers and opportunities for their implementation in routine care. Informed by a systems engineering perspective (people, systems, design and risk), the study examined how CDST innovations interact with emergency care processes and the wider National Health Service context. Semistructured interviews were conducted with a purposive sample of ED clinicians to understand workflows, decision-making and integration of novel tools. Transcripts were analysed using Braun and Clarke's reflexive thematic analysis, with themes developed inductively and refined iteratively through researcher reflection; the systems engineering perspective was not used as a coding frame. 13 interviews were conducted. Four core themes were developed; participants described CT as a central but imperfect basis of mTBI decision-making, with low thresholds to scanning ('the CT compromise'); diagnostic uncertainty and fragmented follow-up beyond the ED ('lost in the grey zone'); practice is shaped by resource pressures and national guidance ('pressure at the front door'), and participants were cautiously open to biomarkers and AI, providing ample evidence, guideline endorsement and new innovations integrating within existing workflows ('innovation on probation'). Within these themes, participants identified potential opportunities for point-of-care biomarkers and AI tools to streamline triage, enhance clinical confidence and support decision-making as adjuncts to CT or as a means of reducing the need for CT in selected patients. Barriers included concern about generating results that cannot be acted upon given limited structured follow-up for mTBI, the direct and indirect costs of new technologies, training requirements and concerns over reliability and the deceleration of care imposed by new tools. This study provides insight into clinicians' perceptions of current mTBI management and their views on the potential role of innovative CDSTs. Findings may inform future research on the design and implementation of practical, evidence-based solutions to improve patient care and resource efficiency.",
+"doi": "10.1136/emermed-2026-215953",
 "keywords": [
-"Acute lung injury",
-"Cell therapies",
-"Critical illness",
-"Micro-RNA",
-"Nanotherapy",
-"Precision medicine"
+"Clinical Decision-Making",
+"Diagnostic Tests",
+"Head",
+"Technology",
+"research"
 ],
 "meshTerms": [],
 "pubTypes": [
-"Journal Article",
-"Review"
+"Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43226844/",
-"impactScore": 51
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254580/",
+"impactScore": 48
+},
+{
+"pmid": "43254579",
+"title": "Diagnostic accuracy of cranial point-of-care ultrasound for identifying intracranial haemorrhage in a paediatric emergency department: a systematic review and meta-analysis.",
+"authors": [
+"Mori T",
+"Ihara T",
+"Nomura O"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Previous studies have evaluated the utility of ultrasonography for detecting intracranial haemorrhage (ICH) in neonatal intensive care settings. Although point-of-care ultrasound (POCUS) is widely used in paediatric emergency medicine, its diagnostic accuracy for identifying ICH remains unclear. This study aimed to determine the diagnostic accuracy of POCUS for identifying ICH in infants. A systematic review was conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-analyses of Diagnostic Test Accuracy Studies (PRISMA-DTA) guidelines. PubMed, Embase (via Dialog) and the Cochrane Central Register of Controlled Trials (CENTRAL) were searched from inception to December 2025. Studies evaluating the diagnostic accuracy of POCUS for detecting ICH were included. Sensitivity and specificity were the principal measures of diagnostic accuracy for detecting ICH. Positive and negative likelihood ratios (LRs) were calculated as additional measures of diagnostic performance. Pooled estimates were calculated using a bivariate random-effects model. Study quality was assessed using the Quality Assessment of Diagnostic Accuracy Studies 3 (QUADAS-3) tool. Three studies involving 228 patients were included. The pooled sensitivity, specificity and positive and negative LRs of POCUS were 64.7% (95% CI 40.4% to 83.2%), 97.6% (95% CI 94.4% to 99.0%), 27.3 (95% CI 10.7 to 69.5) and 0.36 (95% CI 0.19 to 0.69), respectively. The QUADAS-3 assessment identified a high risk of bias in patient selection across all included studies, and the overall certainty of evidence was low. This systematic review and meta-analysis provided low-certainty evidence that POCUS has high specificity but low sensitivity for detecting ICH in infants in paediatric emergency care settings. Because only three studies were available and all had a high risk of selection bias, the findings should be interpreted cautiously. Positive POCUS findings require confirmatory neuroimaging, and negative findings cannot rule out ICH.",
+"doi": "10.1136/emermed-2026-216472",
+"keywords": [
+"Emergency Medicine",
+"Meta-Analysis",
+"Ultrasonography"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254579/",
+"impactScore": 48
+},
+{
+"pmid": "43254578",
+"title": "New chain of survival for cardiac arrest in pregnancy.",
+"authors": [
+"Leech C",
+"Nutbeam T"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Cardiac arrest in pregnancy is a rare but life-threatening emergency requiring additional time-critical interventions beyond those included in the traditional cardiac arrest chain of survival. Current international guidelines describe these interventions but do not present them within a conceptual framework that supports education, systems development and quality improvement. We reviewed contemporary international resuscitation guidance and the published literature on maternal cardiac arrest to develop a pregnancy-specific chain of survival that integrates existing recommendations into a structured sequence of critical actions spanning bystanders, emergency medical services and hospital teams. We propose a five-link chain of survival comprising: (1) early recognition and call for help; (2) early cardiopulmonary resuscitation with manual uterine displacement; (3) early defibrillation; (4) early advanced care including timely consideration of resuscitative hysterotomy to relieve aortocaval compression; and (5) early access to specialist multidisciplinary care. This pregnancy-specific chain of survival provides a practical framework that translates existing guidance into a shared model to strengthen maternal cardiac arrest recognition, clinical training, system design, quality improvement and future research.",
+"doi": "10.1136/emermed-2026-216632",
+"keywords": [
+"Cardiopulmonary Resuscitation",
+"Obstetrics",
+"Out-of-Hospital Cardiac Arrest",
+"chain of survival"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254578/",
+"impactScore": 48
+},
+{
+"pmid": "43254577",
+"title": "ToDay: a study to assess the safety and efficiency of a simplified diagnostic approach to deep vein thrombosis.",
+"authors": [
+"Soon L",
+"Clayton N",
+"Morris NF",
+"James P",
+"D'Arsigny CL",
+"Good D",
+"Tarulli E",
+"Parpia S",
+"Germini F",
+"de Wit K"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Evidence-based lower limb deep vein thrombosis (DVT) testing in the emergency department is challenging for physicians to implement. The objective was to estimate the safety and efficiency of a new and simple algorithm for DVT testing, called ToDay. A prospective diagnostic management study was conducted in two Canadian emergency departments (NCT06195787). The ToDay algorithm combines D-dimer testing with one clinical item: whether DVT is the most likely diagnosis in the emergency physician's opinion. If DVT is the most likely diagnosis, DVT is ruled out by a D-dimer of <500 ng/mL fibrinogen equivalent unit. If DVT is not the most likely diagnosis, DVT is ruled out by a D-dimer <age-adjusted threshold. The primary outcomes were the 90-day failure rate and efficiency of the ToDay algorithm. The failure rate is the proportion of patients with DVT ruled out but who have an adjudicated venous thromboembolism during follow-up. Efficiency is the percentage of patients that did not require ultrasounds. Between December 2022 and December 2023, 863 patients were tested for DVT, of which 405 were excluded and 458 were enrolled. Thirty-three (7.2%) patients were diagnosed with DVT at index. Among 425 patients with DVT ruled out, two venous thromboembolism events occurred during follow-up, resulting in a failure rate of 0.5% (95% CI 0.1% to 1.7%). Two hundred patients did not need ultrasounds, giving an efficiency of 43.7% (95% CI 39.2% to 48.2%). The ToDay algorithm had a low failure rate and avoided ultrasounds in almost half of patients tested for DVT. NCT06195787.",
+"doi": "10.1136/emermed-2026-216241",
+"keywords": [
+"Clinical Decision-Making",
+"Efficiency",
+"Ultrasonography",
+"diagnosis",
+"safety"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254577/",
+"impactScore": 48
+},
+{
+"pmid": "43254576",
+"title": "Does patient age influence prehospital analgesia? A multicentre cohort study.",
+"authors": [
+"Occelli C",
+"Millet C",
+"Coisy F",
+"Darlet M",
+"Bobbia X"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Pain remains underassessed and undertreated in prehospital emergency medicine. Whether patient age influences management in physician-staffed emergency medical services (EMSs) is uncertain. This study evaluated whether analgesia administration and pain assessment documentation differ across age groups. We conducted a retrospective multicentre cohort study across 10 physician-staffed EMS units between December 2023 and June 2024. Eligible patients had a painful chief complaint or diagnosis and a Glasgow Coma Scale ≥14. The primary outcome was either receiving at least one analgesic or having a documented Numeric Rating Scale (NRS) score of 0 without analgesic administration. The secondary outcome was documentation of pain intensity using the NRS. Multivariable logistic regression identified factors associated with belonging to the analgesia or no pain group. Of 3072 patients, 870 (28%) received at least one analgesic or had documented absence of pain without treatment. Pain intensity was documented in 675 (22%) patients. Compared with patients aged 40-59 years, those aged 60-79 years (adjusted odds ratio (aOR) 0.78; 95% CI 0.63 to 0.96) and ≥80 years (aOR 0.75; 95% CI 0.57 to 0.98) had lower odds of meeting this composite outcome. NRS documentation was associated with higher odds of the same outcome (aOR 4.57; 95% CI 3.78 to 5.52). In this multicentre study, older patients were less likely to receive analgesia or have documented absence of pain, suggesting possible age-related undertreatment of pain in prehospital care. NRS documentation was strongly associated with analgesic administration or documented absence of pain, highlighting the importance of systematic pain assessment.",
+"doi": "10.1136/emermed-2025-215507",
+"keywords": [
+"Analgesia",
+"Pain Management",
+"pre-hospital care"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254576/",
+"impactScore": 48
+},
+{
+"pmid": "43254575",
+"title": "Balanced crystalloids versus normal saline in patients with sepsis and septic shock: a systematic review and meta-analysis of randomised trials.",
+"authors": [
+"Dvorak JE",
+"Kohler C",
+"Murphy DL",
+"Kakish D",
+"Morgan RL"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Sepsis is a significant public health problem, affecting millions of people globally every year. Fluid resuscitation is one of the cornerstones of sepsis management; however, the optimal fluid management remains uncertain. Among the uncertainties regarding fluid management in sepsis is whether balanced crystalloids (BC) lead to better outcomes than normal saline (NS). The aim of this systematic review and meta-analysis is to investigate the impact of BC compared with NS on major adverse kidney events at 28 or 30 days (MAKE-28/30), mortality and acute kidney injury (AKI) in patients with sepsis or septic shock. A systematic review and meta-analysis of randomised trials comparing BC to NS in patients with sepsis or critical illness was performed. PubMed, Embase, Scopus, Web of Science and Google Scholar were electronically searched. Random-effects meta-analysis using inverse variance weighting was performed to obtain the pooled relative risk of each outcome. Because of multiple different time frames used for mortality among the included studies, sensitivity analysis was performed for mortality at 30-days, 90-days and in-hospital. Nine studies were included in the meta-analysis, accounting for a total of 7232 patients. Meta-analysis revealed that BC may decrease 30-day mortality compared with NS, with a pooled estimated RR of 0.85 (95% CI 0.78 to 0.92; I 2=0.0%) with high certainty of evidence. There was no difference in the risk of MAKE-28/30, in-hospital mortality, 90-day mortality or AKI. In patients with sepsis and septic shock, fluid resuscitation and maintenance fluids with BC had no impact on 90-day mortality, MAKE or AKI but did show a decrease in 30-day mortality. CRD420251050607.",
+"doi": "10.1136/emermed-2026-216409",
+"keywords": [
+"Critical Care",
+"Resuscitation",
+"clinical care"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254575/",
+"impactScore": 48
+},
+{
+"pmid": "43254574",
+"title": "Toxidromes don't exist? Re-evaluating traditional assessment of illicit substance use in the emergency department.",
+"authors": [
+"McHenry R",
+"Dunlop LC",
+"Lowe DJ"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "",
+"doi": "10.1136/emermed-2026-216667",
+"keywords": [
+"Emergency Medicine",
+"Toxicology"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254574/",
+"impactScore": 48
+},
+{
+"pmid": "43254573",
+"title": "Healthcare cost burden of acute dyspnoea: insights from a population-based cohort study.",
+"authors": [
+"Zhou JY",
+"Ball J",
+"Nehme E",
+"Anderson D",
+"Mahony E",
+"McManamny T",
+"Wijaya J",
+"Smallwood N",
+"Dabscheck E",
+"Nanayakkara S",
+"Kaye DM",
+"Nehme Z",
+"Stub D"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Dyspnoea is a frequent presentation in acute care, but estimates of its health-system cost burden are lacking. We aimed to quantify costs associated with ambulance-attended dyspnoea and identify drivers of expenditure. This was a population-based cohort study of all emergency medical services (EMS) attendances for dyspnoea in Victoria, Australia (January 2015 to June 2019), linked to emergency department (ED) and hospital datasets. Direct healthcare costs were calculated using a case-mix funding method. Per-episode and annual costs were analysed by clinical characteristics and diagnosis. Generalised linear models were used to identify cost drivers. Among 304 244 attendances (mean age 67.5±19.0, 51.4% women), the mean per-episode cost was $A10 436±12 963 (total costs: $A3.2 billion; annual costs: $A706 million). Costs increased with care intensity: $A1009±1473 for EMS-only care, $A3009±1873 for ED-only, $A13 673±13 424 for hospital admission and $A48 602±56 004 for intensive care unit (ICU) stays ≥48 hours. Diagnoses with the highest annual costs were lower respiratory tract infection (LRTI, $A88 million), chronic obstructive pulmonary disease (COPD, $A81 million), heart failure ($A65 million) and non-specific dyspnoea ($A57 million), accounting for nearly half of linked episode costs. Non-specific dyspnoea showed the steepest increase in costs over time. Costs were highly concentrated, with the top decile accounting for >40% of spending. Key cost drivers included recurrent EMS attendance, increased length of stay and ICU admission. EMS-attended dyspnoea imposes a substantial healthcare burden, driven by hospitalisations for LRTI, COPD, heart failure and rising volumes of non-specific dyspnoea. Interventions targeting repeat presentations, length of stay and redirection to lower-acuity care pathways are needed.",
+"doi": "10.1136/emermed-2026-216254",
+"keywords": [
+"Cardiovascular Diseases",
+"Costs and Cost Analysis",
+"emergency care systems",
+"respiratory",
+"systems"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254573/",
+"impactScore": 48
+},
+{
+"pmid": "43254571",
+"title": "Emergency medicine research priorities: progress, gaps and next steps.",
+"authors": [
+"Groves J",
+"Cottey L",
+"Reed MJ",
+"Fuller G",
+"Smith JE"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "In 2015, the Royal College of Emergency Medicine (RCEM) partnered with the James Lind Alliance (JLA) to establish the first Emergency Medicine Priority Setting Partnership (EM PSP). By 2020, over £8 million had been awarded to projects targeting these priorities. To ensure continued relevance, RCEM and JLA refreshed the PSP in 2022. This paper describes a structured review of all JLA EM PSP priorities and National Institute for Health and Care Excellence (NICE) research recommendations, funding and progress to answer these priorities and the identification of gaps and under-researched areas. We used three approaches: (1) a systematic search of NICE research recommendations (2015-2025) was mapped against the JLA EM PSPs to generate a comprehensive list of EM priority questions; (2) targeted web searches and stakeholder engagement to identify progress in addressing JLA EM PSP and NICE EM-related priorities, including published research and grant funding; and (3) identification of unanswered priority questions. A total of 97 EM priority questions were identified (41 from NICE research recommendations, 30 JLA EM priorities from 2017 and 26 JLA EM priorities from 2022). 177 funded research projects aligned to these research priorities were identified, totalling >£131 million of funding. Progress has been made in many areas including haemorrhage, acute aortic syndrome, acute coronary syndrome, head injury imaging and chest injury. Gaps remain in many areas including mental health, emergency department crowding and staffing models. The JLA EM PSP has shaped EM research and led to a significant amount of research funding directly addressing EM research priorities, but significant gaps remain. Establishing a formal RCEM research network will strengthen research capacity, address under-researched areas and ensure EM research remains patient centred, relevant and impactful.",
+"doi": "10.1136/emermed-2026-216471",
+"keywords": [
+"Emergency Medicine",
+"emergency care systems",
+"emergency department",
+"emergency departments"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254571/",
+"impactScore": 48
+},
+{
+"pmid": "43254569",
+"title": "Paediatric major trauma: the cost of care and the reimbursement gap at a UK major trauma centre.",
+"authors": [
+"Khoo C",
+"John R",
+"Hasan M",
+"Soogun A",
+"Reichert I",
+"Ahluwalia R"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-29",
+"abstract": "",
+"doi": "10.1136/emermed-2025-215452",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254569/",
+"impactScore": 48
+},
+{
+"pmid": "43254568",
+"title": "Beyond automation bias: large language model-specific risks to clinical reasoning in emergency medicine.",
+"authors": [
+"Paslı S",
+"Ayar Ş"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Large language models (LLMs) are being considered for use in emergency departments, but no adequate conceptual frameworks exist to guide their safe implementation. Most warnings about artificial intelligence (AI)-induced deskilling and dehumanisation in medicine derive from classical machine-learning systems and are framed primarily as automation bias, with mitigation often defaulting to generic human-in-the-loop oversight. We argue that LLMs pose distinct risks because fluent narrative output can separate linguistic confidence from epistemic accuracy. We propose three candidate mechanisms, each an LLM-specific manifestation of an established automation-related risk: verification atrophy, pseudo-empathy displacement and prompt-anchored reasoning. We then stratify common emergency-medicine LLM use cases along two axes, deskilling risk and dehumanisation risk and link each tier to proportionate governance. Finally, we outline a prospectively evaluable safeguard, an independent-then-compare protocol, that modifies the cognitive sequence of LLM-assisted reasoning rather than relying only on individual vigilance or AI-literacy training.",
+"doi": "10.1136/emermed-2026-216351",
+"keywords": [
+"Artificial Intelligence",
+"Emergency Medicine",
+"Risk Management",
+"Safety",
+"clinical care"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254568/",
+"impactScore": 48
+},
+{
+"pmid": "43254567",
+"title": "Moral injury and corridor care: a single-site multidisciplinary survey to evaluate the prevalence of moral injury and its association with corridor care.",
+"authors": [
+"Brown A",
+"Boon T"
+],
+"journal": "Emergency medicine journal : EMJ",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-29",
+"abstract": "",
+"doi": "10.1136/emermed-2026-216331",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254567/",
+"impactScore": 48
+},
+{
+"pmid": "43254390",
+"title": "Comparison of combined hemodynamic-neurological and conventional shock indices for predicting adverse outcomes in trauma and non-trauma emergency department encounters.",
+"authors": [
+"Chien DS",
+"Yang YC",
+"Huang HK",
+"Hong JL",
+"Hou YT",
+"Lin PC",
+"Chen YH",
+"Yiang GT",
+"Wu MY"
+],
+"journal": "Shock (Augusta, Ga.)",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "The reverse shock index multiplied by the simplified motor score (rSI-sMS) integrates hemodynamic and neurological status using variables readily available during emergency department (ED) triage. We evaluated its prognostic performance in a large cohort of trauma and non-trauma ED encounters. This single-center retrospective cohort study included emergency department encounters at Taipei Tzu Chi Hospital from January 2020 through December 2025, inclusive. rSI-sMS was compared with the shock index (SI), modified shock index (mSI), age-adjusted shock index (aSI), and reverse shock index multiplied by the Glasgow Coma Scale (rSI-GCS) for predicting intensive care unit admission, hospitalization >30 days, 3-day mortality, 7-day mortality, and in-hospital mortality. Discrimination was assessed using area under the receiver operating characteristic curve (AUROC). Among 292,894 encounters, 79.5% were non-trauma-related. The AUROCs of rSI-sMS for the five outcomes were 0.616, 0.658, 0.836, 0.819, and 0.777, respectively. rSI-sMS significantly outperformed SI and mSI for all outcomes (all P<0.001) and performed broadly comparably to rSI-GCS. aSI showed the highest overall discrimination, with AUROCs of 0.700, 0.692, 0.848, 0.839, and 0.836, respectively. However, rSI-sMS achieved the highest discrimination for 3-day mortality in encounters involving patients aged <65 years and for 3- and 7-day mortality in trauma encounters. rSI-sMS outperformed SI and mSI and showed strong discrimination for early mortality across trauma and non-trauma ED encounters. Although aSI provided the best overall discrimination, rSI-sMS may serve as a rapid, practical adjunct for ED risk stratification using readily available hemodynamic and neurological information.",
+"doi": "10.1097/SHK.0000000000002981",
+"keywords": [
+"Emergency department",
+"mortality",
+"non-trauma encounters",
+"reverse shock index multiplied by the simplified motor score",
+"risk stratification",
+"shock index"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254390/",
+"impactScore": 48
+},
+{
+"pmid": "43254299",
+"title": "Removing Race from Spirometry Interpretation: Barriers and Facilitators for the Transition of GLI-Global.",
+"authors": [
+"Brems JH",
+"Balasubramanian A",
+"McCormack MC",
+"Ferryman K"
+],
+"journal": "Chest",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "A race-neutral approach to spirometry interpretation is now recommended by the American Thoracic Society, but it is unknown to what degree pulmonary function testing (PFT) labs have implemented these equations and what factors may influence their decision. What are barriers or facilitators to PFT labs transitioning to a race-neutral reference equation? We conducted semi-structured interviews among medical directors, lab managers, or lab technicians at PFT labs in the United States and Canada. Participants were recruited from attendees of a nationally available education course on PFTs. Coded excerpts were thematically analyzed using a reflexive approach to capture patterns related to barriers or facilitators to transitioning to a race-neutral equation for spirometry interpretation. Among 20 participants, 12 (60%) were PFT lab managers, 7 (35%) lab technicians, and 1 (5%) medical director. A total of 11 (55%) participants practiced at a community medical center. A race-neutral approach had been implemented at 8 (40%) participants' labs. We identified barriers and facilitators related both to the decision-making process and to the updating of the equation itself. Notable barriers included: a complex and involved decision-making process, the importance and difficulty of physician buy-in, and the necessity of software and hardware updates. Several participants noted pulmonologists as a key-stakeholder in the process who may be resistant to change. Potential facilitators for transitioning reference equations included: ATS recommendations, resources to communicate the impact of the change, and PFT lab accreditation. While ATS guidelines were highly important to participants, some respondents noted a desire for a method to be notified when guidelines are updated. Many PFT labs continue to use a race-specific approach to spirometry interpretation. The identified barriers and facilitators highlight a need for strategies to aid the transition GLI-Global and suggest an important role for professional societies in promoting its uptake.",
+"doi": "10.1016/j.chest.2026.12.028",
+"keywords": [
+"PFTs",
+"Pulmonary Function Testing",
+"Race",
+"Reference equations",
+"Spirometry"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254299/",
+"impactScore": 48
+},
+{
+"pmid": "43254298",
+"title": "Prognostic significance of BNP and troponin in non-hypotensive patients with acute pulmonary embolism: A secondary analysis of the PROTECT cohort.",
+"authors": [
+"Molina B",
+"Briceño W",
+"Lago L",
+"Ceballos D",
+"Velasco JM",
+"Yáñez MA",
+"Agudo S",
+"Borrallo M",
+"González P",
+"Bertoletti L",
+"Jiménez D"
+],
+"journal": "Chest",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Current risk stratification schemas for acute pulmonary embolism (PE) consider cardiac troponin and natriuretic peptides as interchangeable biomarkers, despite arising from distinct pathophysiological processes (myocardial injury vs wall stretch). In nonhypotensive patients with acute PE, are brain natriuretic peptide (BNP) and troponin I (cTnI) interchangeable, or complementary prognostic markers? We performed a secondary analysis of the PROTECT cohort, a prospective, multicenter study of 848 nonhypotensive patients with confirmed acute symptomatic PE, stratified by cTnI (>0.05 ng/mL) and BNP (>100 pg/mL) status. Non-interchangeability was defined a priori by imperfect concordance, independent association of each biomarker with outcome after adjustment, and improved discrimination/reclassification when combined. The primary outcome was a 30-day complicated course (death, hemodynamic collapse, and/or recurrent PE). Agreement between dichotomized cTnI and BNP status was only fair (kappa, 0.232; 95% confidence interval [CI], 0.179-0.285). On multivariable analysis, both positive cTnI (odds ratio [OR], 1.98; 95% CI, 1.08-3.56) and positive BNP (OR, 2.70; 95% CI, 1.47-4.94) independently predicted a complicated course, with no significant interaction (P =0.69). Patients positive for both biomarkers had the highest event rate (17.6%) vs. double-negative patients (4.1%). BNP alone (area under the ROC curve [AUROC], 0.684) outperformed cTnI alone (AUROC, 0.595; P =0.021), and combining both modestly improved discrimination (AUROC, 0.688) and reclassification (P =0.001). BNP and cTnI show only modest concordance and provide additive, non-redundant prognostic information in nonhypotensive PE. Clinicians should not consider these biomarkers as freely interchangeable. Measuring both may better identify patients at intermediate-high risk.",
+"doi": "10.1016/j.chest.2026.12.025",
+"keywords": [
+"Natriuretic peptides",
+"Prognosis",
+"Pulmonary embolism",
+"Risk stratification",
+"Troponin"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254298/",
+"impactScore": 48
 },
 {
 "pmid": "43250763",
@@ -379,7 +912,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250763/",
-"impactScore": 48
+"impactScore": 47
 },
 {
 "pmid": "43251625",
@@ -447,7 +980,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241788/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43241787",
@@ -477,7 +1010,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241787/",
-"impactScore": 45
+"impactScore": 44
 },
 {
 "pmid": "43241786",
@@ -507,7 +1040,28 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241786/",
-"impactScore": 45
+"impactScore": 44
+},
+{
+"pmid": "43254673",
+"title": "Reconsidering the rationale for mixing local anesthetics in emergency medicine.",
+"authors": [
+"Gawel RJ"
+],
+"journal": "The American journal of emergency medicine",
+"journalTier": 1,
+"journalSJR": null,
+"articleType": "letter",
+"pubDate": "2026-12-24",
+"abstract": "",
+"doi": "10.1016/j.ajem.2026.12.034",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Letter"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254673/",
+"impactScore": 43
 },
 {
 "pmid": "43240825",
@@ -540,7 +1094,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43240825/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43240739",
@@ -565,7 +1119,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43240739/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43239676",
@@ -599,7 +1153,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43239676/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43238916",
@@ -622,7 +1176,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238916/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43238914",
@@ -644,7 +1198,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238914/",
-"impactScore": 44
+"impactScore": 43
 },
 {
 "pmid": "43239679",
@@ -682,7 +1236,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43239679/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43238915",
@@ -716,7 +1270,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238915/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43238912",
@@ -745,7 +1299,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238912/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43238911",
@@ -777,7 +1331,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238911/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43238910",
@@ -814,7 +1368,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238910/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43238909",
@@ -852,7 +1406,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238909/",
-"impactScore": 43
+"impactScore": 42
 },
 {
 "pmid": "43238908",
@@ -883,7 +1437,7 @@
 "Sheikh SS",
 "Varney SM",
 "Goel AK",
-"Gautham M",
+"Gautam M",
 "Arnold J",
 "Aizenberg A",
 "Samuel SP",
@@ -911,221 +1465,6 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43238908/",
-"impactScore": 43
-},
-{
-"pmid": "43243486",
-"title": "Macrophage Nrf1-OASL1 Axis-Mediated Inflammation Exacerbates Steatotic Liver Ischemia/Reperfusion Injury.",
-"authors": [
-"Wu Q",
-"Cheng S",
-"Yao Y",
-"Sheng M",
-"Wang F"
-],
-"journal": "Shock (Augusta, Ga.)",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Steatotic livers are highly susceptible to ischemia/reperfusion (IR) injury; however, the molecular mechanisms governing macrophage-driven inflammation in this setting remain poorly defined. Nuclear respiratory factor 1 (Nrf1), an endoplasmic reticulum-anchored transcription factor, has been implicated in metabolic and inflammatory homeostasis, yet its role in hepatic macrophages during steatotic liver IR has not been investigated. Nrf1 expression was first characterized in Kupffer cells isolated from murine steatotic livers subjected to IR. Male myeloid-specific Nrf1 knockout mice ( Nrf1M-KO ) were generated via LysM-Cre; Nrf1FL/FL breeding and subjected to hepatic IR in a high-fat diet-induced steatosis model. Genome-wide transcriptomic profiling of macrophages was performed by RNA sequencing, followed by functional validation using CRISPR-mediated activation of oligoadenylate synthetase-like 1 (OASL1). Myeloid-specific deletion of Nrf1 markedly exacerbated hepatocellular damage, as evidenced by elevated serum alanine aminotransferase levels, aggravated histological necrosis, and augmented production of pro-inflammatory cytokines, including interleukin-1β and tumor necrosis factor-α. Mechanistically, Nrf1 deficiency enhanced NOD-like receptor protein 3 (NLRP3) inflammasome assembly (NLRP3-NEK7 complex) and promoted M1 macrophage polarization. OASL1 was identified as a key transcriptional target of Nrf1, and CRISPR-mediated restoration of Oasl1 suppressed NLRP3 activation and downstream chemokine signaling, particularly C-X-C motif chemokine ligand 10 (CXCL10). Macrophage Nrf1 protects against steatotic liver IR by transcriptionally activating OASL1 in male mice, which restrains NLRP3 inflammasome-driven inflammation and M1 polarization through CXCL10 suppression. The Nrf1-OASL1 axis therefore represents a promising therapeutic target for mitigating steatotic liver IR injury in clinical settings.",
-"doi": "10.1097/SHK.0000000000002979",
-"keywords": [
-"Ischemia/reperfusion injury",
-"Macrophage",
-"Nuclear respiratory factor 1",
-"Steatotic liver"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43243486/",
-"impactScore": 42
-},
-{
-"pmid": "43233410",
-"title": "Single-nucleus profiling reveals CCR2+ macrophage-MuSC dysregulation in PICS-associated muscle wasting.",
-"authors": [
-"Zhao M",
-"Wei S",
-"Jin W",
-"He Q",
-"Lu X",
-"Xu S",
-"Zhang L",
-"Zhang Q",
-"Leng Y",
-"Ge Q"
-],
-"journal": "Shock (Augusta, Ga.)",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Skeletal muscle wasting persists after sepsis despite declining systemic inflammation, but the underlying mechanisms remain unclear. We characterized the post-septic skeletal muscle microenvironment, focusing on CCR2-positive monocytes/macrophages and muscle stem cells (MuSCs). Mice were evaluated 9 days after cecal ligation and puncture (CLP). Muscle morphology, mass, grip strength, atrophy-related gene expression, and plasma cytokines were assessed. Single-nucleus RNA sequencing of tibialis anterior muscle was combined with flow cytometry, pseudotime analysis, and cell - cell communication inference. The CCR2 antagonist RS 504393 was administered on days 4 - 8 after CLP to assess the contribution of CCR2 signaling. Post-septic mice exhibited persistent myofiber atrophy, reduced muscle mass and grip strength, and increased Trim63 and Fbxo32 expression despite marked declines in plasma IL-6 and TNF-α. Single-nucleus profiling revealed extensive transcriptional remodeling, particularly in macrophages and MuSCs, with expansion of the Mac_CCR2 population and changes in MuSC transcriptional states. Flow cytometry confirmed reduced MuSC abundance and increased relative frequencies and cell numbers per milligram of muscle for both CCR2-positive monocytes/macrophages. Delayed CCR2 inhibition attenuated muscle atrophy and weakness, reduced atrophy-related gene expression, and decreased the proportions of muscle-associated CCR2-positive monocytes and macrophages. Predicted Mac_CCR2-MuSC communication was substantially reorganized. Post-septic muscle wasting was associated with persistent alterations in the local immune-regenerative niche despite declining systemic inflammation. The protective effects of delayed CCR2 inhibition support a contribution of CCR2 signaling to post-septic muscle wasting.",
-"doi": "10.1097/SHK.0000000000002976",
-"keywords": [
-"CCR2+ macrophages",
-"Sepsis",
-"chronic critical illness",
-"muscle stem cells",
-"skeletal muscle wasting"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43233410/",
-"impactScore": 42
-},
-{
-"pmid": "43229253",
-"title": "GDF15 stratifies mortality risk across the inflammatory spectrum: reply to Shen and Zhang.",
-"authors": [
-"Alipanah-Lechner N",
-"Calfee CS"
-],
-"journal": "Critical care (London, England)",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-22",
-"abstract": "",
-"doi": "10.1172/JCI196290",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43229253/",
-"impactScore": 42
-},
-{
-"pmid": "43229234",
-"title": "Correction to: Efficacy of higher-dose versus lower-dose corticosteroids in community-acquired pneumonia: a systematic review and network meta-analysis.",
-"authors": [
-"Ouyang Y",
-"Lai J",
-"Wang P",
-"Yuan X",
-"Wang H",
-"Xiang Z",
-"Xiao Y",
-"He J",
-"Wan J",
-"Fang F",
-"Zhang Y",
-"Jia L"
-],
-"journal": "Critical care (London, England)",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "",
-"doi": "10.1186/s13054-026-06185-5",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Published Erratum"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43229234/",
-"impactScore": 42
-},
-{
-"pmid": "43228556",
-"title": "Emergency department observation unit admission while awaiting inpatient beds and 30-day mortality: a propensity-matched cohort study.",
-"authors": [
-"Saget F",
-"Garzuel O",
-"Paulhet E",
-"Holstein J",
-"Soulat L",
-"Le Pabic E",
-"Douillet D",
-"Reuter PG"
-],
-"journal": "Emergency medicine journal : EMJ",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Emergency department (ED) overcrowding and limited inpatient bed capacity frequently lead to prolonged boarding of patients awaiting hospital admission. ED observation units (EDOUs) are designed for short-term monitoring of selected patients but are increasingly used to accommodate patients requiring inpatient hospitalisation when no beds are available. The impact of this practice on patient outcomes remains poorly documented. This study assessed the association between EDOU admission due to lack of inpatient bed availability and 30-day mortality. We conducted a retrospective observational study in the ED of the University Hospital of Rennes between 15 September and 15 November 2023. Adult patients requiring hospitalisation were included. Two groups were compared: patients admitted to the EDOU solely due to lack of available inpatient beds (EDOU group) and patients directly admitted to a conventional ward (control group). The primary outcome was 30-day all-cause mortality. Secondary outcomes included hospital length of stay and ED reconsultation within 30 days. Propensity score matching (1:2) was performed using age, sex and diagnosis-related group variables. Survival analysis was conducted using Kaplan-Meier curves and Cox models. Among 4786 ED visits, 2625 (54.8%) required hospitalisation or an observation period. After exclusions, 1727 patients were included (median age, 74 (58-85) years), including 325 (19%) in the EDOU group. After propensity score matching, 30-day mortality was 10.5% (95% CI 7.4% to 14.3%) in the EDOU group and 6.0% (95% CI 4.2% to 8.2%) in the matched control group. EDOU admission was associated with an increased risk of 30-day mortality (HR 1.80, 95% CI 1.13 to 2.88; p=0.014). Median hospital length of stay was longer in the EDOU group (10 vs 7 days). Admission to an EDOU due to lack of inpatient bed availability was associated with increased 30-day mortality and prolonged hospital stay compared with direct admission.",
-"doi": "10.1136/emermed-2026-216097",
-"keywords": [
-"Emergency Medicine",
-"Mortality",
-"efficiency",
-"emergency departments",
-"hospitalisations"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43228556/",
-"impactScore": 42
-},
-{
-"pmid": "43228260",
-"title": "Catheter-Directed Thrombolysis for Acute Intermediate-Risk Pulmonary Embolism: An Evidence-Stratified Meta-analysis.",
-"authors": [
-"Moreno-Mirón A",
-"Moreno-Mirón JM",
-"Rodríguez-Tapia BY",
-"Sreenivasan S",
-"Bravin S",
-"Vasquez-Lopez LT",
-"Sudhakaran A",
-"Menegat ALRS",
-"Menegat BLRS",
-"Cajigas HR"
-],
-"journal": "Chest",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "In intermediate-risk pulmonary embolism (PE), catheter-directed thrombolysis (CDT) may prevent early deterioration but increase bleeding. After HI-PEITHO and PRAGUE-26, uncertainty remains about generalizability, survival benefit and the contribution of catheter delivery. How does CDT plus anticoagulation compare with anticoagulation alone for deterioration, bleeding and mortality in intermediate-risk PE across evidence strata? This PROSPERO-registered systematic review and meta-analysis (CRD420261369615) included adults with acute intermediate-risk or submassive PE through September 2026, excluding hemodynamically unstable high-risk PE. Randomized evidence was primary and observational studies were analyzed separately. Post hoc intermediate-high-risk (IHR)-enriched analyses assessed clinical applicability. Exploratory trial sequential, sparse-event and Bayesian sensitivity analyses assessed robustness. Twenty-eight studies included 14,321 patients: 7 randomized trials (n=1,476) and 21 observational studies (n=12,845). Moderate-certainty randomized evidence indicates CDT probably reduces cardiorespiratory decompensation (odds ratio [OR] 0.30; 95% confidence interval [CI] 0.16-0.57). HI-PEITHO and PRAGUE-26 favored CDT. Excluding HI-PEITHO preserved effect direction but increased uncertainty (OR 0.33; 95% CI 0.05-2.05). Randomized estimates for in-hospital/7-day major bleeding (OR 1.08; 95% CI 0.44-2.65) and minor bleeding (OR 2.53; 95% CI 0.90-7.12) remained imprecise. Bayesian posterior probabilities of increased bleeding were 56.2% and 93.8%, respectively. Post hoc IHR-enriched analyses, including nonrandomized evidence, were associated with more in-hospital/7-day major bleeding (OR 1.91; 95% CI 1.14-3.21) and minor bleeding (OR 4.56; 95% CI 2.51-8.28). Randomized evidence for 90-day mortality was very uncertain (OR 0.59; 95% CI 0.06-5.34). CDT probably reduces cardiorespiratory decompensation, but randomized bleeding effects remain uncertain, and no survival benefit is established. Broader IHR-enriched evidence suggests increased bleeding. These findings do not support routine CDT across intermediate-risk PE. Future trials should determine whether benefit extends across intermediate-high-risk PE or is concentrated in higher-risk patients and whether catheter delivery adds benefit beyond reduced-dose fibrinolysis. PROSPERO; No.: CRD420261369615; URL: https://www.crd.york.ac.uk/prospero/.",
-"doi": "10.1016/j.chest.2026.12.016",
-"keywords": [
-"anticoagulation",
-"bleeding",
-"catheter-directed thrombolysis",
-"clinical deterioration",
-"intermediate-risk pulmonary embolism",
-"meta-analysis",
-"pulmonary embolism"
-],
-"meshTerms": [],
-"pubTypes": [
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43228260/",
-"impactScore": 42
-},
-{
-"pmid": "43226843",
-"title": "U-PHOENYCS-a universal classification tool for hospital-acquired pneumonia patients.",
-"authors": [
-"Martin FP",
-"Motos A",
-"Roquilly A"
-],
-"journal": "Intensive care medicine",
-"journalTier": 1,
-"journalSJR": null,
-"articleType": "letter",
-"pubDate": "2026-12-22",
-"abstract": "",
-"doi": "10.1183/13993003.01314-2015",
-"keywords": [],
-"meshTerms": [],
-"pubTypes": [
-"Letter"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43226843/",
 "impactScore": 42
 },
 {
@@ -1150,6 +1489,97 @@
 "impactScore": 36
 },
 {
+"pmid": "43257029",
+"title": "Historically Marginalized Burn Survivors: Characteristics Associated with Loss to Follow-Up in a Longitudinal Research Study and Functional Outcomes.",
+"authors": [
+"Yelvington ML",
+"McMullen K",
+"Johnson MB",
+"Mandell SP",
+"Orton CM",
+"Deng H",
+"Kowalske KJ",
+"Paz JB",
+"Schneider JC"
+],
+"journal": "Journal of burn care & research : official publication of the American Burn Association",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-30",
+"abstract": "Long-term research follow-up is important for understanding burn injury recovery but may be influenced by social and structural factors. This study examined loss to research follow-up (LTFU) and patient-reported outcomes among burn survivors from historically marginalized and non-marginalized populations. Adults enrolled in a national longitudinal burn database from 2015-2025 were included. Marginalized status was defined as ≥1 of the following: age ≥65 years, racial/ethnic minority status, noncommercial payer status, homelessness, recent psychiatric/psychological treatment, alcohol or drug use history, or pre-existing physical disability. Research follow-up was assessed at 6, 12, and 24 months. Outcomes included global physical health (GPH), global mental health (GMH), and Satisfaction With Life Scale (SWLS) scores. Group differences and factors associated with LTFU were examined using univariate analyses and logistic regression. Among 1,608 participants, 1,218 (75.8%) met criteria for marginalized status. LTFU was not independently associated with marginalized status and did not differ between groups at 6, 12, or 24 months. Non-marginalized participants had higher GPH at 6 months and GMH at 6 and 12 months. Higher 6-month GPH was associated with greater odds of 12-month LTFU. Higher SWLS and burn size were associated with lower odds of LTFU. Within the marginalized population, noncommercial payer status (OR=1.50), pre-existing physical disability (OR=1.89), and drug use history (OR=1.96) were associated with greater odds of 12-month LTFU. Marginalized status was not associated with LTFU despite disparities in early physical and mental health. Specific social, health-related, and recovery characteristics may better identify risk for research attrition than marginalized status alone.",
+"doi": "10.1093/jbcr/irag216",
+"keywords": [
+"Burn injury",
+"Health disparities",
+"Research retention"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43257029/",
+"impactScore": 35
+},
+{
+"pmid": "43257023",
+"title": "Biodegradable Temporizing Matrix: Infection Risk Factors and Management Strategies.",
+"authors": [
+"Medley E",
+"Isber J",
+"Hetherington G",
+"Hill DM",
+"Sanders M",
+"Webb T",
+"Hassouba M",
+"Kruchevsky D"
+],
+"journal": "Journal of burn care & research : official publication of the American Burn Association",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-30",
+"abstract": "Biodegradable Temporizing Matrix (BTM) is an increasingly utilized synthetic dermal substitute for complex wound reconstruction. Although BTM demonstrates lower infection rates than some biologic dermal substitutes, infection remains a clinically significant complication. This study evaluated factors associated with BTM infection and salvage strategies. A retrospective review was performed of adult patients undergoing BTM-assisted reconstruction at a single American Burn Association-verified burn center and Level I trauma center between September 2023 and April 2025. Demographic, clinical, wound, operative, microbiologic, and postoperative data were collected. Univariable and multivariable logistic regression analyses identified independent predictors of BTM infection. A total of 151 patient procedures with BTM placement, of which 51 (33.8%) developed BTM-associated infection. Wound etiology, larger wound size, and absence of negative pressure wound therapy (NPWT) were associated with infection on univariable analysis. Multivariable analysis identified lower extremity wound location and larger wound size as independent risk factors, whereas NPWT use was independently associated with reduced infection risk. Common pathogens included Pseudomonas aeruginosa and methicillin-resistant Staphylococcus aureus. All infected BTM constructs were successfully salvaged using a standardized protocol of early recognition, irrigation, Dakin's solution dressings, and selective partial delamination. Time to grafting and complete skin graft take did not differ significantly between infected and noninfected wounds, although the study was not powered to detect modest differences. BTM-associated infection can frequently be managed without complete matrix removal. Identification of high-risk patients and implementation of standardized salvage strategies may preserve BTM integration and support favorable reconstructive outcomes despite infection.",
+"doi": "10.1093/jbcr/irag217",
+"keywords": [
+"Biodegradable Temporizing Matrix",
+"Burn Wounds",
+"Dermal Substitute",
+"Infection",
+"Negative Pressure Wound Therapy"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43257023/",
+"impactScore": 35
+},
+{
+"pmid": "43197802",
+"title": "Three-Dimensional Spatiotemporal Modeling of Public Access Defibrillation Network Coverage: A Study of Hong Kong as a Prototype Dense Vertical City.",
+"authors": [
+"Lo YH",
+"Hung KKC",
+"Ong MEH",
+"Graham CA"
+],
+"journal": "Prehospital emergency care",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-30",
+"abstract": "Public access defibrillation (PAD) coverage is commonly evaluated using two-dimensional (2D) pedestrian network analyses that do not account for floor-level access, multi-level pedestrian infrastructure, or terrain-related travel costs. The impact of these factors on coverage estimates remains unclear. We developed a three-dimensional (3D) spatiotemporal framework for PAD coverage evaluation, applied it to Hong Kong as a case study of a dense, vertically developed urban environment, and compared its results with conventional 2D approaches. We used an observational cross-sectional geospatial accessibility study design and analyzed 3,357 registered automated external defibrillators (AEDs) across Hong Kong's 18 districts. Coverage was defined as the proportion of pedestrian street length within high-risk zones reachable within a specified time threshold and was evaluated across 56 time slots over one week. Four scenarios combined two retrieval thresholds (bystander round-trip and dispatcher-activated first-aider one-way) with two-time thresholds (180 s and 300 s). The model incorporated 3D pedestrian network topology, terrain-adjusted travel speeds, floor-level access costs, and AED operating hours. Coverage estimates were compared with the conventional 2D model. Under the 300-second round-trip retrieval scenario, mean coverage in high-risk zones was 48.1%, ranging from 27.6% in Yuen Long to 71.5% in Central and Western. Coverage declined from 55.7% during daytime hours to 40.5% overnight as AED availability decreased. The dispatcher-activated first-aider model achieved 59.0% coverage at 180 s, compared with 22.1% for bystander round-trip retrieval. Compared with the 3D model, the conventional 2D model classified 113.6 km of street segments as covered that were not covered in the 3D analysis, while failing to identify 58.9 km of covered segments. Incorporating vertical accessibility provides a more complete assessment of PAD coverage in complex urban environments. In Hong Kong, substantial spatial and temporal variation in coverage was observed, particularly in residential districts and outside daytime hours. Dispatcher-activated responder models substantially increased estimated coverage, highlighting the potential contribution of responder activation systems alongside AED deployment. The proposed framework is readily transferable to other cities with high-rise development, multi-level pedestrian infrastructure, or complex terrain.",
+"doi": "10.1080/10903127.2026.2779733",
+"keywords": [],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43197802/",
+"impactScore": 35
+},
+{
 "pmid": "43252524",
 "title": "Wilderness Essays Section Introduction.",
 "authors": [
@@ -1168,7 +1598,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43252524/",
-"impactScore": 36
+"impactScore": 35
 },
 {
 "pmid": "43252485",
@@ -1198,7 +1628,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43252485/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43244887",
@@ -1219,7 +1649,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43244887/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43244882",
@@ -1240,7 +1670,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43244882/",
-"impactScore": 35
+"impactScore": 34
 },
 {
 "pmid": "43244205",
@@ -1274,7 +1704,76 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43244205/",
-"impactScore": 34
+"impactScore": 33
+},
+{
+"pmid": "43253981",
+"title": "Mechanical complications after plate fixation of midshaft clavicle fractures: Age-related risk despite comparable fixation construct parameters.",
+"authors": [
+"Pieringer A",
+"Turnwald J",
+"Teuben M",
+"Todiras I",
+"Welter J",
+"Hess F"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-26",
+"abstract": "Plate fixation of midshaft clavicle fractures is used across a broad age range, and mechanical failure of the construct remains an important complication. The relative contributions of patient age, fracture morphology, and fixation construct characteristics are not well established. The primary aim of this study was to assess the association between age and mechanical complications. This retrospective two-centre cohort study included 219 patients who underwent plate fixation for midshaft clavicle fractures between 2012 and 2022, with a minimum follow-up of 11 months. Demographic, clinical, fracture-related, and operative characteristics were assessed, including screw configuration, plate size, and adjunct fixation. The primary outcome was a mechanical complication, defined as screw pullout or loosening compromising construct stability, plate breakage or bending, or secondary displacement. Secondary outcomes included overall postoperative complications, implant removal, and refracture after implant removal. Firth penalised logistic regression assessed age as a continuous variable, with additional adjustment for sex and treating centre in a supporting model. The cohort included 126 patients aged 18-44 years, 64 aged 45-59 years, and 29 aged 60 years or older. Mechanical complications occurred in 1 (0.8%), 2 (3.1%), and 4 patients (13.8%), respectively (p = 0.004). Increasing age was associated with mechanical complications (unadjusted odds ratio per decade 2.38, 95% CI 1.35-4.20; p = 0.003). Adjustment for sex and treating centre yielded similar results (adjusted odds ratio 2.56, 95% CI 1.37-4.78; p = 0.003). Fracture morphology, screw configuration, and plate characteristics were similar across age groups, apart from lag screw and cerclage use (p = 0.030 and p = 0.038). Postoperative complications occurred in 17 patients (7.8%). Implant removal was less frequent in the older group (37.9% versus 82.5% and 75.0%; p < 0.001). Among 163 patients undergoing implant removal, 6 (3.7%) sustained a refracture, more frequently in women than men (19.0% versus 1.4%; p = 0.003). Mechanical complications increased with patient age despite similar screw and plate parameters. Attention to bone quality and construct stability appears warranted in older patients. Refracture after implant removal was uncommon but more frequent in women.",
+"doi": "10.1016/j.injury.2026.114048",
+"keywords": [
+"Age-related risk",
+"Bone quality",
+"Fixation construct",
+"Implant removal",
+"Mechanical complications",
+"Midshaft clavicle fracture",
+"Osteoporosis",
+"Plate fixation",
+"Screw pullout"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253981/",
+"impactScore": 31
+},
+{
+"pmid": "43253979",
+"title": "Does Zone III REBOA truly spare the kidney? A high-volume single-center cohort study.",
+"authors": [
+"Jo H",
+"Cho JR",
+"Kim DH",
+"Lee SW",
+"Ma DS",
+"Yun JH",
+"Chang SW"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-26",
+"abstract": "Resuscitative endovascular balloon occlusion of the aorta (REBOA) may control non-compressible torso hemorrhage in profound hemorrhagic shock, but organ failure remains a concern, particularly with Zone I occlusion. We investigated factors associated with acute kidney injury (AKI) after REBOA and whether Zone III occlusion spares renal function as presumed. Patients undergoing REBOA at a single trauma center between August 2016 and November 2025 were retrospectively reviewed. AKI was staged using the 2012 Kidney Disease: Improving Global Outcomes criteria, with arrival creatinine as baseline, or the last value when an elevated arrival creatinine had normalized, and peak creatinine within 7 days. The primary outcome was AKI; secondary outcomes were AKI severity, renal replacement therapy, renal recovery, and time to AKI. Logistic regression and time-to-event analyses were performed. Of 225 patients, 174 were eligible and 137 with follow-up creatinine were analyzed; 76 (55%) developed AKI (stage 1, 32; stage 2, 9; stage 3, 35). Patients treated with Zone III rather than Zone I REBOA more often had a pelvic fracture (86% vs. 23%) and underwent transarterial embolization (TAE; 86% vs. 40%); AKI was more frequent (74% vs. 49%, p = 0.016). Zone III REBOA remained associated with AKI after adjustment for demographics (adjusted odds ratio [aOR], 3.46; 95% confidence interval [CI], 1.43-8.38) or for injury severity and physiology (aOR, 2.91; 95% CI, 1.13-7.52). The association was not significant after adjustment for TAE and injury pattern (aOR, 2.22; 95% CI, 0.66-7.48) or without the renal replacement therapy criterion (aOR, 2.25; 95% CI, 0.99-5.12). With death as a competing event (n = 174), the subdistribution hazard ratio was 2.79 (95% CI, 1.73-4.50) and the cause-specific hazard ratio 1.73 (95% CI, 1.07-2.78). Red cell transfusion within 24 h was not associated with AKI. Renal function recovered in 95% of AKI survivors. AKI occurred in more than half of patients undergoing REBOA and, unexpectedly, was more frequent after Zone III occlusion. This association was attenuated and no longer statistically significant after adjustment for pelvic injury and concomitant TAE; the findings are hypothesis-generating. Prospective studies recording contrast exposure and balloon position are needed.",
+"doi": "10.1016/j.injury.2026.114035",
+"keywords": [
+"Acute kidney injury",
+"Hemorrhagic shock",
+"REBOA",
+"Renal dysfunction",
+"Trauma"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253979/",
+"impactScore": 31
 },
 {
 "pmid": "43250545",
@@ -1308,7 +1807,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250545/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43250542",
@@ -1342,7 +1841,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250542/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43250541",
@@ -1367,7 +1866,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250541/",
-"impactScore": 32
+"impactScore": 31
 },
 {
 "pmid": "43242520",
@@ -1400,7 +1899,123 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43242520/",
-"impactScore": 32
+"impactScore": 31
+},
+{
+"pmid": "43253984",
+"title": "Assessment of pelvic incidence in patients with fragility fractures of the pelvis: a multicenter retrospective case-control study.",
+"authors": [
+"Lodde MF",
+"Seiß D",
+"Rosok D",
+"Ottow C",
+"Zwingenberger S",
+"Rappert D",
+"Pepke W",
+"Lodde G",
+"Stang A",
+"Riesenbeck O",
+"Horst K"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-25",
+"abstract": "Fragility fractures of the pelvis (FFP) represent an increasingly relevant injury in ageing populations and are associated with substantial morbidity, loss of mobility and independence. Impaired bone quality and altered spinopelvic parameter may influence fracture susceptibility. Elevated pelvic incidence (PI) has been associated with increased lumbosacral stress and may contribute to altered load transmission across the posterior pelvic ring. Previous clinical data suggest elevated PI values in patients with FFP, but evidence remains limited. To evaluate PI in patients with FFP, including a subanalysis comparing patients with more severe FFP types. This multicenter retrospective case-control study compared median PI values of patients with FFP to those of age- and sex-matched controls without any fractures or lesions of the pelvic ring. Patients with FFP according to Rommens classification between January 2023 and September 2025 were included. Patients with a history of pelvic ring fracture or possible pathologic fractures were excluded. Controls were sex- and age-matched patients with the availability of CTs who underwent staging procedure. Controls with a history of pelvic ring fracture or possible pathologic fractures were excluded. PI was compared between patients with and without a FFP. A subgroup analysis of the pelvic incidence between patients with Rommens FFP IIc, III or IV and controls was conducted. A total of 176 patients were included. Median age of the cases was 82.0 years (IQR 77.0-85.0 years, 85.7% female). Controls had a median age of 78.0 years (IQR 74.0-86.0 years, 83.5% female). Median PI in cases (n = 91, 85.7% female) was 56.0° (IQR 49.0°-65.5°) versus 53.0° (IQR 45.0°-60.0°) in controls (n = 85, 83.5% female). Adjusted rank-based regression showed an estimated difference of 4.0° (Hodges-Lehmann estimator (HL) 4.0°, 95% CI 0.8-7.8). Median PI with more severe FFP types was 59.0° (IQR 51.7°-66.1°). Adjusted rank-based regression showed an estimated difference of 6.5° (HL 6.5°, 95% CI 2.2-10.1). FFP were associated with higher median pelvic incidence values compared to controls. PI was even higher in more severe FFP. The diagnostic and therapeutic value of the PI needs to be evaluated in further studies.",
+"doi": "10.1016/j.injury.2026.114056",
+"keywords": [
+"Fracture progression",
+"Fragility fractures of the pelvis",
+"Osteoporosis",
+"Pelvic incidence",
+"Pelvic ring",
+"Spinopelvic morphology"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253984/",
+"impactScore": 30
+},
+{
+"pmid": "43253982",
+"title": "Spinopelvic dissociation: A comprehensive registry-based evaluation of clinical burden, management, and long-term patient-reported outcomes.",
+"authors": [
+"Wertheimer A",
+"Dipnall JF",
+"Mannambeth RV",
+"Guest C",
+"Lau S",
+"De Villiers D",
+"Cameron P",
+"Kong E",
+"Turner P",
+"Cunningham J",
+"Liew S"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-25",
+"abstract": "Spinopelvic dissociation (SPD) represents one of the most severe sacral fracture patterns, typically resulting from high-energy trauma. There is limited data on long-term functional outcomes. A retrospective cohort study was conducted using the Victorian State Trauma Registry (VSTR), including all patients with SPD treated at two major trauma centres between 2013 and 2018. Variables included demographics, mechanism of injury, injury severity, associated injuries, fixation strategy, length of stay, mortality, and patient-reported outcomes 9Pain, EQ-5D, return to work) at 6, 12 and 24 months. A total of 155 patients were identified (68.4% male). Injuries predominantly resulted from high-energy mechanisms. In-hospital mortality was 9.7%. Associated injuries were common, including intra-abdominal injury (52.3%), serious head injury (31.0%), thoracic injury (40.6%), and concomitant spinal and extremity fractures. Operative management most frequently involved lumbopelvic or combined fixation constructs. At 24 months, 56% reported mobility problems, 65% limitations in usual activities, 64% pain or discomfort, 46% anxiety or depression, and 56% had returned to work. Most patients had rapid improvement over the initial 12 months post injury but improvement plateaued thereafter. SPD is associated with substantial mortality and long-term disability despite modern fixation techniques. There was persistent pain, reduced quality of life, and limited return to work, consistent with international series. Associated injuries add to the complexity of rehabilitation and highlights the importance of long-term multidisciplinary rehabilitation and follow up pathways. III.",
+"doi": "10.1016/j.injury.2026.114055",
+"keywords": [
+"Complications",
+"Functional outcomes",
+"Lumbar",
+"Neurological",
+"Pelvis",
+"Sacrum",
+"Spinopelvic dissociation",
+"Surgical management",
+"Trauma"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253982/",
+"impactScore": 30
+},
+{
+"pmid": "43253980",
+"title": "What happens to the survivors? Quality of life, functional outcomes, and return to work after pelvic and acetabular fractures in patients with polytrauma in India.",
+"authors": [
+"Ramesh P",
+"Imran A",
+"Kumar PP",
+"Srinivasan P",
+"Devendra A",
+"Armstrong BRW",
+"Dheenadhayalan J",
+"Rajasekaran S"
+],
+"journal": "Injury",
+"journalTier": 2,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-25",
+"abstract": "The purpose of this study was to assess health-related quality of life (HRQoL), functional outcomes, return to work, complications and mortality at least 2 years after pelvic ring and/or acetabular fractures in patients with polytrauma in India. This retrospective cohort study at a Level I trauma center included adults injured between January 2021 and December 2024 with a pelvic ring and/or acetabular fracture and an Injury Severity Score (ISS) of ≥ 16. Survivors, or a relative if the patient could not respond, were interviewed by telephone ≥ 24 months after injury. HRQoL was measured with the EQ-5D-5L (Indian value set) and compared with age- and sex-matched Indian norms. Global function was assessed with the Glasgow Outcome Scale-Extended (GOS-E), and return to work among pre-injury earners. Of 108 patients (median ISS, 27; 104 met the Berlin definition of polytrauma), 15 (13.9%) died, 13 within 30 days, and 14 could not be traced (worst-case mortality, 26.9%). Of the remaining 79, 77 were interviewed at a median of 48.2 months (43% through a relative). The mean EQ-5D-5L index was 0.783 (95% confidence interval [CI], 0.716-0.845), against a matched norm of 0.826 (mean difference, -0.043; 95% CI, -0.118-0.024). Problems with mobility (66.2%) and usual activities (62.3%) were reported 1.75 and 1.83 times as often as expected, pain as often as expected, and anxiety or depression about one-third as often. Sixty-five (84.4%) were living independently (GOS-E ≥ 5). Of 70 pre-injury earners, 49 (70.0%) had returned to work, 21 (30.0%) to unmodified work. Fracture-related infection occurred in 7 of 42 operatively treated patients (16.7%). Survivors reported overall HRQoL close to Indian norms, but problems with mobility and usual activities persisted, and most who returned to work had changed their duties or occupation. One in 7 patients died, most within 30 days. These findings can inform counselling and rehabilitation planning. Prognostic Level III LEVEL OF EVIDENCE: III. Level I Tertiary trauma centre.",
+"doi": "10.1016/j.injury.2026.114054",
+"keywords": [
+"Acetabular fractures",
+"Functional outcomes",
+"Health-related quality of life",
+"Mortality",
+"Multiple trauma",
+"Pelvic fractures",
+"Polytrauma",
+"Return to work"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253980/",
+"impactScore": 30
 },
 {
 "pmid": "43251408",
@@ -1431,7 +2046,7 @@
 "Letter"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43251408/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43251407",
@@ -1454,7 +2069,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43251407/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43250546",
@@ -1483,7 +2098,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250546/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43250544",
@@ -1513,7 +2128,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250544/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43250543",
@@ -1545,7 +2160,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43250543/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43243038",
@@ -1577,7 +2192,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43243038/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43241598",
@@ -1607,7 +2222,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241598/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43241595",
@@ -1646,7 +2261,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241595/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43241292",
@@ -1676,7 +2291,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241292/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43237157",
@@ -1698,7 +2313,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43237157/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43237153",
@@ -1719,7 +2334,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43237153/",
-"impactScore": 31
+"impactScore": 30
 },
 {
 "pmid": "43241637",
@@ -1750,7 +2365,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241637/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43240449",
@@ -1788,7 +2403,7 @@
 "Published Erratum"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43240449/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43230662",
@@ -1809,7 +2424,7 @@
 "Editorial"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43230662/",
-"impactScore": 30
+"impactScore": 29
 },
 {
 "pmid": "43243040",
@@ -1843,7 +2458,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43243040/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43239673",
@@ -1877,7 +2492,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43239673/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43239648",
@@ -1912,7 +2527,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43239648/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43239643",
@@ -1945,7 +2560,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43239643/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43233393",
@@ -1987,7 +2602,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43233393/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43233390",
@@ -2017,7 +2632,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43233390/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43231407",
@@ -2040,7 +2655,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43231407/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43191868",
@@ -2068,7 +2683,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191868/",
-"impactScore": 29
+"impactScore": 28
 },
 {
 "pmid": "43191863",
@@ -2097,219 +2712,482 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191863/",
-"impactScore": 29
+"impactScore": 28
 },
 {
-"pmid": "43243039",
-"title": "Three-dimensional CT-based quantification of remaining normal bone tissue is associated with fracture healing time after pathologic fracture of unicameral bone cysts.",
+"pmid": "43256914",
+"title": "Anaesthesia Management for Parturients with Suspected Intracranial Pathology: The Challenge of Fragmented Care.",
 "authors": [
-"Luo T",
-"Zhao J",
-"Mo Z"
+"Susilo AP",
+"Pryambodho P",
+"Roza RL"
 ],
-"journal": "Injury",
-"journalTier": 2,
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Pathological fracture is a common complication of unicameral bone cysts (UBCs). However, fracture healing time varies considerably among patients, and the underlying determinants remain incompletely understood. Previous studies have primarily evaluated treatment efficacy and fracture risk. This study aimed to investigate the association between the proportion of preserved normal bone tissue within the affected bone segment and fracture healing time, and to compare the incremental explanatory value of the local bone reserve index (LBRI) with that of the conventional bone cyst index (BCI). This retrospective cohort study included patients with unicameral bone cyst (UBC)-related pathological fractures of the humerus or femur who underwent internal fixation between 2017 and 2025. Univariable analyses evaluated demographic, treatment-related, and imaging variables against fracture healing time. LBRI was defined as the proportion of residual normal bone tissue within the affected bone segment and calculated from computed tomography (CT) images using the Cavalieri principle. Multivariable linear regression models sequentially assessed the incremental explanatory value of LBRI and the conventional BCI. Subgroup analyses, sensitivity analyses, and bootstrap internal validation (5000 resamples) were also performed. A total of 59 patients were included, comprising 35 humeral fractures and 24 femoral fractures. Both univariate and multivariable analyses demonstrated a significant negative association between LBRI and fracture healing time (B = -25.046, p < 0.001), indicating that a greater proportion of preserved normal bone tissue was associated with shorter fracture healing time. Compared with the covariate-only model, adding LBRI substantially increased explanatory power (R² = 0.747, ΔR² = 0.500). In contrast, adding BCI provided no incremental explanatory value (ΔR² = 0.000). Among patients with UBC-related pathological fractures treated with internal fixation, the extent of preserved normal bone tissue within the affected bone segment was independently associated with fracture healing time. Quantifying preserved normal bone tissue provided incremental explanatory information regarding interindividual variation in healing time, whereas the conventional BCI did not demonstrate comparable value. These findings suggest that the extent of preserved normal bone tissue may capture complementary information beyond that reflected by conventional measures of cyst size. Level III, prognostic study.",
-"doi": "10.1016/j.injury.2026.114030",
+"pubDate": "2026-12-29",
+"abstract": "This report aims to demonstrate the usefulness of the modified Leffert and Schwamm decision tree in guiding anaesthesia choices for parturients with suspected intracranial pathology in low-resource settings. This serial case report describes three parturients with a history of seizures managed in a low-resource setting in Indonesia. The objective was to discuss anaesthesia management decisions, based on the modified decision tree of Leffert and Schwamm, and to recommend strengthening clinical assessment and consultation with experts and to ensure the continuity of care (CoC) to optimise patient safety. Spinal anaesthesia was performed in all three patients, guided by clinical judgment and neurological consultation, using a modified version of Leffert and Schwamm's decision tree adapted for low-resource settings lacking brain imaging facilities. The modified decision tree developed by Leffert and Schwamm can guide anaesthesia choices in parturients with suspected intracranial pathologies in low-resource settings. Strengthening the CoC may help improve maternal and neonatal safety.",
+"doi": "10.4274/TJAR.2026.252178",
 "keywords": [
-"Bone cyst",
-"Bone cyst index",
-"Cyst volume",
-"Fracture healing",
-"Pathologic fracture"
+"Spinal anaesthesia",
+"continuity of care",
+"intracranial pathology",
+"pregnancy",
+"seizure"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43243039/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256914/",
+"impactScore": 24
 },
 {
-"pmid": "43233624",
-"title": "Injury severity and hospitalization in older trauma patients presenting to a french emergency department: A retrospective study of triage patterns.",
+"pmid": "43256803",
+"title": "Spinal Anaesthesia-induced Hypotension During Caesarean Delivery: A State-of-the-art Review.",
 "authors": [
-"Fainelli M",
-"Bard AS",
-"Benhamed A",
-"Yordanov Y"
+"Hafiani H",
+"Jouhari SDE",
+"Zaabouli I",
+"Kassimi H",
+"Elalaa KA"
 ],
-"journal": "Injury",
-"journalTier": 2,
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Older trauma patients are at increased risk of undertriage, particularly in non-trauma center settings. Although multiple trauma and geriatric scores have been developed, their ability to reflect real-world triage decisions such as hospitalization remains uncertain. We aimed to describe injury severity, identify associated factors, and assess the discriminative performance of trauma and geriatric scores for predicting hospitalization in this population. We conducted a retrospective cohort study including patients aged ≥ 75 years presenting with trauma to a French urban non-major trauma center, emergency department. Injury severity was assessed using the Injury Severity Score (ISS). Factors associated with injury severity and hospitalization were evaluated using multivariable linear and penalized logistic regression models. The discriminative performance of commonly used trauma and geriatric scores for predicting hospitalization was assessed using receiver operating characteristic (ROC) curve analysis. Among 828 patients, 14 (1.7%) had severe trauma (ISS >15) and therefore met the study definition of undertriage, while 41.5% were hospitalized. Higher ISS values were independently associated with lower Glasgow Coma Scale scores and older age. Hospitalization was independently associated with older age, impaired consciousness, and hypoxemia. ISS demonstrated the highest discrimination for hospitalization (AUC 0.72), while geriatric-oriented scores such as STTGMA showed moderate discrimination (AUC 0.62). Physiological scores alone performed poorly. In older trauma patients, Hospitalization decisions appeared to reflect acute physiological impairment and broader patient vulnerability beyond anatomical injury severity alone. While ISS remains useful for describing injury severity, it appears insufficient to guide triage decisions in isolation. Multidimensional approaches integrating neurological, physiological, and geriatric factors may better reflect real-world triage practices.",
-"doi": "10.1016/j.injury.2026.114025",
+"pubDate": "2026-12-29",
+"abstract": "Spinal anaesthesia is the preferred anaesthetic technique for caesarean delivery because it provides rapid, reliable surgical anaesthesia while avoiding airway manipulation and minimizing fetal exposure to general anesthetic agents. Its main limitation is spinal anaesthesia-induced hypotension, a frequent and clinically relevant complication associated with maternal nausea, vomiting, dizziness, bradycardia and, when prolonged or severe, impaired uteroplacental perfusion. This state-of-the-art review synthesizes contemporary evidence on definition, pathophysiology, prevention, treatment and implementation of spinal anaesthesia-induced hypotension during caesarean delivery. The central message is that care has moved from isolated fluid loading and reactive rescue boluses toward proactive, centred and physiology-guided management. Phenylephrine remains the most established first-line vasopressor when maternal heart rate is preserved, whereas norepinephrine is increasingly supported as an alternative that may better preserve heart rate and cardiac output. Contemporary haemodynamic management should consider not only the lowest blood pressure value but also the duration of hypotension, maternal heart rate, cardiac output when available, and fetal acid-base outcomes. Fluid co-loading, left uterine displacement and mechanical venous return measures are useful adjuncts but should not replace vasopressor prophylaxis. Important uncertainties remain in pre-eclampsia, obesity, multiple gestation, urgent caesarean delivery, fetal compromise and maternal cardiovascular disease because most randomized trials have enrolled healthy women undergoing elective procedures. Future work should prioritize standardized definitions, duration-based hypotension metrics, high-risk parturients and implementation strategies adaptable to resource-variable settings.",
+"doi": "10.4274/TJAR.2026.262666",
 "keywords": [
-"Elderly",
-"Emergency medicine",
-"Geriatric trauma",
-"Geriatrics",
-"Silver trauma",
-"Traumatic injuries"
+"Caesarean delivery",
+"cardiac output",
+"hypotension",
+"norepinephrine",
+"obstetric anaesthesia",
+"phenylephrine",
+"pre-eclampsia",
+"spinal anaesthesia"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43233624/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256803/",
+"impactScore": 24
 },
 {
-"pmid": "43233622",
-"title": "180° Anterior-to-posterior access to the lateral tibial plateau: A novel approach using a distally based inverted U-shaped iliotibial band flap - A cadaveric technical note.",
+"pmid": "43256802",
+"title": "Sustainability in the Field of Anaesthesia and Intensive Care in Türkiye: National Recommendations and a Strategic Approach.",
 "authors": [
-"Rathi MRA",
-"Joukal PM",
-"Hamouda MB",
-"Dzetkulicova V",
-"Paudel MS"
+"Sağır Ö",
+"Ayoğlu H",
+"Tuna AT",
+"Urfalıoğlu A",
+"Yılmazlar A",
+"Ergil J"
 ],
-"journal": "Injury",
-"journalTier": 2,
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Lateral tibial plateau fractures are complex intra-articular injuries where achieving anatomical reduction is often limited by inadequate visualization of the articular surface and restricted access to the posterolateral quadrant. Suboptimal reduction has been associated with poorer functional outcomes and post-traumatic osteoarthritis. To describe a novel supine position, lateral based approach that provides complete anterior-to-posterior (180°) visualization of the lateral tibial plateau and safe access to the posterolateral corner without the need for osteotomy or neurovascular dissection. The technique utilizes a lateral skin incision with creation of a distally based inverted-U iliotibial band (ITB) and capsular flap between the lateral patellar border and lateral femoral epicondyle. This allows mobilization of the lateral meniscus into the intercondylar notch and provides full exposure of the lateral tibial articular surface. Gravity-assisted distraction supplemented, when necessary, by external fixation, enhances visualization. The approach further enables direct access to the posterolateral tibial rim for buttress plating. The described approach achieves uninterrupted 180° visualization of the lateral tibial plateau from anterior to posterior, facilitating direct fracture reduction under vision. The technique also provides controlled access to the posterolateral quadrant without exposing major neurovascular structures and avoids the need for fibular or lateral epicondyle osteotomy. This lateral based approach provides extensive visualization and safe access to the lateral tibial plateau and posterolateral corner while preserving soft-tissue integrity. It enables anatomical reduction and stable fixation in complex fracture patterns under direct vision and reduce the need for extensile osteotomies or posterior approaches.",
-"doi": "10.1016/j.injury.2026.114016",
+"pubDate": "2026-12-29",
+"abstract": "Climate change is considered one of the most significant public health threats of the 21st century, making it imperative to reduce the environmental impact of healthcare services. Operating rooms and intensive care units (ICUs) within the healthcare sector, which is responsible for approximately 4-5% of global greenhouse gas emissions, generate a significant carbon footprint due to high energy consumption, intensive use of medications and consumables, waste generation, and emissions of inhalation anaesthetic gases. The increasing frequency and severity of disasters caused by climate change place a growing burden on healthcare systems, leading to increased patient admissions, difficulties in resource utilization, and complexity in service delivery. In this context, the need to standardize and adapt recommendations for sustainable anaesthesia and intensive care practices at the national level has become increasingly evident. The Turkish Society of Anaesthesiology and Reanimation Green Operating Room and Sustainability Working Group has prepared this report to contribute to the systematic consideration of evidence-based approaches that prioritize patient safety, reduce environmental impact, and optimize resource utilization at the national level. Reducing the environmental impact of operating rooms and ICUs is not only a corporate responsibility but also an ethical obligation towards future generations; practices developed in this area will be an important step in the transition to sustainable healthcare.",
+"doi": "10.4274/TJAR.2026.262604",
 "keywords": [
-"Iliotibial band",
-"Posterolateral corner",
-"Supine positioning",
-"Tibial plateau fracture"
+"Environment and public health",
+"carbon footprint",
+"intensive care units",
+"operating rooms",
+"sustainable development"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43233622/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256802/",
+"impactScore": 24
 },
 {
-"pmid": "43226829",
-"title": "[Proportionate billing rules for complex intensive care treatment : Arbitration decision S20260001 on OPS 8-98f and proposals for further development].",
+"pmid": "43256801",
+"title": "Anaesthesiologists' Knowledge, Attitudes, and Ethical Perceptions of Artificial Intelligence: A Cross-sectional Survey in Türkiye.",
 "authors": [
-"Buerke M",
-"John S",
-"Wolfrum S",
-"Busch HJ"
+"Taflan MG",
+"Özel ES",
+"Kuşderci HS",
+"Akdeniz S"
 ],
-"journal": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
-"journalTier": 2,
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Daily rounds by a specialist in intensive care medicine are a minimum requirement of the German procedure code OPS 8-98f. Under arbitration decision S20260001, a single missing record of a round within the first 13 calendar days excludes the code for the entire ICU stay. For ICU stays of up to 13 calendar days, no missing documentation is tolerated. The evidence supports intensivist-led care but neither the 13-day threshold nor this reimbursement consequence. The authors propose day-based consequences, uniform documentation criteria and an evaluation. Daily specialist rounds remain mandatory.",
-"doi": "10.1001/jama.2016.3463",
+"pubDate": "2026-12-29",
+"abstract": "Artificial intelligence (AI) is increasingly used in medicine, yet safe clinical integration requires adequate knowledge, appropriate trust, and physician oversight. This exploratory cross-sectional survey evaluated AI-related knowledge, use, attitudes, and ethical perceptions among anaesthesiologists in Türkiye. A web-based questionnaire was distributed through professional networks between July and August 2025. AI knowledge and overall use frequency were assessed descriptively at the participant level. Focused exploratory analyses examined associations of self-rated knowledge, overall AI-use frequency, and formal AI training with three selected ethical perceptions, using the Holm adjustment for multiple comparisons. Among 423 respondents, 47.8% reported no or low AI knowledge, 65.5% used AI at least several times weekly, and 6.6% had received formal training. Low knowledge and frequent use coexisted in 31.7% of participants; however, knowledge was not associated with overall use frequency (ρ=-0.019, P=0.691). Only 22.9% considered the current use of AI in anaesthesia to be safe, whereas 98.1% preferred to rely on their own judgement or on a joint evaluation when AI conflicted with clinical judgement. Knowledge and overall frequency of use were not significantly associated with the selected ethical perceptions after Holm adjustment. Formally trained respondents expressed stronger agreement that biased training data may lead to unethical discrimination (rank-biserial correlation=0.461; Holm-adjusted P<0.001). Respondents reported frequent AI use despite limited formal training, while strongly favouring physician oversight. The association between formal training and stronger agreement regarding the potential for discrimination arising from biased training data is hypothesis-generating. These findings support structured AI education and human-centred clinical AI integration.",
+"doi": "10.4274/TJAR.2026.262702",
 "keywords": [
-"Clinical coding",
-"Critical care",
-"Documentation",
-"Quality indicators, health care",
-"Reimbursement mechanisms"
-],
-"meshTerms": [],
-"pubTypes": [
-"English Abstract",
-"Journal Article"
-],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43226829/",
-"impactScore": 28
-},
-{
-"pmid": "43226612",
-"title": "Pattern and Disparities in the Triage of Pediatric Burns.",
-"authors": [
-"Justin C",
-"Shah JK",
-"Stanton E",
-"Sheckter CC"
-],
-"journal": "Journal of burn care & research : official publication of the American Burn Association",
-"journalTier": 2,
-"journalSJR": null,
-"articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "The American Burn Association (ABA) verifies pediatric burn centers to ensure high-quality care for children with burn injuries. However, population-level data on referral patterns to these centers remain limited. This study examines whether race, travel distance, social deprivation index (SDI), and insurance status influence triage to verified burn centers and identifies children at risk for under-referral. Using California's Health Care Access and Information (HCAI) database (2010-2019), we analyzed all pediatric emergency department (ED) and inpatient burn admissions. Facilities were categorized as verified pediatric burn centers, non-verified burn centers, or non-burn centers. The primary outcome was admission to a verified pediatric burn center, modeled using multivariable logistic regression adjusting for age, total body surface area (TBSA), non-accidental trauma, and inhalation injury. Among 108 582 pediatric emergency burn encounters, 10 101 (9.3%) resulted in admission or transfer. Of admissions after the ED visit, 45.5% were to verified pediatric burn centers, 32.4% to non-verified burn centers, and 22.1% to non-burn centers. Transfers occurred in 6.0% of cases, with 42.6% directed to verified burn centers. Increasing age (aOR 0.97, 95% CI 0.96-0.99, p < 0.01), higher social deprivation index (aOR 0.99, 95% CI 0.99-0.99, p < 0.01) and governmental health insurance (aOR 0.50, 95% CI 0.42-0.59, p < 0.01) were associated with lower odds of verified pediatric burn center admission. Children with higher social deprivation or public insurance face significant barriers to accessing verified pediatric burn centers, highlighting economic disparities in burn care. Enhanced referral guidelines and targeted educational initiatives are critical to ensuring equitable access to specialized pediatric burn care.",
-"doi": "10.1093/jbcr/irag206",
-"keywords": [
-"burn verification",
-"health disparities",
-"pediatric burn care",
-"triage",
-"verified burn centers"
+"Artificial intelligence",
+"anaesthesiology",
+"clinical decision support",
+"ethics",
+"perioperative care",
+"survey"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43226612/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256801/",
+"impactScore": 24
 },
 {
-"pmid": "43226224",
-"title": "Quantification of Mouse Total Body Surface Area: Implications for Preclinical Burn Research.",
+"pmid": "43256800",
+"title": "Biceps Femoris Short Head Block versus iPACK Block as an Adjunct to Adductor Canal Block for Postoperative Analgesia after Total Knee Arthroplasty: A Prospective Pilot Observational Cohort Study.",
 "authors": [
-"Barlow A",
-"Morales M",
-"Barre M",
-"Kingren M",
-"Porter C"
+"Özel ES",
+"Taflan MG",
+"Bayar R",
+"Yeşilkaya A",
+"Çetinkaya AS"
 ],
-"journal": "Journal of burn care & research : official publication of the American Burn Association",
-"journalTier": 2,
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Burn severity is reported as the size of burn wounds relative to total body surface area (TBSA). This nomenclature is also used in rodent models of burns. We compared common approaches to determine rodent TBSA to demonstrate the impact these different approaches can have on the calculation of relative burn sizes. C57BL/6J mice (55% male, ~4 to 45 weeks old) were used. Euthanized mice were weighed and placed into clear polypropylene sheet protectors to trace dorsal and ventral surfaces and all four limbs (dorsal-ventral (DV) tracing). Next, the pelt was excised and traced when both relaxed and pinned (stretched). The ears and tail were traced separately. Traced images were analyzed in ImageJ. Stretched pelt measurements of TBSA were 34% (P<0.001) and 30% (P<0.001) greater than relaxed pelt TBSA measurements in male and female mice, respectively. TBSA estimated by DV tracing was 9% (P=0.05) greater in males and 15% (P<0.05) greater in females compared to measurements made on relaxed pelts. TBSA estimated from stretched pelts significantly underestimates relative burn size in both sexes. The ears and tail combined represent ~15% or TBSA in mice, which leads to underestimation of relative burn size. The approach used to determine TBSA in mice significantly influences measured areas, where measurements made from relaxed pelts or by DV tracing likely provide a more accurate estimates of actual TBSA and thus relative burn size. Exclusion of the tail and ears TBSA estimate may be useful when relating relative burn sizes of mice to humans.",
-"doi": "10.1093/jbcr/irag209",
+"pubDate": "2026-12-29",
+"abstract": "To compare the biceps femoris short head (BiFeS) block plus the adductor canal block (ACB) with the infiltration between the popliteal artery and the posterior knee capsule (iPACK) block plus the ACB for early postoperative analgesia after total knee arthroplasty. Patients were prospectively enrolled in two concurrent observational cohorts according to the posterior block routinely performed by the attending anaesthesiologist assigned on the departmental duty roster: BiFeS + ACB or iPACK + ACB (n = 30 each). The primary outcome was 24-hour intravenous morphine consumption, analysed using crude and prespecified covariate-adjusted linear regression models, with HC3 robust standard errors examined in a sensitivity analysis. Secondary outcomes included time to first patient-controlled analgesia (PCA) demand, pain scores, quality of recovery-15 (QoR-15), block performance time, functional recovery, rescue analgesia, and complications. Twenty-four-hour intravenous morphine consumption was higher in the BiFeS + ACB cohort (adjusted mean difference, 1.27 mg; 95% confidence interval, 0.32 to 2.22; P=0.010), although the clinical relevance of this modest difference is uncertain. Time to first PCA demand and posterior block performance time were shorter in the BiFeS + ACB cohort. QoR-15 scores were lower at 24 hours but were similar between cohorts at 48 hours. No block-related complications were observed in either cohort. BiFeS + ACB was associated with a shorter posterior block performance time, but with slightly higher 24-hour morphine consumption and earlier PCA demand than iPACK + ACB. Given the observational design and modest absolute differences, these findings should be considered hypothesis-generating and should be confirmed in controlled trials.",
+"doi": "10.4274/TJAR.2026.262817",
 "keywords": [
-"Mouse models",
-"Total body surface area, burn size",
-"rigor and reproducibility"
+"Regional anaesthesia",
+"adductor canal block",
+"biceps femoris short head block",
+"posterior knee analgesia",
+"total knee arthroplasty"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43226224/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256800/",
+"impactScore": 24
 },
 {
-"pmid": "43224959",
-"title": "Implementation of a Standardized Checklist for Pre-Sedation Time-out: A Quality Initiative.",
+"pmid": "43256799",
+"title": "Regional Cerebral Oxygenation During Laparoscopic Versus Abdominal Hysterectomy Under Standardised Pneumoperitoneum and Trendelenburg Positioning: A Prospective Cohort Study.",
 "authors": [
-"Kim S",
-"Yaphockun K",
-"Roderick D",
-"Berman J",
-"Hollenbach K",
-"Bryl AW",
-"Zimmerman E"
+"Öztürk B",
+"Buğan İMT",
+"Yılmaz SR"
 ],
-"journal": "Pediatric emergency care",
-"journalTier": 2,
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
 "journalSJR": null,
 "articleType": "original",
-"pubDate": "2026-12-22",
-"abstract": "Procedural sedation is routinely performed in pediatric emergency departments (EDs); however, it can be associated with adverse events, including laryngospasm, respiratory depression, and apnea. A root cause analysis of a sedation-related clinical event in our ED identified an opportunity to improve safety checks through the implementation of a standardized Pre-Sedation checklist. This initiative aimed to increase the use of a Pre-Sedation checklist in the pediatric ED from 0% to 90% in 12 months. A multidisciplinary team of ED physicians, ED nurses, and anesthesiologists created a Pre-Sedation checklist and integrated it into the electronic medical record system. Plan-Do-Study-Act cycles were performed. The primary process measure was the use of the Pre-Sedation checklist for moderate sedations completed in the ED. The primary outcome measure was the number of sedations conducted since the last \"Tracking and Reporting Outcomes Of Procedural Sedation\" tool sentinel event (TTSE). TTSEs were defined as the need for intubation, cardiopulmonary resuscitation, neuromuscular blockade, or unplanned hospitalization. The secondary outcome measure was the rate of intermediate adverse events. The balancing measure was the ED length of stay (LOS) for discharged sedated patients. Statistical process control was used to examine changes in measures over time. There were 3462 sedations performed over 37 months; 940 were preintervention, and 2522 were postintervention. Most sedations were with ketamine for orthopedic reductions of fractured bones. Use of the standardized Pre-Sedation checklist increased from 0% to 99%. There have been 2904 sedations since the last TTSE. The rate of intermediate adverse events remained at 0.5%. ED LOS for discharged sedated patients remained unchanged at 381 minutes. We successfully implemented a standardized pre-sedation checklist in our ED, enhancing safety without increasing LOS.",
-"doi": "10.1097/PEC.0000000000003767",
+"pubDate": "2026-12-29",
+"abstract": "Total laparoscopic hysterectomy (TLH) requires carbon dioxide pneumoperitoneum and Trendelenburg positioning, which may alter cerebral haemodynamics. We compared regional cerebral oxygen saturation (rSO2) and 24-hour cognitive screening after TLH and total abdominal hysterectomy (TAH). This prospective single-centre observational cohort included women undergoing elective hysterectomy for benign indications. Cases requiring Trendelenburg >30° were excluded. Thirty-one TLH and 33 TAH patients received standardised general anaesthesia and continuous near-infrared spectroscopy. The primary outcome was maximal relative rSO2 decline from baseline, calculated from prospectively recorded measurements; secondary outcomes included a recorded cerebral desaturation of at least 20% and exploratory change in mini-mental state examination (MMSE) score at 24 hours. Adjusted analyses accounted for prespecified clinical covariates. Anaesthesia duration was longer with TLH (124.84±31.05 vs. 100.45±21.15 min; P < 0.001). Maximal relative rSO2 decline was -9.98±8.46% with TLH and -11.15±8.36% with TAH; the adjusted difference was 3.16 percentage points [95% confidence interval (CI), -2.67 to 8.98; P=0.288]. Desaturation occurred in 5/31 (16.1%) and 6/33 (18.2%), respectively (adjusted odds ratio, 0.77; 95% CI, 0.17-3.39; P=0.725). Mean MMSE change was 0.03±0.41 and 0.00±0.50, respectively (P=0.779). Under 8-12 mmHg pneumoperitoneum and 30° Trendelenburg positioning, analysis of recorded measurements did not detect a greater maximal relative rSO2 decline with TLH than TAH. The CI remained compatible with differences in either direction, and the findings establish neither equivalence nor non-inferiority. MMSE results represent early exploratory screening.",
+"doi": "10.4274/TJAR.2026.262705",
 "keywords": [
-"checklist",
-"quality",
-"safety",
-"sedation"
+"Hysterectomy",
+"Trendelenburg position",
+"laparoscopy",
+"near-infrared spectroscopy",
+"perioperative neurocognitive disorders",
+"regional cerebral oxygen saturation"
 ],
 "meshTerms": [],
 "pubTypes": [
 "Journal Article"
 ],
-"url": "https://pubmed.ncbi.nlm.nih.gov/43224959/",
-"impactScore": 28
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256799/",
+"impactScore": 24
+},
+{
+"pmid": "43256798",
+"title": "Accuracy of Haemoglobin Measurement and Evaluation of Bleeding in Patients Undergoing Percutaneous Nephrolithotomy (PCNL) Surgery with Non-invasive Haemoglobin (SpHb) Monitoring.",
+"authors": [
+"Özdemir İ",
+"Özgünay ŞE",
+"Onur T",
+"Eminoğlu Ş",
+"Karasu D",
+"Topçu T",
+"Aydın OS",
+"Gamlı M"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "To evaluate the agreement between continuous non-invasive haemoglobin (SpHb) monitoring and reference total haemoglobin (tHb) measured by venous blood-gas co-oximetry in patients undergoing percutaneous nephrolithotomy (PCNL). This prospective cross-sectional study included 70 patients aged 18-65 years with American Society of Anesthesiologists physical status I-II undergoing PCNL under general anaesthesia between May 2023 and May 2024. SpHb, perfusion index and pleth variability index were recorded with a Masimo Radical-7 (Masimo Corp., Irvine, CA, USA), and paired venous tHb samples were obtained before induction (T0), 30 and 60 min after prone positioning (T1, T2) and before extubation (T3). Agreement was assessed using Bland-Altman analysis. Blood loss was estimated from the haemoglobin concentration of the irrigation fluid. SpHb and tHb were strongly correlated at all time points (r=0.859-0.914; all P < 0.001). The mean bias (SpHb-tHb) was negative at all time points, decreasing from -0.97 g dL-1 at T0 to -0.39 g dL-1 at T3, and the 95% limits of agreement exceeded the post-hoc ±1.0 g dL-1 benchmark at every time point. Overall, 65.7% of paired measurements were within ±1.0 g dL-1. Stone size (r=0.273, P=0.023) and surgical duration (r=0.328, P=0.006) correlated with estimated blood loss. Although strongly correlated with tHb, SpHb showed a systematic negative bias and wide limits of agreement and should not be considered interchangeable with invasive measurement. SpHb may provide complementary continuous information between invasive samples, but clinically important values should be confirmed by invasive haemoglobin measurement before transfusion or treatment decisions.",
+"doi": "10.4274/TJAR.2026.262458",
+"keywords": [
+"Bleeding monitoring",
+"SpHb",
+"non-invasive haemoglobin",
+"percutaneous nephrolithotomy",
+"perioperative bleeding"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256798/",
+"impactScore": 24
+},
+{
+"pmid": "43256797",
+"title": "Comparative Performance of McGRATH® MAC, C-MAC®, and Macintosh Laryngoscopes in Novice Undergraduate Medical Students: A Prospective Crossover Manikin Study.",
+"authors": [
+"Küçükosman G",
+"Kocakulak D",
+"Ayoğlu H"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Videolaryngoscopy (VL) may facilitate basic laryngoscopy skill acquisition through enhanced glottic visualization and shared visual feedback. This study compared the early laryngoscopic performance of novice medical students using the C-MAC® VL, McGRATH® MAC VL, and Macintosh direct laryngoscope (DL) during manikin-based training. This prospective crossover manikin-based study enrolled 130 fifth-year medical students with no prior laryngoscopy or formal airway management training. Following standardized theoretical instruction, demonstration, and supervised practice, each participant completed five practice attempts with each device and then performed a sixth recorded attempt for analysis. Device order was randomized. Primary outcomes were the Cormack-Lehane (C&L) grade and the percentage of glottic opening (POGO) score. Secondary outcomes included time to the best glottic view, optimization manoeuvres, and perceived ease of use and learnability. Significant differences were observed among the three laryngoscopes for C&L grades and POGO scores (both P < 0.001). C-MAC® provided the highest median POGO score [100 (10-100)], followed by McGRATH® MAC [90 (10-100)] and Macintosh [85 (10-100)]. The median time to the best glottic view was shortest with C-MAC® [7.54 s (2.27-45.13)], compared with McGRATH® MAC [9.11 s (3.21-67.06)] and Macintosh [9.46 s (3.67-32.00)] (P < 0.001). Optimization maneuvers were least frequent with C-MAC® (5.4% vs. 56.9% and 44.6%; P < 0.001). C-MAC® was preferred by 99 participants (76.2%) and VAS ease-of-use scores differed by preferred device (P=0.002). C-MAC® VL provided better glottic visualization, faster acquisition of the best glottic view, and fewer optimization manoeuvres than McGRATH® MAC VL and Macintosh DL for novice students during manikin-based training. These findings suggest that VL may be a useful educational adjunct for early laryngoscopic skill acquisition, although clinical competence cannot be inferred.",
+"doi": "10.4274/TJAR.2026.252284",
+"keywords": [
+"Manikin study",
+"POGO",
+"airway management",
+"direct and indirect laryngoscopy",
+"medical education"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256797/",
+"impactScore": 24
+},
+{
+"pmid": "43256796",
+"title": "Association Between Anaesthesia Type and Short-term Mortality and Postoperative Outcomes in High-risk Geriatric Patients Undergoing Proximal Femoral Nailing: A Retrospective Cohort Study.",
+"authors": [
+"Turhan B",
+"Ganidağlı S",
+"Turhan M",
+"Balık BC"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "To evaluate the association between anaesthesia type and 28-day all-cause mortality and postoperative outcomes in high-risk geriatric patients undergoing proximal femoral nailing. This single-centre retrospective cohort study included 198 patients aged ≥65 years with American Society of Anesthesiologists physical status III or higher who underwent proximal femoral nailing under general anaesthesia (GA) or single-shot spinal anaesthesia (SA) between January 2018 and December 2021. The primary outcome was cumulative 28-day all-cause mortality. A parsimonious multivariable logistic regression model was fitted, adjusted for available preoperative covariates. Forty-seven patients received GA and 151 received SA. Twenty-eight-day mortality was 29.8% after GA and 12.6% after SA (P=0.006). In the primary adjusted model, GA remained associated with higher 28-day mortality [adjusted odds ratio of 2.91, 95% confidence interval (CI) 1.22-6.91; P=0.016]. The association was attenuated after the postoperative Acute Physiology and Chronic Health Evaluation II score was added to a sensitivity analysis (adjusted odds ratio 2.10, 95% CI 0.83-5.33; P=0.117). Cardiovascular complications (38.3% vs. 15.9%; P=0.001), infections (14.9% vs. 4.0%; P=0.015), and postoperative mechanical ventilation (44.7% vs. 13.9%; P < 0.001) were more frequent after GA. In this high-risk observational cohort, GA was associated with higher 28-day mortality and several adverse postoperative outcomes. However, attenuation after adjustment for postoperative physiological severity and the potential for residual confounding by indication preclude causal inference.",
+"doi": "10.4274/TJAR.2026.262391",
+"keywords": [
+"Anaesthesia",
+"aged",
+"anaesthesia",
+"general",
+"hip fractures",
+"mortality",
+"spinal"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256796/",
+"impactScore": 24
+},
+{
+"pmid": "43256795",
+"title": "Pilot Descriptive Study: Postoperative Clinical Conditions, Genomic Variations, and Pain Scores in a Predominantly Javanese Indonesian Paediatric Surgical Cohort.",
+"authors": [
+"Veterini AS",
+"Santoso KH",
+"Bakti RK",
+"Firdaus KM",
+"Semedi BP",
+"Sumara R"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Characterising genetic variants and postoperative pain in children may inform future pharmacogenomic research on analgesic response and pain perception. This pilot study aims to describe genomic variation and postoperative pain characteristics in paediatric patients undergoing elective surgery. A pilot descriptive observational study was conducted among paediatric patients aged 1-12 years who were undergoing elective surgery. Buccal swab samples were analysed to identify genomic variations, and genetic interpretations were conducted in accordance with the Clinical Pharmacogenetics Implementation Consortium (CPIC) guidelines. Clinical data, including perioperative analgesic use and preoperative and postoperative pain scores, were collected for population characterisation. Analyses were descriptive and did not assess associations between genomic variation and pain response. A total of 23 patients were enrolled, of whom 22 were included in the final analysis. Most participants were of Javanese ethnicity and underwent surgical procedures. Fentanyl and paracetamol were the most commonly administered analgesics. Genomic variability was observed in CYP2C19, CYP2D6, COMT, and OPRM1, while all participants were classified as having uncertain susceptibility to CACNA1S and RYR1. Given that most participants were Javanese, the findings of this pilot study provide an initial overview of genomic variation and postoperative pain characteristics in a Javanese-predominant Indonesian paediatric population. The observed genetic heterogeneity highlights the need for future studies with larger sample sizes to further explore the potential role of pharmacogenomics in perioperative pain management.",
+"doi": "10.4274/TJAR.2026.262366",
+"keywords": [
+"Genomics",
+"anaesthetic drugs",
+"human and medicine",
+"paediatric anaesthesia",
+"pharmacogenomics",
+"postoperative pain"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256795/",
+"impactScore": 24
+},
+{
+"pmid": "43256794",
+"title": "Analgesic Outcomes of Combined Ultrasound-guided Rectus Sheath and Transversus Abdominis Plane Blocks versus Rectus Sheath Block Alone in Robotic Urological Surgery.",
+"authors": [
+"Mehta N",
+"Aggarwal S",
+"Kaler P",
+"Rani D"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Optimizing postoperative analgesia is essential for enhanced recovery following robotic urological surgery. Because robotic procedures involve both midline and lateral abdominal wall incisions, combining rectus sheath block (RSB) with transversus abdominis plane (TAP) block may provide broader abdominal wall analgesia than RSB alone. This study evaluated whether adding bilateral TAP block to RSB improved analgesic outcomes compared with RSB alone, with the primary focus on pain while coughing at 1 hour postoperatively. In this prospective, randomised, participant- and assessor-blinded trial, seventy patients undergoing elective robotic urological procedures received either bilateral RSB combined with bilateral TAP block (RT group) or bilateral RSB alone (R group). The primary outcome was the visual analogue scale score for coughing at 1 hour after surgery. Pain scores at rest and during coughing were recorded at 0, 6, and 24 hours; discharge readiness was recorded at 6 and 24 hours. Pain on coughing at 1 hour was lower in the RT group (32.6 vs 49.1 mm; P < 0.001), as were pain scores at rest and on coughing at all time points (P ≤ 0.004). Time to first rescue analgesia was prolonged (Kaplan-Meier median 6 vs. 0 h; P < 0.001), and 24-h morphine-equivalent consumption was reduced (median 6.9 vs. 24.8 mg; P < 0.001). Fewer RT patients required rescue analgesia (68.6% vs. 100%; P < 0.001). Discharge readiness was comparable. In patients undergoing robotic urological surgery, adding bilateral TAP block to RSB was associated with improved postoperative analgesia and lower postoperative opioid consumption compared with RSB alone, without an increase in adverse events or block-related complications. These findings support further evaluation of combined fascial plane blocks as part of multimodal opioid-sparing analgesia. Trial registration: CTRI/2022/09/045293.",
+"doi": "10.4274/TJAR.2026.262598",
+"keywords": [
+"Nerve block",
+"analgesia",
+"pain",
+"postoperative",
+"robotic surgical procedures",
+"urologic surgical procedures"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256794/",
+"impactScore": 24
+},
+{
+"pmid": "43256793",
+"title": "Effect of Erector Spinae Plane Block on Quality of Recovery after Endoscopic Lumbar Spine Surgery: A Randomized Controlled Study.",
+"authors": [
+"Ahmad A",
+"Kerai S",
+"Wadhawan S",
+"Singh R",
+"Kashyap A",
+"Kashyap R",
+"Husain F"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Assessment for patient-centric outcomes is essential for assessing the success of a regional anaesthesia technique. This study evaluated the effect of erector spinae plane block (ESPB) on postoperative quality of recovery (QoR) in patients undergoing endoscopic spine procedures under general anaesthesia (GA). Sixty-six patients were randomized to receive either ESPB or local anaesthetic (LA) infiltration. All patients received standardized GA and postoperative multimodal analgesia. Postoperative pain scores, postoperative nausea and vomiting (PONV), QoR, gastrointestinal recovery, sleep quality, and time to ambulate were recorded. The primary outcome of the study was the postoperative QoR-15 score 24 hours after surgery. Compared with LA infiltration, ESPB did not improve postoperative QoR-15 scores at 24 and 48 hours following endoscopic lumbar spine surgery. Postoperative pain scores were comparable between groups at most time points; however, at 48 hours scores were significantly lower in the ESPB group. Rescue analgesic consumption at 12 hours after surgery was also significantly reduced in patients receiving ESPB. The PONV score was significantly higher in the control group at post-anaesthesia care unit (PACU) admission (P=0.04), whereas at other study points it was comparable between groups. The postoperative gastrointestinal recovery was significantly shorter in the ESPB group than in the control group (P=0.001). ESPB did not improve overall postoperative QoR at 24 hours compared with the LA infiltration after endoscopic spine surgery. However, ESPB was associated with reduced early rescue analgesic requirement, pain scores at 48 hours, PONV at PACU admission, and time to gastrointestinal recovery.",
+"doi": "10.4274/TJAR.2026.262701",
+"keywords": [
+"Patient outcome assessment",
+"anaesthesia",
+"nerve block",
+"operative",
+"postoperative period",
+"spine",
+"surgical procedures"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256793/",
+"impactScore": 24
+},
+{
+"pmid": "43256792",
+"title": "Role of Reticulocyte Hemoglobin to Detect Functional Iron Deficiency in a Parturient with β-thalassemia Trait Undergoing Caesarean Delivery Under Spinal Anaesthesia: A Case Report.",
+"authors": [
+"Günaydın B",
+"Bozkurt N",
+"Ellialtıoğlu PSK",
+"Kutlu ED",
+"Özcan A",
+"Yeşil BB"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "We aimed to report the case of a 29-year-old primiparous woman at 38 weeks' gestation with β-thalassemia trait who was scheduled for elective caesarean delivery under spinal anaesthesia. She had hypochromic microcytic anemia with normal serum ferritin and iron levels, but low transferrin saturation and reticulocyte hemoglobin (Ret-Hb). These findings support iron-restricted erythropoiesis despite normal ferritin levels. Ret-Hb and Ret-Hb factor, considered together with conventional iron indices, helped contextualize the interpretation of anemia, rather than directly determine treatment. This case highlights the perioperative interpretation of discordant iron indices in a pregnant patient with β-thalassemia trait. Multidisciplinary perioperative planning may help avoid unnecessary transfusions or iron supplementation while ensuring preparedness for obstetric blood loss in pregnant patients with thalassemia trait and anemia.",
+"doi": "10.4274/TJAR.2026.262491",
+"keywords": [
+"Beta-thalassemia",
+"caesarean section",
+"iron-deficiency anemia",
+"pregnancy",
+"reticulocytes",
+"spinal anaesthesia"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256792/",
+"impactScore": 24
+},
+{
+"pmid": "43076027",
+"title": "Migration of a Right Ventricular Outflow Tract Stent Causing Incomplete Cardioplegic Arrest: Stent Gone Astray!",
+"authors": [
+"Jain AK",
+"Goel K",
+"Mital T",
+"Kohli JK",
+"Patel P"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "Right ventricular outflow tract (RVOT) stenting is an established palliative option in tetralogy of Fallot (TOF) when surgical repair poses a high-risk. We report a rare, life-threatening complication in a 4-year-old child with TOF, a hypoplastic pulmonary annulus, and multiple comorbidities that precluded primary corrective surgery. RVOT stenting was therefore planned. During catheterization, the stent embolized, necessitating emergency surgical retrieval. Intraoperatively, the stent was seen lodged across the aortic valve, preventing complete leaflet coaptation, and causing the cardioplegia to leak into the left ventricle. This resulted in an incomplete cardioplegic arrest. Real-time transesophageal echocardiography (TEE) identified the mechanism of cardioplegia failure, delineated the stent position, guided its repositioning, and facilitated successful cardioplegia delivery and definitive surgical repair. This case emphasizes meticulous anatomical evaluation and highlights the indispensable role of intraoperative TEE in high-risk RVOT stenting.",
+"doi": "10.4103/aca.ACA_137_17",
+"keywords": [
+"Tetrology of Fallot",
+"aortic valve insufficiency",
+"cardiovascular and thoracic anaesthesia",
+"echocardiography",
+"endovascular procedures/stents",
+"except pci"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/43076027/",
+"impactScore": 24
+},
+{
+"pmid": "42885212",
+"title": "The Analgesia Nociception Index is More Strongly Associated with Anxiety Than with Pain in Conscious Male Patients Undergoing Hernia Repair Under Combined Spinal-epidural Anaesthesia.",
+"authors": [
+"Guo S",
+"Wen H",
+"Yang L"
+],
+"journal": "Turkish journal of anaesthesiology and reanimation",
+"journalTier": 3,
+"journalSJR": null,
+"articleType": "original",
+"pubDate": "2026-12-29",
+"abstract": "The Analgesia Nociception Index (ANI), derived from heart rate variability, is a non-invasive marker of the nociception- analgesia balance. Its validity in conscious patients remains uncertain because autonomic activity may be influenced by psychological factors, particularly anxiety. This exploratory study examined the associations among ANI, pain, and anxiety in male patients undergoing hernia repair with combined spinal-epidural anaesthesia (CSEA). Twenty-four male patients with American Society of Anesthesiologists physical status I-II undergoing hernia repair under CSEA were enrolled. Self-reported visual analogue scale for Anxiety (VAS-A), pain (VAS), and continuously recorded ANI were assessed at four procedural stages: lateral positioning (T1), local anaesthetic infiltration (T2), epidural puncture (T3), and two minutes post-puncture (T4). Within-patient (primary), patient-level, and observation-level correlations were calculated, and the two within-patient correlations involving ANI were formally compared using the Hotelling-Williams test. At the within-patient level, ANI correlated negatively with anxiety (r=-0.794, P < 0.001) and pain (r=-0.515, P < 0.001). The association between ANI and anxiety was significantly stronger than that between ANI and pain (Hotelling–Williams t=4.10, P < 0.001). The patient-level ANI-pain analysis was clearly underpowered (post hoc power ≈0.18). ANI showed a significantly stronger within-patient association with anxiety than with pain, suggesting that ANI may be more closely associated with emotional rather than nociceptive autonomic activity in conscious patients. Clinicians should therefore avoid interpreting a low ANI value as evidence of inadequate analgesia alone and should consider concurrent assessment of both pain and anxiety. These findings should be regarded as hypothesis-generating and require confirmation in larger, sex-balanced, multicentre studies. Trial registration: ClinicalTrials.gov (NCT05053633), registered 22 September 2021.",
+"doi": "10.1093/bja/aet110",
+"keywords": [
+"Analgesia Nociception Index",
+"anxiety",
+"combined spinal-epidural anaesthesia",
+"heart rate variability",
+"pain"
+],
+"meshTerms": [],
+"pubTypes": [
+"Journal Article"
+],
+"url": "https://pubmed.ncbi.nlm.nih.gov/42885212/",
+"impactScore": 24
 },
 {
 "pmid": "43235281",
@@ -2339,7 +3217,7 @@
 "Journal Article"
 ],
 "url": "https://pubmed.ncbi.nlm.nih.gov/43235281/",
-"impactScore": 19
+"impactScore": 18
 }
 ]
 }
